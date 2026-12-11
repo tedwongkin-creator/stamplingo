@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>StampLingo — 海外生活與 Working Holiday 語言護照</title>
+  <meta name="description" content="StampLingo — 專為 Working Holiday 與海外生活人士打造的語言護照：西班牙文 A1–B2、英文 B1–B2、荷蘭文 A1–B2，涵蓋 SM-2 記憶曲線、生活實戰對話、每日精讀與護照印章認證。" />
+  <meta name="theme-color" content="#1b456b" id="meta-theme-color" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="StampLingo" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="icons/icon-512.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-course="es">
+  <div class="tile-ribbon" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a href="#home" class="brand" id="brand-link">
+          <span class="brand-mark brand-mark-img" aria-hidden="true">
+            <img src="icons/icon-192.png" alt="StampLingo" class="brand-logo-img" />
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">StampLingo</span>
+            <span class="brand-tagline" id="brand-tagline">ES · A1–B2</span>
+          </span>
+        </a>
+
+        <!-- Pluggable Course Dropdown (scales seamlessly to 10+ languages!) -->
+        <div class="course-dropdown" id="course-dropdown">
+          <button
+            class="course-trigger"
+            id="btn-course-menu"
+            type="button"
+            aria-haspopup="menu"
+            aria-expanded="false"
+          >
+            <span id="course-trigger-label">🇪🇸 西班牙文</span>
+            <span class="course-caret" aria-hidden="true">▾</span>
+          </button>
+          <div class="course-menu-panel is-hidden" id="course-menu-panel" role="menu"></div>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-tab is-active" id="nav-home" type="button">首頁</button>
+        <button class="nav-tab" id="nav-grammar" type="button">文法</button>
+        <button class="nav-tab" id="nav-reading" type="button">閱讀</button>
+        <button class="nav-tab" id="nav-roleplay" type="button">對話</button>
+        <button class="nav-tab" id="nav-vocab" type="button">字庫</button>
+      </nav>
+
+      <div class="topbar-controls">
+        <button class="ctrl-pill ctrl-accent" id="btn-accent" type="button">🇪🇸 ES</button>
+        <button class="ctrl-pill ctrl-settings" id="btn-open-settings" type="button" aria-label="Settings">
+          ⚙️
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ==================== VIEW: HOME DASHBOARD ==================== -->
+    <section id="view-home" class="view">
+      <div class="hero-card hero-compact" id="home-hero"></div>
+
+      <!-- Clean 3-Tab Home Switcher: Today | Free Play | CEFR Exams -->
+      <div class="home-subtabs" id="home-subtabs" role="tablist">
+        <button class="home-subtab is-active" id="htab-today" data-htab="today" type="button" role="tab">
+          ✨ 今日任務
+        </button>
+        <button class="home-subtab" id="htab-freeplay" data-htab="freeplay" type="button" role="tab">
+          🎮 自由練習
+        </button>
+        <button class="home-subtab" id="htab-cefr" data-htab="cefr" type="button" role="tab">
+          🏆 程度認證
+        </button>
+      </div>
+
+      <!-- Sub-pane 1: Today's 5-Minute Mission Hub -->
+      <div id="home-pane-today" class="home-subpane">
+        <div id="today-missions-grid" class="today-missions-grid"></div>
+        <section class="panel srs-forecast-strip" id="srs-forecast-strip"></section>
+        <div id="install-tip-banner" class="install-tip is-hidden" role="note"></div>
+      </div>
+
+      <!-- Sub-pane 2: Free Play (Topic & Level Filters + 4 Game Modes) -->
+      <div id="home-pane-freeplay" class="home-subpane is-hidden">
+        <section class="panel">
+          <div class="panel-header">
+            <h2 class="panel-title" id="step1-title">1. 選擇練習主題與難度</h2>
+            <span class="pool-badge" id="pool-count-badge"></span>
+          </div>
+          <div class="filter-chips" id="category-chips"></div>
+          <div class="level-row" id="level-chips"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-header">
+            <h2 class="panel-title" id="step2-title">2. 選擇遊戲模式開始挑戰</h2>
+          </div>
+          <div class="mode-grid" id="mode-grid"></div>
+        </section>
+      </div>
+
+      <!-- Sub-pane 3: CEFR Level-Up Roadmap & Certification Exams -->
+      <div id="home-pane-cefr" class="home-subpane is-hidden">
+        <section class="panel" id="cefr-roadmap-panel"></section>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: PLAY ARENA ==================== -->
+    <section id="view-play" class="view is-hidden">
+      <div class="play-topbar">
+        <button class="btn btn-ghost" id="btn-back-home" type="button">← 返回主頁</button>
+      </div>
+      <div class="game-hud" id="game-hud"></div>
+      <div class="game-arena" id="game-arena"></div>
+    </section>
+
+    <!-- ==================== VIEW: GRAMMAR GUIDE ==================== -->
+    <section id="view-grammar" class="view is-hidden">
+      <div id="grammar-root"></div>
+    </section>
+
+    <!-- ==================== VIEW: READING & CLOZE ==================== -->
+    <section id="view-reading" class="view is-hidden">
+      <div id="reading-root"></div>
+    </section>
+
+    <!-- ==================== VIEW: ROLEPLAY CONVERSATIONS ==================== -->
+    <section id="view-roleplay" class="view is-hidden">
+      <div id="roleplay-root"></div>
+    </section>
+
+    <!-- ==================== VIEW: VOCABULARY LIBRARY ==================== -->
+    <section id="view-vocab" class="view is-hidden">
+      <div class="vocab-header">
+        <div>
+          <h1 class="vocab-title" id="vocab-title">單字庫與錯題本</h1>
+          <p class="vocab-subtitle" id="vocab-subtitle"></p>
+        </div>
+        <button class="btn btn-primary" id="btn-open-add-word" type="button">+ 新增自訂生字</button>
+      </div>
+
+      <div class="panel vocab-toolbar">
+        <div class="vocab-search-row vocab-search-row-3">
+          <input type="search" id="vocab-search" class="search-input" placeholder="搜尋單字或例句..." />
+          <select id="vocab-cat-select" class="select-input"></select>
+          <select id="vocab-level-select" class="select-input"></select>
+        </div>
+        <div class="vocab-filter-row">
+          <div class="level-row" id="vocab-filter-tabs"></div>
+          <div class="vocab-right-bar">
+            <span class="vocab-count" id="vocab-count-label"></span>
+            <button class="btn btn-amber btn-sm" id="btn-practice-filtered" type="button"></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="vocab-grid" id="vocab-list"></div>
+    </section>
+
+    <footer class="passport-footer" id="passport-footer"></footer>
+  </main>
+
+  <!-- ==================== MODAL: RESULTS ==================== -->
+  <div class="modal-backdrop" id="results-modal" role="dialog" aria-modal="true">
+    <div class="modal-card modal-results" id="results-modal-body"></div>
+  </div>
+
+  <!-- ==================== MODAL: SETTINGS & PREFERENCES ==================== -->
+  <div class="modal-backdrop" id="settings-modal" role="dialog" aria-modal="true">
+    <div class="modal-card modal-settings">
+      <div class="modal-head">
+        <h2 id="modal-settings-title">⚙️ 學習設定與備份</h2>
+        <button class="modal-close" id="btn-close-settings" type="button" aria-label="Close">×</button>
+      </div>
+      <div class="settings-body" id="settings-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: ADD CUSTOM WORD ==================== -->
+  <div class="modal-backdrop" id="add-word-modal" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="modal-add-title">新增自訂生字</h2>
+        <button class="modal-close" id="btn-close-add" type="button" aria-label="Close">×</button>
+      </div>
+      <form id="add-word-form" class="modal-form">
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="input-target" id="lbl-target">單字 *</label>
+            <input type="text" id="input-target" required />
+          </div>
+          <div class="form-group">
+            <label for="input-pron" id="lbl-pron">發音提示（選填）</label>
+            <input type="text" id="input-pron" />
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="input-meaning-a" id="lbl-meaning-a">釋義 A *</label>
+            <input type="text" id="input-meaning-a" />
+          </div>
+          <div class="form-group">
+            <label for="input-meaning-b" id="lbl-meaning-b">釋義 B</label>
+            <input type="text" id="input-meaning-b" />
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="input-pos" id="lbl-pos">詞性</label>
+            <select id="input-pos"></select>
+          </div>
+          <div class="form-group">
+            <label for="input-level" id="lbl-level">難度</label>
+            <select id="input-level"></select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="input-ex-target" id="lbl-ex-target">例句（選填）</label>
+          <input type="text" id="input-ex-target" />
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="input-ex-trans-a" id="lbl-ex-trans-a">例句翻譯 A</label>
+            <input type="text" id="input-ex-trans-a" />
+          </div>
+          <div class="form-group">
+            <label for="input-ex-trans-b" id="lbl-ex-trans-b">例句翻譯 B</label>
+            <input type="text" id="input-ex-trans-b" />
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-ghost" id="btn-cancel-add" type="button">取消</button>
+          <button class="btn btn-primary" id="btn-save-add" type="submit">儲存單字</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: PROGRESS BACKUP / RESTORE ==================== -->
+  <div class="modal-backdrop" id="backup-modal" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="modal-backup-title">學習進度備份與轉移</h2>
+        <button class="modal-close" id="btn-close-backup" type="button" aria-label="Close">×</button>
+      </div>
+      <p class="backup-subtitle" id="backup-subtitle"></p>
+      <div class="backup-export-actions">
+        <button class="btn btn-primary btn-sm" id="btn-copy-backup" type="button">📋 Copy JSON</button>
+        <button class="btn btn-ghost btn-sm" id="btn-download-backup" type="button">⬇️ Download .json</button>
+      </div>
+      <div class="form-group" style="margin-top:14px;">
+        <label for="backup-json-input" id="lbl-backup-import">Paste backup JSON to restore:</label>
+        <textarea id="backup-json-input" class="backup-textarea" rows="6" spellcheck="false"></textarea>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-ghost" id="btn-cancel-backup" type="button">Close</button>
+        <button class="btn btn-amber" id="btn-restore-backup" type="button">↻ Restore</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Bottom Navigation Bar (direct child of body for iOS Safari) -->
+  <nav class="mobile-tabbar" id="mobile-tabbar" aria-label="Mobile navigation">
+    <button class="mobile-tab is-active" id="mnav-home" type="button">
+      <span class="mobile-tab-ico" aria-hidden="true">🏠</span>
+      <span class="mobile-tab-lbl">首頁</span>
+    </button>
+    <button class="mobile-tab" id="mnav-grammar" type="button">
+      <span class="mobile-tab-ico" aria-hidden="true">📘</span>
+      <span class="mobile-tab-lbl">文法</span>
+    </button>
+    <button class="mobile-tab" id="mnav-reading" type="button">
+      <span class="mobile-tab-ico" aria-hidden="true">📖</span>
+      <span class="mobile-tab-lbl">閱讀</span>
+    </button>
+    <button class="mobile-tab" id="mnav-roleplay" type="button">
+      <span class="mobile-tab-ico" aria-hidden="true">🎭</span>
+      <span class="mobile-tab-lbl">對話</span>
+    </button>
+    <button class="mobile-tab" id="mnav-vocab" type="button">
+      <span class="mobile-tab-ico" aria-hidden="true">🗂️</span>
+      <span class="mobile-tab-lbl">字庫</span>
+    </button>
+  </nav>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Lightweight Pluggable Course Registry & Lazy Loader (courses load on demand!) -->
+  <script src="js/config.js"></script>
+  <script src="courses/registry.js"></script>
+  <script src="courses/loader.js"></script>
+
+  <!-- Unified Core Engine -->
+  <script src="js/storage.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/glossary.js"></script>
+  <script src="js/games.js"></script>
+  <script src="js/grammar.js"></script>
+  <script src="js/reading.js"></script>
+  <script src="js/roleplay.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

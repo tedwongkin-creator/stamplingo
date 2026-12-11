@@ -1,0 +1,38 @@
+(function () {
+  window.StampLingoConfig = {
+    // Paste your Buy Me a Coffee URL here once created (e.g. 'https://buymeacoffee.com/yourhandle')
+    // When empty, coffee buttons stay hidden so visitors never hit a placeholder link.
+    buyMeACoffeeUrl: '',
+
+    // Optional: Cloudflare Web Analytics beacon token (100% free, zero-cookie privacy analytics)
+    cloudflareAnalyticsToken: '',
+
+    // Set to true when packaging with Capacitor for Apple App Store (auto-hides external donation links per Apple Guideline 3.1.1)
+    isNativeApp: false,
+
+    canShowCoffee() {
+      return (
+        !this.isNativeApp &&
+        typeof this.buyMeACoffeeUrl === 'string' &&
+        /^https:\/\/(www\.)?(buymeacoffee\.com|ko-fi\.com)\/.+/i.test(this.buyMeACoffeeUrl.trim())
+      );
+    },
+  };
+
+  // Auto-inject Cloudflare Web Analytics beacon if configured (http/https only)
+  if (
+    typeof document !== 'undefined' &&
+    typeof window !== 'undefined' &&
+    window.location &&
+    (window.location.protocol === 'http:' || window.location.protocol === 'https:') &&
+    window.StampLingoConfig.cloudflareAnalyticsToken
+  ) {
+    const s = document.createElement('script');
+    s.defer = true;
+    s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    s.dataset.cfBeacon = JSON.stringify({
+      token: window.StampLingoConfig.cloudflareAnalyticsToken,
+    });
+    document.head.appendChild(s);
+  }
+})();
