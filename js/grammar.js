@@ -169,7 +169,7 @@
             <div class="grammar-unit-top">
               <div class="grammar-unit-icon-wrap">
                 <span class="grammar-unit-icon">${u.icon}</span>
-                <span class="badge badge-level">${escapeHtml(u.level)}</span>
+                <span class="badge badge-level">${escapeHtml(window.I18n.getLevelShort(u.level))}</span>
                 ${
                   prog.completed
                     ? `<span class="badge badge-mastered">✓ ${escapeHtml(
@@ -362,7 +362,7 @@
       <div class="grammar-lesson-hero">
         <div class="grammar-lesson-badges">
           <span class="grammar-hero-icon">${unit.icon}</span>
-          <span class="badge badge-level">${escapeHtml(unit.level)}</span>
+          <span class="badge badge-level">${escapeHtml(window.I18n.getLevelShort(unit.level))}</span>
           <span class="grammar-hero-native">${escapeHtml(unit.nativeTitle)}</span>
           ${
             prog.completed
@@ -694,7 +694,7 @@
       <div class="game-arena">
         <div class="quiz-card">
           <div class="quiz-meta">
-            <span class="badge badge-level">${escapeHtml(unit.level)}</span>
+            <span class="badge badge-level">${escapeHtml(window.I18n.getLevelShort(unit.level))}</span>
             <span class="badge badge-pos">${escapeHtml(unit.nativeTitle)}</span>
             <span class="badge badge-qtype">${escapeHtml(getTypeBadgeLabel(q.type))}</span>
           </div>

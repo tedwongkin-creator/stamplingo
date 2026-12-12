@@ -1215,8 +1215,8 @@
             }
           ],
           "note": {
-            "zh-TW": "「可能形＋ようになりました」用來表達「從原本不會變成現在做得到」的能力成長，是 A2 核心句型！",
-            "en": "Potential verb + ようになりました describes a skill change from 'couldn't' to 'now can' — an essential A2 pattern!",
+            "zh-TW": "「可能形＋ようになりました」用來表達「從原本不會變成現在做得到」的能力成長，是 N4 核心句型！",
+            "en": "Potential verb + ようになりました describes a skill change from 'couldn't' to 'now can' — an essential N4 pattern!",
             "es": "Verbo potencial + ようになりました describe un progreso de «no poder» a «poder hacerlo ahora».",
             "nl": "Potentiële vorm + ようになりました beschrijft een verandering van 'niet kunnen' naar 'nu wel kunnen'."
           }
@@ -1786,10 +1786,10 @@
             }
           ],
           "note": {
-            "zh-TW": "「〜できれば大丈夫」是非常實用的 B1 條件表達：「只要做得到……就沒問題」。在日本餐飲業，有朝氣的「いらっしゃいませ」往往比完美日文更受看重。",
-            "en": "〜ば大丈夫 ('as long as ..., it's fine') is a classic B1 conditional. In Japanese hospitality, an energetic greeting goes a very long way!",
-            "es": "〜ば大丈夫 («mientras..., no hay problema») es un condicional clave de B1. En la hostelería japonesa, un saludo enérgico vale oro.",
-            "nl": "〜ば大丈夫 ('zolang ..., komt het goed') is een kernconstructie op B1. In de Japanse horeca telt een vrolijke begroeting enorm."
+            "zh-TW": "「〜できれば大丈夫」是非常實用的 N3 條件表達：「只要做得到……就沒問題」。在日本餐飲業，有朝氣的「いらっしゃいませ」往往比完美日文更受看重。",
+            "en": "〜ば大丈夫 ('as long as ..., it's fine') is a classic N3 conditional. In Japanese hospitality, an energetic greeting goes a very long way!",
+            "es": "〜ば大丈夫 («mientras..., no hay problema») es un condicional clave de N3. En la hostelería japonesa, un saludo enérgico vale oro.",
+            "nl": "〜ば大丈夫 ('zolang ..., komt het goed') is een kernconstructie op N3. In de Japanse horeca telt een vrolijke begroeting enorm."
           }
         },
         {
@@ -1876,10 +1876,10 @@
             }
           ],
           "note": {
-            "zh-TW": "「名詞＋にたいする＋名詞」表示「對某對象的……」，是 B1 閱讀與書面口語都常出現的句型。",
-            "en": "Noun + に対する + Noun ('toward/for...') is a core B1 structure used across articles and workplace Japanese.",
-            "es": "Sustantivo + に対する + sustantivo («hacia / para...») es una estructura esencial de nivel B1.",
-            "nl": "Zelfstandig naamwoord + に対する + zelfstandig naamwoord ('gericht op / jegens') is een belangrijke B1-constructie."
+            "zh-TW": "「名詞＋にたいする＋名詞」表示「對某對象的……」，是 N3 閱讀與書面口語都常出現的句型。",
+            "en": "Noun + に対する + Noun ('toward/for...') is a core N3 structure used across articles and workplace Japanese.",
+            "es": "Sustantivo + に対する + sustantivo («hacia / para...») es una estructura esencial de nivel N3.",
+            "nl": "Zelfstandig naamwoord + に対する + zelfstandig naamwoord ('gericht op / jegens') is een belangrijke N3-constructie."
           }
         },
         {
@@ -1966,7 +1966,7 @@
             }
           ],
           "note": {
-            "zh-TW": "「〜ておく」（事先做好準備）加上「〜ようにする」（努力養成習慣），把雙重 B1 文法自然融合在一句話中！",
+            "zh-TW": "「〜ておく」（事先做好準備）加上「〜ようにする」（努力養成習慣），把雙重 N3 文法自然融合在一句話中！",
             "en": "Combining 〜ておく (do in advance) with 〜ようにする (make an effort/habit) creates super natural workplace Japanese.",
             "es": "Combinar 〜ておく (preparar de antemano) con 〜ようにする (esforzarse por mantener un hábito) suena muy natural.",
             "nl": "De combinatie van 〜ておく (vooraf regelen) en 〜ようにする (je best doen een gewoonte aan te houden) is heel natuurlijk Japans."
@@ -2083,10 +2083,10 @@
             }
           ],
           "note": {
-            "zh-TW": "「〜わけではない」表示「並不代表／並不是……」，用來謙虛說明事實或修正誤解，是 JLPT N3（B1）必考句型。",
-            "en": "〜わけではない ('it does not mean that / it's not that...') is a signature B1/N3 expression for nuanced modesty.",
-            "es": "〜わけではない («no quiere decir que...») es una estructura clave de nivel B1/N3 para matizar con modestia.",
-            "nl": "〜わけではない ('het betekent niet dat...') is een onmisbare B1/N3-uitdrukking om bescheiden te nuanceren."
+            "zh-TW": "「〜わけではない」表示「並不代表／並不是……」，用來謙虛說明事實或修正誤解，是 JLPT N3（N3）必考句型。",
+            "en": "〜わけではない ('it does not mean that / it's not that...') is a signature N3/N3 expression for nuanced modesty.",
+            "es": "〜わけではない («no quiere decir que...») es una estructura clave de nivel N3/N3 para matizar con modestia.",
+            "nl": "〜わけではない ('het betekent niet dat...') is een onmisbare N3/N3-uitdrukking om bescheiden te nuanceren."
           }
         },
         {
@@ -2618,7 +2618,7 @@
             }
           ],
           "note": {
-            "zh-TW": "「〜だと言われます」是客觀引述一般觀點的 B2 常見表達；「とまどう」指面對陌生規則時不知所措。",
+            "zh-TW": "「〜だと言われます」是客觀引述一般觀點的 N2 常見表達；「とまどう」指面對陌生規則時不知所措。",
             "en": "〜だと言われます ('it is said that...') frames a general observation objectively; 戸惑う (tomadou) means to feel at a loss.",
             "es": "〜だと言われます («se dice que...») presenta una observación general con objetividad; 戸惑う significa sentirse desconcertado.",
             "nl": "〜だと言われます ('men zegt dat...') leidt een algemene observatie in; 戸惑う betekent even niet weten wat je moet doen."
@@ -2736,9 +2736,9 @@
           ],
           "note": {
             "zh-TW": "「かくことができない → かかせない」（不可或缺）；動詞「さっする」專門表示用心體察對方未說出口的想法。",
-            "en": "欠かせない (kakasenai, 'indispensable') and 察する (sassuru, 'to sense unspoken feelings') are classic B2 vocabulary.",
-            "es": "欠かせない («indispensable») y 察する («intuir lo no dicho») son vocabulario clave de nivel B2.",
-            "nl": "欠かせない ('onmisbaar') en 察する ('aanvoelen wat onuitgesproken blijft') zijn typische B2-woorden."
+            "en": "欠かせない (kakasenai, 'indispensable') and 察する (sassuru, 'to sense unspoken feelings') are classic N2 vocabulary.",
+            "es": "欠かせない («indispensable») y 察する («intuir lo no dicho») son vocabulario clave de nivel N2.",
+            "nl": "欠かせない ('onmisbaar') en 察する ('aanvoelen wat onuitgesproken blijft') zijn typische N2-woorden."
           }
         },
         {
@@ -2825,10 +2825,10 @@
             }
           ],
           "note": {
-            "zh-TW": "「〜にもかかわらず」（儘管……卻……）與「〜おそれがある」（有……之虞／風險）都是 B2（JLPT N2）代表性的正式句型。",
-            "en": "〜にもかかわらず ('despite') and 〜恐れがある ('there is a risk of...') are hallmark B2/N2 formal patterns.",
-            "es": "〜にもかかわらず («a pesar de») y 〜恐れがある («existe el riesgo de») son estructuras clave de nivel B2/N2.",
-            "nl": "〜にもかかわらず ('ondanks') en 〜恐れがある ('het risico bestaat dat') zijn kenmerkende B2/N2-constructies."
+            "zh-TW": "「〜にもかかわらず」（儘管……卻……）與「〜おそれがある」（有……之虞／風險）都是 N2（JLPT N2）代表性的正式句型。",
+            "en": "〜にもかかわらず ('despite') and 〜恐れがある ('there is a risk of...') are hallmark N2/N2 formal patterns.",
+            "es": "〜にもかかわらず («a pesar de») y 〜恐れがある («existe el riesgo de») son estructuras clave de nivel N2/N2.",
+            "nl": "〜にもかかわらず ('ondanks') en 〜恐れがある ('het risico bestaat dat') zijn kenmerkende N2/N2-constructies."
           }
         },
         {
@@ -2960,7 +2960,7 @@
             }
           ],
           "note": {
-            "zh-TW": "「〜あまり」表示「因某種情緒或行為過度，而造成意料之外的負面結果」，是極道地的 B2 文法。",
+            "zh-TW": "「〜あまり」表示「因某種情緒或行為過度，而造成意料之外的負面結果」，是極道地的 N2 文法。",
             "en": "〜あまり ('so excessively that...') links an overdone effort or emotion to an unintended negative result.",
             "es": "〜あまり («de tanto...») conecta un exceso con una consecuencia negativa inesperada.",
             "nl": "〜あまり ('zó sterk dat...') verbindt een doorgeslagen neiging met een ongewenst gevolg."
@@ -2997,9 +2997,9 @@
           ],
           "note": {
             "zh-TW": "「動詞ます形＋つつも」帶有書面莊重感，表示「一邊維持前者的態度，同時也兼顧或轉折到後者」。",
-            "en": "Verb stem + つつも ('while doing X, also/yet doing Y') is an articulate B2 connector ideal for balanced arguments.",
-            "es": "Raíz verbal + つつも («mientras se hace X, también/pero Y») es un conector elegante de B2 para argumentos equilibrados.",
-            "nl": "Werkwoordsstam + つつも ('enerzijds..., maar tegelijk...') is een verfijnde B2-verbinding voor genuanceerde teksten."
+            "en": "Verb stem + つつも ('while doing X, also/yet doing Y') is an articulate N2 connector ideal for balanced arguments.",
+            "es": "Raíz verbal + つつも («mientras se hace X, también/pero Y») es un conector elegante de N2 para argumentos equilibrados.",
+            "nl": "Werkwoordsstam + つつも ('enerzijds..., maar tegelijk...') is een verfijnde N2-verbinding voor genuanceerde teksten."
           }
         },
         {

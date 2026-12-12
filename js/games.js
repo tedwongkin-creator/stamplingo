@@ -242,7 +242,7 @@
             <div class="flashcard-face flashcard-front">
               <div class="card-badges">
                 <span class="badge badge-pos">${escapeHtml(posLabel)}</span>
-                <span class="badge badge-level">${escapeHtml(word.level)}</span>
+                <span class="badge badge-level">${escapeHtml(window.I18n.getLevelShort(word.level))}</span>
                 ${
                   status === 'mastered'
                     ? `<span class="badge badge-mastered">✓ ${escapeHtml(t('vocabMasteredTag'))}</span>`
@@ -267,7 +267,7 @@
             <div class="flashcard-face flashcard-back">
               <div class="card-badges">
                 <span class="badge badge-pos">${escapeHtml(posLabel)}</span>
-                <span class="badge badge-level">${escapeHtml(word.level)}</span>
+                <span class="badge badge-level">${escapeHtml(window.I18n.getLevelShort(word.level))}</span>
               </div>
               <div class="flashcard-back-target">${escapeHtml(word.target)}</div>
               ${showPron() && word.pron ? `<div class="word-pron-pill">${escapeHtml(word.pron)}</div>` : ''}
@@ -435,7 +435,7 @@
             <div class="flashcard-face flashcard-front">
               <div class="card-badges">
                 <span class="badge badge-pos">${escapeHtml(posLabel)}</span>
-                <span class="badge badge-level">${escapeHtml(word.level)}</span>
+                <span class="badge badge-level">${escapeHtml(window.I18n.getLevelShort(word.level))}</span>
                 ${srsMetaBadge}
               </div>
               <div class="flashcard-word">${escapeHtml(word.target)}</div>
@@ -454,7 +454,7 @@
             <div class="flashcard-face flashcard-back">
               <div class="card-badges">
                 <span class="badge badge-pos">${escapeHtml(posLabel)}</span>
-                <span class="badge badge-level">${escapeHtml(word.level)}</span>
+                <span class="badge badge-level">${escapeHtml(window.I18n.getLevelShort(word.level))}</span>
                 ${srsMetaBadge}
               </div>
               <div class="flashcard-back-target">${escapeHtml(word.target)}</div>
@@ -711,7 +711,7 @@
       <div class="quiz-card">
         <div class="quiz-meta">
           <span class="badge badge-pos">${escapeHtml(posLabel)}</span>
-          <span class="badge badge-level">${escapeHtml(word.level)}</span>
+          <span class="badge badge-level">${escapeHtml(window.I18n.getLevelShort(word.level))}</span>
         </div>
         <p class="quiz-prompt">${escapeHtml(promptLabel)}</p>
         ${questionBodyHtml}
@@ -1029,7 +1029,7 @@
       <div class="type-card">
         <div class="quiz-meta">
           <span class="badge badge-pos">${escapeHtml(posLabel)}</span>
-          <span class="badge badge-level">${escapeHtml(word.level)}</span>
+          <span class="badge badge-level">${escapeHtml(window.I18n.getLevelShort(word.level))}</span>
         </div>
         <p class="quiz-prompt">${escapeHtml(t('typePrompt'))}</p>
         <div class="type-meaning">${escapeHtml(meaning)}</div>
@@ -1290,7 +1290,7 @@
       container.innerHTML = `
         <div class="quiz-card">
           <div class="quiz-meta">
-            <span class="badge badge-level">${escapeHtml(session.examLevel)}</span>
+            <span class="badge badge-level">${escapeHtml(window.I18n.getLevelShort(session.examLevel))}</span>
             <span class="badge badge-pos">📝 ${escapeHtml(t('examTypeVocab'))}</span>
             <span class="badge badge-pos">${escapeHtml(posLabel)}</span>
           </div>
@@ -1379,7 +1379,7 @@
       container.innerHTML = `
         <div class="quiz-card">
           <div class="quiz-meta">
-            <span class="badge badge-level">${escapeHtml(session.examLevel)}</span>
+            <span class="badge badge-level">${escapeHtml(window.I18n.getLevelShort(session.examLevel))}</span>
             <span class="badge badge-pos">📘 ${escapeHtml(t('examTypeGrammar'))}</span>
             <span class="badge badge-pos">${escapeHtml(item.unit.nativeTitle)}</span>
           </div>

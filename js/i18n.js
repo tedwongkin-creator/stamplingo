@@ -15,15 +15,39 @@
       return normalized;
     },
 
+    getLevelShort(lv) {
+      const course = window.Storage ? window.Storage.getActiveCourse() : null;
+      if (course && course.levelDisplay && course.levelDisplay[lv]) {
+        return this.pick(course.levelDisplay[lv]);
+      }
+      return lv;
+    },
+
     t(key, vars = {}) {
       const lang = this.getLang();
       const dict = MESSAGES[lang] || MESSAGES.en;
       let str = dict[key];
       if (str === undefined) str = MESSAGES.en[key] || key;
       if (typeof str !== "string") return str;
-      return str.replace(/\{(\w+)\}/g, (_, k) =>
-        vars[k] !== undefined ? String(vars[k]) : `{${k}}`
-      );
+      const course = window.Storage ? window.Storage.getActiveCourse() : null;
+      if (course && course.levelSystem && str.includes("CEFR")) {
+        str = str.replace(/\bCEFR\b/g, course.levelSystem);
+      }
+      if (course && course.levelDisplay) {
+        if (/^level(A1|A2|B1|B2)$/.test(key)) {
+          const code = key.slice(5);
+          if (course.levelDisplay[code]) {
+            str = str.replace(code, this.getLevelShort(code));
+          }
+        } else if ((key === "grammarSubPhonics" || key === "phonicsTitle") && course.levelDisplay.A0) {
+          str = str.replace(/\bA0\b/g, this.getLevelShort("A0"));
+        }
+      }
+      return str.replace(/\{(\w+)\}/g, (_, k) => {
+        if (vars[k] === undefined) return `{${k}}`;
+        if (k === "level") return String(this.getLevelShort(vars[k]));
+        return String(vars[k]);
+      });
     },
 
     pick(obj) {

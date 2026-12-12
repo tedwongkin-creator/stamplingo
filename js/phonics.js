@@ -242,7 +242,7 @@
         <div class="grammar-lesson-badges">
           <span class="grammar-hero-icon">${lesson.icon}</span>
           <span class="grammar-hero-native">${escapeHtml(lesson.symbol)}</span>
-          <span class="badge badge-level">A0</span>
+          <span class="badge badge-level">${escapeHtml(window.I18n.getLevelShort('A0'))}</span>
         </div>
         <h1 class="grammar-lesson-title">${escapeHtml(pickText(lesson.title))}</h1>
         <p class="grammar-lesson-summary">${escapeHtml(pickText(lesson.summary))}</p>

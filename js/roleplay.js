@@ -314,7 +314,7 @@
             <div class="grammar-unit-top">
               <div class="grammar-unit-icon-wrap">
                 <span class="grammar-unit-icon">${sc.icon}</span>
-                <span class="badge badge-level">${escapeHtml(sc.level)}</span>
+                <span class="badge badge-level">${escapeHtml(window.I18n.getLevelShort(sc.level))}</span>
                 ${
                   prog.completed
                     ? `<span class="rp-stamp-badge">✓ ${escapeHtml(

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'stamplingo-v8';
+const CACHE_NAME = 'stamplingo-v9';
 
 const APP_SHELL_ASSETS = [
   './',

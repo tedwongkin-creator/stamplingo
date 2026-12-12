@@ -692,7 +692,7 @@
           daily
             ? `<h3 class="mission-title">${daily.icon} ${escapeHtml(daily.nativeTitle)}</h3>
                <p class="mission-sub">${escapeHtml(window.I18n.pick(daily.title))} · <span class="badge badge-level">${escapeHtml(
-                 daily.level
+                 window.I18n.getLevelShort(daily.level)
                )}</span></p>`
             : ''
         }
@@ -712,7 +712,7 @@
             allRpDone
               ? `<span class="badge badge-mastered">${escapeHtml(t('todayRpAllDone'))}</span>`
               : nextRp
-              ? `<span class="badge badge-level">${escapeHtml(nextRp.level)}</span>`
+              ? `<span class="badge badge-level">${escapeHtml(window.I18n.getLevelShort(nextRp.level))}</span>`
               : ''
           }
         </div>
@@ -1013,7 +1013,9 @@
         const stampCode = course.stampCode || course.shortCode;
         const statusBadge = m.examPassed
           ? `<span class="visa-stamp-seal" aria-label="${escapeHtml(t('rutaPassedBadge'))}">
-              <span class="visa-stamp-top">${escapeHtml(stampCode)} · ${escapeHtml(lv)}</span>
+              <span class="visa-stamp-top">${escapeHtml(stampCode)} · ${escapeHtml(
+              window.I18n.getLevelShort(lv)
+            )}</span>
               <span class="visa-stamp-main">${escapeHtml(t('rutaStampCleared'))}</span>
             </span>`
           : m.tasksReady
@@ -1502,7 +1504,7 @@
               </div>
               <div class="vocab-badges">
                 <span class="badge badge-pos">${escapeHtml(posLabel)}</span>
-                <span class="badge badge-level">${escapeHtml(w.level)}</span>
+                <span class="badge badge-level">${escapeHtml(window.I18n.getLevelShort(w.level))}</span>
                 ${
                   w.isCustom
                     ? `<span class="badge badge-custom">${escapeHtml(t('vocabCustomTag'))}</span>`
@@ -1629,7 +1631,12 @@
     const lvlSel = document.getElementById('input-level');
     const prevLv = course.levels.includes(lvlSel.value) ? lvlSel.value : course.levels[0];
     lvlSel.innerHTML = course.levels
-      .map((lv) => `<option value="${lv}" ${lv === prevLv ? 'selected' : ''}>${lv}</option>`)
+      .map(
+        (lv) =>
+          `<option value="${lv}" ${lv === prevLv ? 'selected' : ''}>${escapeHtml(
+            window.I18n.getLevelShort(lv)
+          )}</option>`
+      )
       .join('');
   }
 

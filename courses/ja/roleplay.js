@@ -814,7 +814,7 @@
             "tier": "ok",
             "feedback": {
               "zh-TW": "日常這樣問沒問題，不過明確說「クレジットカードでもチャージできますか？それとも現金だけですか？」更清楚具體。",
-              "en": "Totally fine in speech, though asking クレジットカードでもチャージできますか？それとも現金だけですか？ is clearer and great A2 practice.",
+              "en": "Totally fine in speech, though asking クレジットカードでもチャージできますか？それとも現金だけですか？ is clearer and great N4 practice.",
               "es": "Sirve en el día a día, aunque preguntar por tarjeta o efectivo (それとも現金だけですか) es más claro.",
               "nl": "Prima in een kort gesprekje, maar vragen naar creditcard of alleen contant (現金だけ) is veel duidelijker."
             },
@@ -830,10 +830,10 @@
             },
             "tier": "best",
             "feedback": {
-              "zh-TW": "超實用的 A2 句型！「〜でもできますか？それとも〜だけですか？」清楚問出二選一，而且提醒了日本實體 Suica 機台多半只收現金的實況！",
-              "en": "Awesome A2 phrasing! 〜でもできますか？それとも〜だけですか？ cleanly asks an either-or question—and physical Suica machines really are cash-only!",
-              "es": "¡Excelente fraseo de A2! 〜でもできますか？それとも〜だけですか？ plantea la disyuntiva con total claridad.",
-              "nl": "Prachtige A2-zin! 〜でもできますか？それとも〜だけですか？ stelt een heldere keuzevraag."
+              "zh-TW": "超實用的 N4 句型！「〜でもできますか？それとも〜だけですか？」清楚問出二選一，而且提醒了日本實體 Suica 機台多半只收現金的實況！",
+              "en": "Awesome N4 phrasing! 〜でもできますか？それとも〜だけですか？ cleanly asks an either-or question—and physical Suica machines really are cash-only!",
+              "es": "¡Excelente fraseo de N4! 〜でもできますか？それとも〜だけですか？ plantea la disyuntiva con total claridad.",
+              "nl": "Prachtige N4-zin! 〜でもできますか？それとも〜だけですか？ stelt een heldere keuzevraag."
             },
             "npcReact": "すみませんが、券売機でのチャージは現金のみになります。千円札から使えますよ。"
           }
@@ -1422,9 +1422,9 @@
             "tier": "best",
             "feedback": {
               "zh-TW": "滿分專業回答！精準運用「しゅうろうかのう」（可工作）、「もよりえき」（最近車站）、「かよえます」（可通勤），無可挑剔！",
-              "en": "Flawless B1 workplace Japanese! 就労可能 (work-eligible), 最寄り駅 (nearest station), and 通えます (can commute) show total mastery.",
-              "es": "¡Japonés laboral B1 impecable! 就労可能, 最寄り駅 y 通えます demuestran gran dominio.",
-              "nl": "Uitstekend zakelijk B1-Japans! 就労可能, 最寄り駅 en 通えます tonen echt niveau."
+              "en": "Flawless N3 workplace Japanese! 就労可能 (work-eligible), 最寄り駅 (nearest station), and 通えます (can commute) show total mastery.",
+              "es": "¡Japonés laboral N3 impecable! 就労可能, 最寄り駅 y 通えます demuestran gran dominio.",
+              "nl": "Uitstekend zakelijk N3-Japans! 就労可能, 最寄り駅 en 通えます tonen echt niveau."
             },
             "npcReact": "それは安心ですね！最寄り駅から二十分でしたら交通費も全額支給できますよ。"
           },
@@ -1507,7 +1507,7 @@
             "tier": "best",
             "feedback": {
               "zh-TW": "錄取率爆表的完美結尾！先謙虛說「もしさいようしていただけたばあい」，再展現想提早準備的責任感，最後用正式商務感謝語收尾！",
-              "en": "Instant-hire energy! Staying humble with もし採用していただけた場合, asking about training prep, and closing with 本日はお時間をいただきありがとうございました is peak B1 mastery.",
+              "en": "Instant-hire energy! Staying humble with もし採用していただけた場合, asking about training prep, and closing with 本日はお時間をいただきありがとうございました is peak N3 mastery.",
               "es": "¡Cierre de contratación inmediata! Humildad con もし採用していただけた場合, interés por la formación y despedida formal impecable.",
               "nl": "Direct aangenomen! Bescheiden met もし採用していただけた場合, betrokken bij het inwerken en een vlekkeloze formele afsluiting."
             },
@@ -1689,10 +1689,10 @@
             },
             "tier": "ok",
             "feedback": {
-              "zh-TW": "意思完全正確，窗口人員立刻懂！如果能說出正式名詞「てんにゅうとどけ」與「こくみんけんこうほけん」，加上柔化句尾「〜のですが」，就是完美的 B2 水準！",
-              "en": "Clear and accurate! Naming 転入届 (moving-in notice) and 国民健康保険 (National Health Insurance) with a soft 〜のですが takes it to true B2 polish.",
-              "es": "Muy correcto y comprensible; usar los términos oficiales 転入届 y 国民健康保険 con 〜のですが te da un nivel B2 excelente.",
-              "nl": "Duidelijk en correct; met de officiële termen 転入届 en 国民健康保険 plus 〜のですが klink je als een echte B2-spreker."
+              "zh-TW": "意思完全正確，窗口人員立刻懂！如果能說出正式名詞「てんにゅうとどけ」與「こくみんけんこうほけん」，加上柔化句尾「〜のですが」，就是完美的 N2 水準！",
+              "en": "Clear and accurate! Naming 転入届 (moving-in notice) and 国民健康保険 (National Health Insurance) with a soft 〜のですが takes it to true N2 polish.",
+              "es": "Muy correcto y comprensible; usar los términos oficiales 転入届 y 国民健康保険 con 〜のですが te da un nivel N2 excelente.",
+              "nl": "Duidelijk en correct; met de officiële termen 転入届 en 国民健康保険 plus 〜のですが klink je als een echte N2-spreker."
             },
             "npcReact": "承知いたしました。転入届と国民健康保険の加入手続きですね。"
           },
@@ -1706,10 +1706,10 @@
             },
             "tier": "best",
             "feedback": {
-              "zh-TW": "無可挑剔的 B2 行政日語！「〜しまして」優雅銜接背景，「てんにゅうとどけ」與「こくみんけんこうほけんのかにゅう」精準專業，句尾「〜のですが」禮貌緩衝！",
-              "en": "Impeccable B2 civic Japanese! 〜しまして sets context smoothly, the exact official terms shine, and trailing 〜のですが softens your request naturally.",
-              "es": "¡Japonés administrativo B2 impecable! 〜しまして introduce el contexto, los términos oficiales son exactos y 〜のですが suaviza la solicitud.",
-              "nl": "Onberispelijk bestuurlijk B2-Japans! 〜しまして leidt de situatie netjes in, de officiële termen kloppen exact en 〜のですが verzacht het verzoek."
+              "zh-TW": "無可挑剔的 N2 行政日語！「〜しまして」優雅銜接背景，「てんにゅうとどけ」與「こくみんけんこうほけんのかにゅう」精準專業，句尾「〜のですが」禮貌緩衝！",
+              "en": "Impeccable N2 civic Japanese! 〜しまして sets context smoothly, the exact official terms shine, and trailing 〜のですが softens your request naturally.",
+              "es": "¡Japonés administrativo N2 impecable! 〜しまして introduce el contexto, los términos oficiales son exactos y 〜のですが suaviza la solicitud.",
+              "nl": "Onberispelijk bestuurlijk N2-Japans! 〜しまして leidt de situatie netjes in, de officiële termen kloppen exact en 〜のですが verzacht het verzoek."
             },
             "npcReact": "承知いたしました。ご来日おめでとうございます！それでは書類を確認させていただきますね。"
           }
@@ -1741,9 +1741,9 @@
             "tier": "best",
             "feedback": {
               "zh-TW": "極致道地！「きにゅうはすませました」（已填妥）、「いんかんのかわりにしょめいでもよろしいでしょうか」（用簽名代替印章可以嗎）完全是標準官方窗口高級日語！",
-              "en": "Masterclass phrasing! 記入は済ませました ('finished filling out') plus 印鑑の代わりに署名でもよろしいでしょうか ('is a signature okay instead of a seal?') is gold-standard B2.",
-              "es": "¡Fraseo magistral! 記入は済ませました y 印鑑の代わりに署名でもよろしいでしょうか son puro nivel B2.",
-              "nl": "Meesterlijk geformuleerd! 記入は済ませました en 印鑑の代わりに署名でもよろしいでしょうか zijn topniveau B2."
+              "en": "Masterclass phrasing! 記入は済ませました ('finished filling out') plus 印鑑の代わりに署名でもよろしいでしょうか ('is a signature okay instead of a seal?') is gold-standard N2.",
+              "es": "¡Fraseo magistral! 記入は済ませました y 印鑑の代わりに署名でもよろしいでしょうか son puro nivel N2.",
+              "nl": "Meesterlijk geformuleerd! 記入は済ませました en 印鑑の代わりに署名でもよろしいでしょうか zijn topniveau N2."
             },
             "npcReact": "はい、ご署名で全く問題ございません！きれいにご記入いただきありがとうございます。"
           },
@@ -1876,10 +1876,10 @@
             },
             "tier": "best",
             "feedback": {
-              "zh-TW": "B2 行政語彙大滿貫！「のうふしょ」（繳費單）、「ごじつゆうそう」（日後郵寄）、「こうざふりかえ」（帳戶自動扣款），完全像在日本生活多年的老手！",
-              "en": "B2 vocabulary grand slam! 納付書 (payment slip), 後日郵送 (mailed later), and 口座振替 (bank auto-debit) show total real-world fluency.",
-              "es": "¡Pleno de vocabulario B2! 納付書 (boleta), 後日郵送 (envío posterior) y 口座振替 (domiciliación) demuestran dominio real.",
-              "nl": "B2-woordenschat van topniveau! 納付書 (betaalstrook), 後日郵送 (later per post) en 口座振替 (automatische incasso) klinken geweldig."
+              "zh-TW": "N2 行政語彙大滿貫！「のうふしょ」（繳費單）、「ごじつゆうそう」（日後郵寄）、「こうざふりかえ」（帳戶自動扣款），完全像在日本生活多年的老手！",
+              "en": "N2 vocabulary grand slam! 納付書 (payment slip), 後日郵送 (mailed later), and 口座振替 (bank auto-debit) show total real-world fluency.",
+              "es": "¡Pleno de vocabulario N2! 納付書 (boleta), 後日郵送 (envío posterior) y 口座振替 (domiciliación) demuestran dominio real.",
+              "nl": "N2-woordenschat van topniveau! 納付書 (betaalstrook), 後日郵送 (later per post) en 口座振替 (automatische incasso) klinken geweldig."
             },
             "npcReact": "はい、来月中に納付書が郵送されます。コンビニでもお支払いいただけますし、口座開設後に口座振替へ切り替えることもできますよ。"
           },
@@ -1894,9 +1894,9 @@
             "tier": "ok",
             "feedback": {
               "zh-TW": "實用又直接！如果在開頭加一句感謝說明，並具體問到超商或帳戶扣款（こうざふりかえ），表達會更有深度與禮貌。",
-              "en": "Practical and direct! Thanking the clerk first and asking specifically about konbini payment or 口座振替 (auto-debit) makes it shine at B2.",
-              "es": "Práctico y directo; agradecer primero y mencionar el konbini o 口座振替 lo eleva a nivel B2.",
-              "nl": "Praktisch en duidelijk; eerst bedanken en specifiek vragen naar konbini of 口座振替 tilt het naar B2."
+              "en": "Practical and direct! Thanking the clerk first and asking specifically about konbini payment or 口座振替 (auto-debit) makes it shine at N2.",
+              "es": "Práctico y directo; agradecer primero y mencionar el konbini o 口座振替 lo eleva a nivel N2.",
+              "nl": "Praktisch en duidelijk; eerst bedanken en specifiek vragen naar konbini of 口座振替 tilt het naar N2."
             },
             "npcReact": "後日ご自宅に納付書が届きますので、コンビニや銀行でお支払いいただけますよ。"
           },
@@ -2030,9 +2030,9 @@
             "tier": "best",
             "feedback": {
               "zh-TW": "完美收官！「しょうちいたしました」（謹遵辦理／明白了）、「おまちしております」（恭候）加上確認後續窗口，展現高階日語的從容與周到！",
-              "en": "A masterly B2 finish! 承知いたしました, お待ちしております, and checking for any remaining counters shows both grace and sharp practical sense.",
-              "es": "¡Final magistral de B2! 承知いたしました, お待ちしております y confirmar si faltan ventanillas demuestra elegancia y previsión.",
-              "nl": "Een meesterlijke B2-afsluiting! 承知いたしました, お待ちしております en checken of er nog een balie volgt toont klasse en overzicht."
+              "en": "A masterly N2 finish! 承知いたしました, お待ちしております, and checking for any remaining counters shows both grace and sharp practical sense.",
+              "es": "¡Final magistral de N2! 承知いたしました, お待ちしております y confirmar si faltan ventanillas demuestra elegancia y previsión.",
+              "nl": "Een meesterlijke N2-afsluiting! 承知いたしました, お待ちしております en checken of er nog een balie volgt toont klasse en overzicht."
             },
             "npcReact": "こちらが終わりましたら、お隣の国民健康保険窓口へご案内いたします。本日はおつかれさまでした！"
           },
@@ -2046,10 +2046,10 @@
             },
             "tier": "ok",
             "feedback": {
-              "zh-TW": "親切自然沒問題！想衝刺 B2 敬語的話，可以把「わかりました」升級為「しょうちいたしました」，並順口確認下一步窗口流程。",
-              "en": "Warm and natural! For full B2 polish, upgrade わかりました to 承知いたしました and confirm if any other counters come next.",
-              "es": "Cercano y natural; para un nivel B2 completo, cambia わかりました por 承知いたしました y pregunta por los siguientes pasos.",
-              "nl": "Vriendelijk en natuurlijk; voor echt B2-niveau kun je わかりました opwaarderen naar 承知いたしました."
+              "zh-TW": "親切自然沒問題！想衝刺 N2 敬語的話，可以把「わかりました」升級為「しょうちいたしました」，並順口確認下一步窗口流程。",
+              "en": "Warm and natural! For full N2 polish, upgrade わかりました to 承知いたしました and confirm if any other counters come next.",
+              "es": "Cercano y natural; para un nivel N2 completo, cambia わかりました por 承知いたしました y pregunta por los siguientes pasos.",
+              "nl": "Vriendelijk en natuurlijk; voor echt N2-niveau kun je わかりました opwaarderen naar 承知いたしました."
             },
             "npcReact": "ありがとうございます。準備ができ次第、十二番でお呼びいたしますね。"
           }

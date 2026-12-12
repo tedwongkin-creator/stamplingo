@@ -2984,10 +2984,10 @@
       "icon": "💬",
       "nativeTitle": "ようだ・らしい・はずだ・わけではない",
       "title": {
-        "en": "B2 Nuance, Inference & Softening",
-        "nl": "B2-nuance, afleiding & verzachting",
-        "zh-TW": "B2 語氣推量與委婉表達（ようだ・らしい・はずだ・わけではない）",
-        "es": "Matices B2, inferencia y suavizado"
+        "en": "N2 Nuance, Inference & Softening",
+        "nl": "N2-nuance, afleiding & verzachting",
+        "zh-TW": "N2 語氣推量與委婉表達（ようだ・らしい・はずだ・わけではない）",
+        "es": "Matices N2, inferencia y suavizado"
       },
       "summary": {
         "en": "Sound natural in adult Japanese conversations by distinguishing direct impressions (ようだ), hearsay (らしい), logical expectations (はずだ), and partial negation (わけではない).",
@@ -3260,10 +3260,10 @@
             "es": "Expectativa («seguro que lo envié...»), ¡pero la realidad la contradice!"
           },
           "explain": {
-            "en": "～はずなのに is a powerhouse B2 pattern for \"it's supposed to be X, yet...\"!",
-            "nl": "～はずなのに is een belangrijk B2-patroon voor \"het zou X moeten zijn, maar toch...\".",
-            "zh-TW": "「～はずなのに」是 B2 高頻句型，表達「照理明明……卻……」。",
-            "es": "«～はずなのに» es un patrón B2 clave para «se supone que X, y sin embargo...»."
+            "en": "～はずなのに is a powerhouse N2 pattern for \"it's supposed to be X, yet...\"!",
+            "nl": "～はずなのに is een belangrijk N2-patroon voor \"het zou X moeten zijn, maar toch...\".",
+            "zh-TW": "「～はずなのに」是 N2 高頻句型，表達「照理明明……卻……」。",
+            "es": "«～はずなのに» es un patrón N2 clave para «se supone que X, y sin embargo...»."
           }
         },
         {
@@ -3373,10 +3373,10 @@
             "es": "Ordena: «Que un restaurante sea caro no significa necesariamente que sea rico.»"
           },
           "explain": {
-            "en": "必ず〜わけではない (\"not necessarily\") is one of the most useful B2 collocations.",
-            "nl": "必ず〜わけではない (\"niet per se\") is een van de handigste B2-combinaties.",
-            "zh-TW": "「必ず～わけではない」（不一定……）是 B2 討論觀點時極實用的固定搭配。",
-            "es": "«必ず〜わけではない» («no necesariamente») es una de las colocaciones B2 más útiles."
+            "en": "必ず〜わけではない (\"not necessarily\") is one of the most useful N2 collocations.",
+            "nl": "必ず〜わけではない (\"niet per se\") is een van de handigste N2-combinaties.",
+            "zh-TW": "「必ず～わけではない」（不一定……）是 N2 討論觀點時極實用的固定搭配。",
+            "es": "«必ず〜わけではない» («no necesariamente») es una de las colocaciones N2 más útiles."
           }
         },
         {

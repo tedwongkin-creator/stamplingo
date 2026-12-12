@@ -196,7 +196,7 @@
       pickText(daily.title)
     )}</h2>
           <p class="daily-reading-meta">
-            <span class="badge badge-level">${escapeHtml(daily.level)}</span>
+            <span class="badge badge-level">${escapeHtml(window.I18n.getLevelShort(daily.level))}</span>
             <span>⏱ ~${st.mins} min · ${st.words} words</span>
           </p>
           <button type="button" class="btn btn-primary btn-sm" id="btn-open-daily-reading" data-open-passage="${escapeHtml(
@@ -243,7 +243,7 @@
             <div class="grammar-unit-top">
               <div class="grammar-unit-icon-wrap">
                 <span class="grammar-unit-icon">${p.icon}</span>
-                <span class="badge badge-level">${escapeHtml(p.level)}</span>
+                <span class="badge badge-level">${escapeHtml(window.I18n.getLevelShort(p.level))}</span>
                 ${
                   prog.clozeDone
                     ? `<span class="badge badge-mastered">📝 ${escapeHtml(
@@ -721,7 +721,7 @@
       <div class="grammar-lesson-hero reading-hero">
         <div class="grammar-lesson-badges">
           <span class="grammar-hero-icon">${passage.icon}</span>
-          <span class="badge badge-level">${escapeHtml(passage.level)}</span>
+          <span class="badge badge-level">${escapeHtml(window.I18n.getLevelShort(passage.level))}</span>
           <span class="grammar-hero-native">${escapeHtml(passage.nativeTitle)}</span>
           <span class="reading-hero-stat">⏱ ~${st.mins} min · ${st.words} words</span>
         </div>
