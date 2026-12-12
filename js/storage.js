@@ -82,6 +82,10 @@
       theme: 'auto',
       showPron: true,
       autoSpeak: true,
+      showFurigana: true,
+      onboardingDone: false,
+      travelerName: '',
+      dailyGoalMin: 5,
       speechRate: 0.8,
       muted: false,
       installTipDismissed: false,
@@ -131,6 +135,18 @@
       }
       if (typeof parsed.autoSpeak === 'boolean') {
         merged.autoSpeak = parsed.autoSpeak;
+      }
+      if (typeof parsed.showFurigana === 'boolean') {
+        merged.showFurigana = parsed.showFurigana;
+      }
+      if (typeof parsed.onboardingDone === 'boolean') {
+        merged.onboardingDone = parsed.onboardingDone;
+      }
+      if (typeof parsed.travelerName === 'string') {
+        merged.travelerName = parsed.travelerName.slice(0, 28);
+      }
+      if (typeof parsed.dailyGoalMin === 'number' && [5, 10, 15].includes(parsed.dailyGoalMin)) {
+        merged.dailyGoalMin = parsed.dailyGoalMin;
       }
       if (typeof parsed.speechRate === 'number' && ALLOWED_SPEEDS.includes(parsed.speechRate)) {
         merged.speechRate = parsed.speechRate;
@@ -934,6 +950,131 @@
     dismissInstallTip() {
       state.installTipDismissed = true;
       saveState();
+    },
+
+    getShowFurigana() {
+      return state.showFurigana !== false;
+    },
+
+    setShowFurigana(val) {
+      state.showFurigana = Boolean(val);
+      saveState();
+      return state.showFurigana;
+    },
+
+    isOnboardingDone() {
+      if (state.onboardingDone) return true;
+      // Existing returning users who already earned XP should never be interrupted
+      if ((state.globalXp || 0) > 0) return true;
+      for (const b of Object.values(state.courses || {})) {
+        if (b && (b.xp > 0 || Object.keys(b.wordProgress || {}).length > 0)) return true;
+      }
+      return false;
+    },
+
+    setOnboardingDone(val = true) {
+      state.onboardingDone = Boolean(val);
+      saveState();
+    },
+
+    getTravelerName() {
+      return (state.travelerName || '').trim();
+    },
+
+    setTravelerName(name) {
+      state.travelerName = String(name || '').trim().slice(0, 28);
+      saveState();
+      return state.travelerName;
+    },
+
+    getDailyGoalMin() {
+      return [5, 10, 15].includes(state.dailyGoalMin) ? state.dailyGoalMin : 5;
+    },
+
+    setDailyGoalMin(mins) {
+      const n = Number(mins);
+      state.dailyGoalMin = [5, 10, 15].includes(n) ? n : 5;
+      saveState();
+      return state.dailyGoalMin;
+    },
+
+    getPassportOverview() {
+      const courses = window.CourseRegistry ? window.CourseRegistry.getAll() : [];
+      let totalMastered = 0;
+      let totalLevelStamps = 0;
+      let totalRoleplayStamps = 0;
+      let bestStreak = 0;
+      let totalXp = 0;
+
+      const items = courses.map((cfg) => {
+        const b = ensureCourseBucket(cfg.id);
+        const xp = b.xp || 0;
+        totalXp += xp;
+        const streak = getActiveStreak(cfg.id);
+        if (streak > bestStreak) bestStreak = streak;
+
+        let mastered = 0;
+        for (const p of Object.values(b.wordProgress || {})) {
+          if (p && p.mastered) mastered += 1;
+        }
+        totalMastered += mastered;
+
+        const levelStamps = cfg.levels.map((lv) => {
+          const ex = (b.examBadges && b.examBadges[lv]) || {};
+          const passed = Boolean(ex.passed);
+          if (passed) totalLevelStamps += 1;
+          const displayLv =
+            cfg.levelDisplay && cfg.levelDisplay[lv]
+              ? typeof cfg.levelDisplay[lv] === 'string'
+                ? cfg.levelDisplay[lv]
+                : cfg.levelDisplay[lv]['zh-TW'] || lv
+              : lv;
+          return {
+            level: lv,
+            displayLevel: displayLv,
+            passed,
+            bestScore: ex.bestScore || 0,
+          };
+        });
+
+        const rpEntries = Object.entries(b.roleplayProgress || {}).filter(
+          ([, v]) => v && v.completed
+        );
+        totalRoleplayStamps += rpEntries.length;
+
+        const phonicsDone = Object.values(b.phonicsProgress || {}).filter(
+          (v) => v && v.completed
+        ).length;
+
+        return {
+          id: cfg.id,
+          flag: cfg.flag,
+          shortCode: cfg.shortCode,
+          stampCode: cfg.stampCode || cfg.shortCode,
+          destCode: cfg.destCode || cfg.shortCode,
+          levelRange: cfg.levelRange,
+          targetName: cfg.targetName,
+          themeColor: cfg.themeColor,
+          xp,
+          streak,
+          mastered,
+          levelStamps,
+          roleplayCleared: rpEntries.length,
+          phonicsCleared: phonicsDone,
+        };
+      });
+
+      return {
+        travelerName: this.getTravelerName() || 'TRAVELER',
+        dailyGoalMin: this.getDailyGoalMin(),
+        totalXp: Math.max(state.globalXp || 0, totalXp),
+        totalMastered,
+        totalLevelStamps,
+        totalRoleplayStamps,
+        totalStamps: totalLevelStamps + totalRoleplayStamps,
+        bestStreak,
+        courses: items,
+      };
     },
 
     exportBackupJson() {

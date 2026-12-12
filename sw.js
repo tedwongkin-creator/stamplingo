@@ -1,10 +1,11 @@
-const CACHE_NAME = 'stamplingo-v9';
+const CACHE_NAME = 'stamplingo-v10';
 
 const APP_SHELL_ASSETS = [
   './',
   './styles.css',
   './manifest.json',
   './js/config.js',
+  './data/emergency.js',
   './courses/registry.js',
   './courses/loader.js',
   './courses/es/vocab.js',
@@ -46,6 +47,9 @@ const APP_SHELL_ASSETS = [
   './js/grammar.js',
   './js/reading.js',
   './js/roleplay.js',
+  './js/passport.js',
+  './js/emergency.js',
+  './js/commute.js',
   './js/app.js',
   './icons/apple-touch-icon.png',
   './icons/icon-192.png',

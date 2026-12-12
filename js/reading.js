@@ -451,6 +451,10 @@
         .join('')}</div>`;
     }
 
+    const course = window.Storage ? window.Storage.getActiveCourse() : null;
+    const isCjk = Boolean(course && course.scriptMode === 'cjk');
+    const showFuri = window.Storage && window.Storage.getShowFurigana ? window.Storage.getShowFurigana() : true;
+
     return `
       <div class="panel reading-panel">
         <div class="reading-toolbar">
@@ -476,6 +480,15 @@
                 rState.viewMode === 'lines' ? 'is-active' : ''
               }" data-rmode="lines">🔎 ${escapeHtml(t('readingViewLines'))}</button>
             </div>
+            ${
+              isCjk
+                ? `<button type="button" class="btn btn-ghost btn-sm ${
+                    showFuri ? 'is-active-soft' : ''
+                  }" id="btn-rd-toggle-furigana">あ ${escapeHtml(
+                    showFuri ? t('readingFuriganaOn') : t('readingFuriganaOff')
+                  )}</button>`
+                : ''
+            }
             <button type="button" class="btn btn-ghost btn-sm ${
               rState.showAllTrans ? 'is-active-soft' : ''
             }" id="btn-rd-toggle-trans">
@@ -782,6 +795,15 @@
     if (transBtn) {
       transBtn.addEventListener('click', () => {
         rState.showAllTrans = !rState.showAllTrans;
+        renderDetail();
+      });
+    }
+
+    const furiBtn = document.getElementById('btn-rd-toggle-furigana');
+    if (furiBtn) {
+      furiBtn.addEventListener('click', () => {
+        const next = !(window.Storage && window.Storage.getShowFurigana());
+        if (window.Storage) window.Storage.setShowFurigana(next);
         renderDetail();
       });
     }

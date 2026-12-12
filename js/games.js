@@ -251,7 +251,7 @@
                     : ''
                 }
               </div>
-              <div class="flashcard-word">${escapeHtml(word.target)}</div>
+              <div class="flashcard-word">${window.I18n.formatTargetHtml(word.target)}</div>
               ${showPron() && word.pron ? `<div class="word-pron-pill">${escapeHtml(word.pron)}</div>` : ''}
               <div class="flashcard-audio-row">
                 <button class="btn-icon-pill" id="fc-speak-btn" type="button">
@@ -269,7 +269,7 @@
                 <span class="badge badge-pos">${escapeHtml(posLabel)}</span>
                 <span class="badge badge-level">${escapeHtml(window.I18n.getLevelShort(word.level))}</span>
               </div>
-              <div class="flashcard-back-target">${escapeHtml(word.target)}</div>
+              <div class="flashcard-back-target">${window.I18n.formatTargetHtml(word.target)}</div>
               ${showPron() && word.pron ? `<div class="word-pron-pill">${escapeHtml(word.pron)}</div>` : ''}
               <div class="flashcard-meaning">${escapeHtml(meaning)}</div>
               ${warning ? `<div class="word-warning-box">${escapeHtml(warning)}</div>` : ''}
@@ -438,7 +438,7 @@
                 <span class="badge badge-level">${escapeHtml(window.I18n.getLevelShort(word.level))}</span>
                 ${srsMetaBadge}
               </div>
-              <div class="flashcard-word">${escapeHtml(word.target)}</div>
+              <div class="flashcard-word">${window.I18n.formatTargetHtml(word.target)}</div>
               ${showPron() && word.pron ? `<div class="word-pron-pill">${escapeHtml(word.pron)}</div>` : ''}
               <div class="flashcard-audio-row">
                 <button class="btn-icon-pill" id="srs-speak-btn" type="button">
@@ -457,7 +457,7 @@
                 <span class="badge badge-level">${escapeHtml(window.I18n.getLevelShort(word.level))}</span>
                 ${srsMetaBadge}
               </div>
-              <div class="flashcard-back-target">${escapeHtml(word.target)}</div>
+              <div class="flashcard-back-target">${window.I18n.formatTargetHtml(word.target)}</div>
               ${showPron() && word.pron ? `<div class="word-pron-pill">${escapeHtml(word.pron)}</div>` : ''}
               <div class="flashcard-meaning">${escapeHtml(meaning)}</div>
               ${warning ? `<div class="word-warning-box">${escapeHtml(warning)}</div>` : ''}
@@ -605,7 +605,7 @@
     let questionBodyHtml = '';
     if (dir === 'forward') {
       questionBodyHtml = `
-        <div class="quiz-main-word">${escapeHtml(word.target)}</div>
+        <div class="quiz-main-word">${window.I18n.formatTargetHtml(word.target)}</div>
         ${showPron() && word.pron ? `<div class="word-pron-pill">${escapeHtml(word.pron)}</div>` : ''}
         <div class="quiz-audio-controls">
           <button class="btn-icon-pill" id="quiz-speak-btn" type="button">🔊 ${escapeHtml(
@@ -806,7 +806,7 @@
             type="button"
             ${matched ? 'disabled' : ''}
           >
-            <span class="match-tile-text">${escapeHtml(word.target)}</span>
+            <span class="match-tile-text">${window.I18n.formatTargetHtml(word.target)}</span>
             <span class="match-audio-tag" data-speak="${escapeHtml(word.target)}" title="${escapeHtml(
           t('listenTitle')
         )}">🔊</span>
@@ -1295,7 +1295,7 @@
             <span class="badge badge-pos">${escapeHtml(posLabel)}</span>
           </div>
           <p class="quiz-prompt">${escapeHtml(t('quizPromptForward'))}</p>
-          <div class="quiz-main-word">${escapeHtml(word.target)}</div>
+          <div class="quiz-main-word">${window.I18n.formatTargetHtml(word.target)}</div>
           ${showPron() && word.pron ? `<div class="word-pron-pill">${escapeHtml(word.pron)}</div>` : ''}
           <div class="quiz-audio-controls">
             <button class="btn-icon-pill" id="exam-speak-btn" type="button">🔊 ${escapeHtml(

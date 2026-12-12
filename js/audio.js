@@ -141,6 +141,67 @@
       } catch (e) {}
     },
 
+    speakInLang(text, uiLangCode, options = {}) {
+      const langMap = {
+        'zh-TW': 'zh-TW',
+        en: 'en-US',
+        es: 'es-ES',
+        nl: 'nl-NL',
+        ja: 'ja-JP',
+        de: 'de-DE',
+      };
+      const accent = langMap[uiLangCode] || uiLangCode || 'en-US';
+      const prefix = accent.split('-')[0].toLowerCase();
+      if (!text || !('speechSynthesis' in window)) {
+        if (typeof options.onEnd === 'function') options.onEnd();
+        return false;
+      }
+      try {
+        speechSeq += 1;
+        const mySeq = speechSeq;
+        window.speechSynthesis.cancel();
+
+        const utter = new SpeechSynthesisUtterance(text);
+        activeUtterance = utter;
+
+        if (!cachedVoices.length) refreshVoices();
+        let bestVoice = null;
+        let bestScore = -Infinity;
+        for (const v of cachedVoices) {
+          if (!v.lang || !v.lang.toLowerCase().replace('_', '-').startsWith(prefix)) continue;
+          const s = scoreVoice(v, accent, prefix);
+          if (s > bestScore) {
+            bestScore = s;
+            bestVoice = v;
+          }
+        }
+        if (bestVoice) {
+          utter.voice = bestVoice;
+          utter.lang = bestVoice.lang || accent;
+        } else {
+          utter.lang = accent;
+        }
+        const rate = typeof options.rate === 'number' ? options.rate : 1.0;
+        utter.rate = Math.max(0.5, Math.min(1.2, rate));
+        utter.pitch = 1.0;
+
+        let settled = false;
+        const finish = () => {
+          if (settled || mySeq !== speechSeq) return;
+          settled = true;
+          if (activeUtterance === utter) activeUtterance = null;
+          if (typeof options.onEnd === 'function') options.onEnd();
+        };
+        utter.onend = finish;
+        utter.onerror = finish;
+        window.speechSynthesis.speak(utter);
+        return true;
+      } catch (e) {
+        if (typeof options.onEnd === 'function') options.onEnd();
+        return false;
+      }
+    },
+
     speak(text, options = {}) {
       if (!text) return false;
       if (!('speechSynthesis' in window)) return false;

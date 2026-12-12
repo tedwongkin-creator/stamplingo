@@ -39,8 +39,51 @@
   }
 
   const CJK_CHAR_RE = /[\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF\u30FC]/;
+  const KANJI_RE = /[\u4E00-\u9FFF]/;
   let cachedCjkKeysRef = null;
   let cachedCjkSortedKeys = [];
+
+  function formatRubyHtml(token, entry) {
+    const showFuri = window.Storage && window.Storage.getShowFurigana ? window.Storage.getShowFurigana() : true;
+    if (!showFuri || !entry || !entry.base || !KANJI_RE.test(token)) {
+      return escapeHtml(token);
+    }
+    const m = String(entry.base).trim().match(/^([\u3040-\u309F\u30A0-\u30FF\u30FC]+)/);
+    if (!m) return escapeHtml(token);
+    const kana = m[1];
+    if (!kana || kana === token) return escapeHtml(token);
+
+    // Strip shared leading & trailing kana so furigana sits cleanly over the kanji portion
+    let tStart = 0;
+    let kStart = 0;
+    while (
+      tStart < token.length &&
+      kStart < kana.length &&
+      token[tStart] === kana[kStart] &&
+      !KANJI_RE.test(token[tStart])
+    ) {
+      tStart += 1;
+      kStart += 1;
+    }
+    let tEnd = token.length;
+    let kEnd = kana.length;
+    while (
+      tEnd > tStart &&
+      kEnd > kStart &&
+      token[tEnd - 1] === kana[kEnd - 1] &&
+      !KANJI_RE.test(token[tEnd - 1])
+    ) {
+      tEnd -= 1;
+      kEnd -= 1;
+    }
+    const coreTok = token.slice(tStart, tEnd);
+    const coreKana = kana.slice(kStart, kEnd);
+    if (!coreTok || !coreKana || coreTok === coreKana) return escapeHtml(token);
+
+    return `${escapeHtml(token.slice(0, tStart))}<ruby class="ja-ruby">${escapeHtml(
+      coreTok
+    )}<rt>${escapeHtml(coreKana)}</rt></ruby>${escapeHtml(token.slice(tEnd))}`;
+  }
 
   function getSortedCjkKeys() {
     const gloss = getActiveGlossary();
@@ -181,11 +224,12 @@
         }
         const meaning = getMeaning(entry);
         const titleAttr = entry.base ? `${meaning} (${entry.base})` : meaning;
+        const innerHtml = getCourseConfig().scriptMode === 'cjk' ? formatRubyHtml(part, entry) : escapeHtml(part);
         return `<button type="button" class="ex-word ${isTarget ? 'is-target' : ''}" data-ex-token="${escapeHtml(
           lower
         )}" data-ex-raw="${escapeHtml(part)}" data-ex-uid="${uid}" title="${escapeHtml(
           titleAttr
-        )}">${escapeHtml(part)}</button>`;
+        )}">${innerHtml}</button>`;
       })
       .join('');
   }

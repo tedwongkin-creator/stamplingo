@@ -46,7 +46,7 @@ def check_static():
 
 def check_runtime():
     used_t_keys = set()
-    for jf in ["js/app.js", "js/games.js", "js/phonics.js", "js/grammar.js", "js/reading.js", "js/roleplay.js", "js/glossary.js", "js/i18n.js"]:
+    for jf in ["js/app.js", "js/games.js", "js/phonics.js", "js/grammar.js", "js/reading.js", "js/roleplay.js", "js/glossary.js", "js/passport.js", "js/emergency.js", "js/commute.js", "js/i18n.js"]:
         txt = open(os.path.join(ROOT, jf)).read()
         used_t_keys.update(re.findall(r"\bt\(\s*'([a-zA-Z0-9_]+)'", txt))
         used_t_keys.update(re.findall(r"I18n\.t\(\s*'([a-zA-Z0-9_]+)'", txt))
@@ -67,6 +67,7 @@ globalThis.document = {{
 }};
 
 load('{ROOT}/js/config.js');
+load('{ROOT}/data/emergency.js');
 load('{ROOT}/courses/registry.js');
 load('{ROOT}/courses/loader.js');
 for (const cfg of CourseRegistry.getAll()) {{
@@ -74,7 +75,7 @@ for (const cfg of CourseRegistry.getAll()) {{
     load('{ROOT}/courses/' + cfg.id + '/' + mod);
   }}
 }}
-for (const s of ['js/storage.js','js/i18n.js','js/audio.js','js/glossary.js','js/games.js','js/phonics.js','js/grammar.js','js/reading.js','js/roleplay.js','js/app.js']) {{
+for (const s of ['js/storage.js','js/i18n.js','js/audio.js','js/glossary.js','js/games.js','js/phonics.js','js/grammar.js','js/reading.js','js/roleplay.js','js/passport.js','js/emergency.js','js/commute.js','js/app.js']) {{
   load('{ROOT}/' + s);
 }}
 
@@ -89,6 +90,21 @@ for (const lg of langs) {{
 }}
 if (missingI18n.length) throw new Error('Missing i18n keys: ' + JSON.stringify(missingI18n));
 print('[I18N] ' + usedKeys.length + ' UI keys verified across ' + langs.join('/') + ' (0 missing)');
+
+// Validate Emergency Pocket Cards
+let emMissing = 0;
+let emCount = 0;
+for (const cfg of CourseRegistry.getAll()) {{
+  const d = EmergencyCards.destinations[cfg.id];
+  if (!d || !d.hotlines || !d.cards || d.cards.length < 15) throw new Error('Emergency missing/incomplete for ' + cfg.id);
+  emCount += d.cards.length;
+  for (const lg of langs) {{
+    for (const h of d.hotlines) if (!h.label[lg]) emMissing++;
+    for (const c of d.cards) if (!c.meaning[lg] || !c.tip[lg] || !c.pron) emMissing++;
+  }}
+}}
+if (emMissing > 0) throw new Error('Emergency has ' + emMissing + ' missing 4-lang fields');
+print('[EMERGENCY] ' + emCount + ' survival cards across 5 destinations verified (0 missing)');
 
 for (const cfg of CourseRegistry.getAll()) {{
   const cid = cfg.id;

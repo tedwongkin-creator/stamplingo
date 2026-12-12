@@ -5987,3 +5987,924 @@ body.is-dark .install-tip {
     justify-self: center;
   }
 }
+
+
+/* ==========================================================================
+   StampLingo v2.4 — Article Colors, Furigana, Onboarding, Passport Book,
+   Emergency Pocket Card & Commute Auto-Loop Audio Mode
+   ========================================================================== */
+
+/* 1. Topbar Emergency Pill + Hero Glass Pills */
+.ctrl-emergency {
+  background: rgba(201, 56, 46, 0.11);
+  border-color: rgba(201, 56, 46, 0.35);
+  color: #b42318;
+  font-weight: 800;
+}
+
+.ctrl-emergency:hover {
+  background: rgba(201, 56, 46, 0.18);
+  border-color: rgba(201, 56, 46, 0.55);
+}
+
+body.is-dark .ctrl-emergency {
+  background: rgba(229, 107, 107, 0.18);
+  border-color: rgba(229, 107, 107, 0.42);
+  color: #ffb4b4;
+}
+
+.hero-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.btn-hero-glass {
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: #ffffff;
+  backdrop-filter: blur(6px);
+}
+
+.btn-hero-glass:hover {
+  background: rgba(255, 255, 255, 0.24);
+  border-color: rgba(255, 255, 255, 0.46);
+  color: #ffffff;
+}
+
+.ruta-head-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* 2. German (der/die/das), Dutch (de/het), Spanish (el/la) Article Color-Coding */
+.art-chip {
+  display: inline-block;
+  padding: 0.05em 0.42em;
+  border-radius: 7px;
+  font-weight: 800;
+  font-size: 0.86em;
+  line-height: 1.25;
+  vertical-align: baseline;
+  margin-right: 0.06em;
+}
+
+.art-der,
+.art-nl-de,
+.art-es-m {
+  background: rgba(37, 99, 235, 0.13);
+  color: #1d4ed8;
+}
+
+.art-die,
+.art-es-f {
+  background: rgba(220, 38, 38, 0.13);
+  color: #b91c1c;
+}
+
+.art-das {
+  background: rgba(22, 163, 74, 0.14);
+  color: #15803d;
+}
+
+.art-nl-het {
+  background: rgba(217, 119, 6, 0.16);
+  color: #b45309;
+}
+
+body.is-dark .art-der,
+body.is-dark .art-nl-de,
+body.is-dark .art-es-m {
+  background: rgba(96, 165, 250, 0.22);
+  color: #93c5fd;
+}
+
+body.is-dark .art-die,
+body.is-dark .art-es-f {
+  background: rgba(248, 113, 113, 0.22);
+  color: #fca5a5;
+}
+
+body.is-dark .art-das {
+  background: rgba(74, 222, 128, 0.2);
+  color: #86efac;
+}
+
+body.is-dark .art-nl-het {
+  background: rgba(251, 191, 36, 0.22);
+  color: #fcd34d;
+}
+
+/* 3. Japanese Ruby Furigana Typography */
+ruby.ja-ruby {
+  ruby-position: over;
+  ruby-align: center;
+}
+
+ruby.ja-ruby rt {
+  font-size: 0.54em;
+  font-weight: 600;
+  color: var(--text-muted);
+  letter-spacing: 0.02em;
+  line-height: 1;
+  user-select: none;
+}
+
+.article-paragraph,
+.ex-sentence-line {
+  line-height: 2.1;
+}
+
+/* 4. 30-Second New Traveler Onboarding Modal */
+.modal-onboarding {
+  max-width: 580px;
+  padding: 24px 26px;
+}
+
+.ob-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.ob-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--primary);
+  margin-bottom: 4px;
+}
+
+.ob-title {
+  margin: 0 0 6px;
+  font-family: var(--font-display);
+  font-size: 1.32rem;
+}
+
+.ob-subtitle {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.ob-steps-bar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin: 16px 0 18px;
+}
+
+.ob-step-dot {
+  height: 5px;
+  border-radius: 99px;
+  background: var(--border);
+  transition: background-color 0.2s ease;
+}
+
+.ob-step-dot.is-active,
+.ob-step-dot.is-done {
+  background: var(--primary);
+}
+
+.ob-step-heading {
+  margin: 0 0 12px;
+  font-size: 1rem;
+}
+
+.ob-dest-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.ob-dest-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 13px;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--border);
+  background: var(--surface-soft);
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.ob-dest-card:hover {
+  border-color: var(--primary);
+}
+
+.ob-dest-card.is-active {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+  box-shadow: 0 0 0 2px rgba(201, 74, 50, 0.15);
+}
+
+.ob-dest-flag {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.ob-dest-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.ob-dest-info strong {
+  font-size: 0.94rem;
+}
+
+.ob-dest-info small {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.ob-check {
+  color: var(--primary);
+  font-weight: 800;
+}
+
+.ob-name-group {
+  margin-top: 14px;
+}
+
+.ob-sub-label {
+  font-size: 0.86rem;
+  font-weight: 700;
+  margin: 16px 0 8px;
+  color: var(--text-muted);
+}
+
+.ob-goal-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.ob-goal-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 12px 8px;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--border);
+  background: var(--surface-soft);
+  color: var(--text);
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ob-goal-card.is-active {
+  border-color: var(--blue);
+  background: var(--blue-soft);
+  color: var(--blue);
+}
+
+.ob-goal-ico {
+  font-size: 1.3rem;
+}
+
+.ob-mini-pass {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(135deg, var(--hero-from), var(--hero-to));
+  color: #ffffff;
+  font-size: 0.84rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.ob-mini-holder {
+  font-family: var(--font-mono);
+  color: #f4d38b;
+  font-size: 0.78rem;
+}
+
+.ob-path-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ob-path-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 13px 15px;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--border);
+  background: var(--surface-soft);
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+}
+
+.ob-path-card strong {
+  font-size: 0.95rem;
+}
+
+.ob-path-card span {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.ob-path-card.is-active {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+}
+
+.ob-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+
+/* 5. My Passport Stamp Book Modal */
+.modal-passport {
+  max-width: 720px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.pb-cover-banner {
+  background: linear-gradient(135deg, #152b44 0%, #244a72 100%);
+  color: #ffffff;
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  margin-bottom: 16px;
+  border: 1px solid rgba(229, 189, 108, 0.35);
+}
+
+.pb-cover-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: #e8c374;
+  letter-spacing: 0.06em;
+  margin-bottom: 10px;
+}
+
+.pb-cover-holder-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.pb-field-lbl {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  opacity: 0.76;
+}
+
+.pb-holder-val {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.pb-name-edit-wrap {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.pb-name-input {
+  width: 150px;
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  font-size: 0.82rem;
+}
+
+.pb-name-input::placeholder {
+  color: rgba(255, 255, 255, 0.62);
+}
+
+.pb-stats-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.pb-stat {
+  background: rgba(255, 255, 255, 0.11);
+  border-radius: var(--radius-sm);
+  padding: 9px 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.pb-stat strong {
+  font-size: 1.08rem;
+}
+
+.pb-stat span {
+  font-size: 0.72rem;
+  opacity: 0.84;
+}
+
+.pb-section-title {
+  font-weight: 800;
+  font-size: 0.92rem;
+  margin-bottom: 10px;
+  color: var(--text-muted);
+}
+
+.pb-countries-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pb-country-card {
+  padding: 13px 15px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+}
+
+.pb-country-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.pb-country-id {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pb-flag {
+  font-size: 1.45rem;
+}
+
+.pb-country-id div {
+  display: flex;
+  flex-direction: column;
+}
+
+.pb-country-id small {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.pb-country-meta {
+  display: flex;
+  gap: 10px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  flex-wrap: wrap;
+}
+
+.pb-stamps-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pb-stamp-chip {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 64px;
+  padding: 6px 8px;
+  border-radius: 10px;
+  border: 1.5px dashed var(--border-strong);
+  color: var(--text-light);
+  font-size: 0.74rem;
+}
+
+.pb-stamp-chip strong {
+  font-size: 0.92rem;
+}
+
+.pb-stamp-chip.is-earned {
+  border-style: solid;
+  border-color: var(--primary);
+  background: var(--primary-soft);
+  color: var(--primary);
+  transform: rotate(-3deg);
+}
+
+.pb-stamp-code {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 700;
+}
+
+.pb-actions-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+
+/* 6. Overseas Emergency Pocket Card Modal */
+.modal-emergency {
+  max-width: 780px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.em-top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.em-subtitle {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  flex: 1;
+}
+
+.em-dest-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.em-dest-pill {
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid var(--border);
+  background: var(--surface-soft);
+  color: var(--text);
+  font-weight: 700;
+  font-size: 0.84rem;
+  cursor: pointer;
+}
+
+.em-dest-pill.is-active {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #ffffff;
+}
+
+.em-hotlines-box {
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  background: rgba(201, 56, 46, 0.08);
+  border: 1px solid rgba(201, 56, 46, 0.28);
+  margin-bottom: 12px;
+}
+
+.em-hotlines-title {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: #b42318;
+  margin-bottom: 8px;
+}
+
+body.is-dark .em-hotlines-title {
+  color: #fca5a5;
+}
+
+.em-hotlines-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.em-hotline-pill {
+  display: flex;
+  flex-direction: column;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  text-decoration: none;
+  color: var(--text);
+}
+
+.em-hotline-num {
+  font-family: var(--font-mono);
+  font-weight: 800;
+  font-size: 0.94rem;
+  color: #b42318;
+}
+
+body.is-dark .em-hotline-num {
+  color: #fca5a5;
+}
+
+.em-hotline-lbl {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+.em-cat-row {
+  margin-bottom: 12px;
+}
+
+.em-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.em-card {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+}
+
+.em-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.em-card-audio {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.em-card-target {
+  font-size: 1.04rem;
+  font-weight: 800;
+  line-height: 1.4;
+  color: var(--text);
+}
+
+.em-card-pron {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--blue);
+}
+
+.em-card-meaning {
+  font-size: 0.86rem;
+  color: var(--text);
+}
+
+.em-card-tip {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  background: var(--amber-soft);
+  padding: 6px 9px;
+  border-radius: var(--radius-sm);
+}
+
+.em-card-foot {
+  margin-top: auto;
+  padding-top: 6px;
+}
+
+.em-fullscreen-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+  padding: 24px 16px;
+  border-radius: var(--radius-md);
+  background: var(--surface-soft);
+  border: 2px solid var(--primary);
+  cursor: pointer;
+}
+
+.em-fs-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+}
+
+.em-fs-target {
+  font-size: clamp(1.65rem, 4.6vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.35;
+  color: var(--text);
+  padding: 10px 6px;
+}
+
+.em-fs-pron {
+  font-family: var(--font-mono);
+  font-size: 0.96rem;
+  color: var(--blue);
+}
+
+.em-fs-meaning {
+  font-size: 1.02rem;
+  color: var(--text-muted);
+}
+
+.em-fs-tip {
+  font-size: 0.88rem;
+  background: var(--amber-soft);
+  padding: 9px 14px;
+  border-radius: var(--radius-sm);
+  color: var(--text);
+}
+
+.em-fs-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 6px;
+}
+
+.em-fs-hint {
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--text-light);
+}
+
+/* 7. Commute Hands-Free Audio Loop Modal */
+.modal-commute {
+  max-width: 560px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.cm-source-block {
+  margin-bottom: 14px;
+}
+
+.cm-lbl {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.cm-now-card {
+  padding: 18px;
+  border-radius: var(--radius-md);
+  background: var(--surface-soft);
+  border: 1.5px solid var(--border);
+  text-align: center;
+  margin-bottom: 14px;
+}
+
+.cm-now-card.is-playing {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(201, 74, 50, 0.12);
+}
+
+.cm-now-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.cm-phase-pill {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.cm-now-target {
+  font-family: var(--font-display);
+  font-size: 1.7rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.cm-now-meaning {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--text);
+  margin: 8px 0;
+}
+
+.cm-now-ex {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  text-align: left;
+}
+
+.cm-now-ex-t {
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.cm-now-ex-m {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-top: 3px;
+}
+
+.cm-progress-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  margin: 12px 0 5px;
+}
+
+.cm-transport-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.cm-play-btn {
+  flex: 1;
+}
+
+.cm-nav-btn {
+  min-width: 52px;
+  font-size: 1.1rem;
+}
+
+.cm-controls-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.cm-ctrl-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 11px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.cm-ctrl-wide {
+  grid-column: 1 / -1;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 640px) {
+  .ctrl-em-lbl {
+    display: none;
+  }
+
+  .ob-dest-grid,
+  .em-cards-grid,
+  .em-hotlines-grid,
+  .pb-stats-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .pb-stats-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ob-goal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cm-controls-grid {
+    grid-template-columns: 1fr;
+  }
+}

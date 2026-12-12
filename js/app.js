@@ -316,7 +316,9 @@
       if (lbl) lbl.textContent = t(key);
     }
 
-    // Minimal Right Controls: Accent + Settings Gear
+    // Minimal Right Controls: Emergency + Accent + Settings Gear
+    const emLbl = document.getElementById('btn-emergency-label');
+    if (emLbl) emLbl.textContent = t('emergencyNavBtn');
     const accentObj = course.accents.find((a) => a.code === accent) || course.accents[0];
     const accentBtn = document.getElementById('btn-accent');
     accentBtn.textContent = accentObj.label;
@@ -439,6 +441,9 @@
       <div class="settings-section">
         <div class="settings-label">💾 ${escapeHtml(t('settingsToolsLabel'))}</div>
         <div class="settings-tools-row">
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-settings-onboarding">
+            ${escapeHtml(t('settingsReopenOnboarding'))}
+          </button>
           <button type="button" class="btn btn-ghost btn-sm" id="btn-settings-backup">
             💾 ${escapeHtml(t('backupTitle'))}
           </button>
@@ -502,6 +507,14 @@
       renderSettingsModal();
     });
 
+    const obBtn = document.getElementById('btn-settings-onboarding');
+    if (obBtn) {
+      obBtn.addEventListener('click', () => {
+        closeSettingsModal();
+        launchPassportOnboarding();
+      });
+    }
+
     document.getElementById('btn-settings-backup').addEventListener('click', () => {
       closeSettingsModal();
       openBackupModal();
@@ -555,15 +568,21 @@
           <span class="hero-eyebrow">${course.flag} ${escapeHtml(heroCopy.eyebrow)}</span>
           <h1 class="hero-title">${escapeHtml(heroCopy.title)}</h1>
           <p class="hero-subtitle">${escapeHtml(heroCopy.subtitle)}</p>
-          ${
-            mistakes.length > 0
-              ? `<div class="hero-cta-row">
-                  <button class="btn btn-amber hero-cta" id="btn-quick-mistakes" type="button">
+          <div class="hero-cta-row">
+            <button class="btn btn-hero-glass btn-sm" id="btn-open-passport-book" type="button">
+              ${escapeHtml(t('passportBookBtn'))}
+            </button>
+            <button class="btn btn-hero-glass btn-sm" id="btn-open-commute-hero" type="button">
+              ${escapeHtml(t('commuteBtnLabel'))}
+            </button>
+            ${
+              mistakes.length > 0
+                ? `<button class="btn btn-amber btn-sm hero-cta" id="btn-quick-mistakes" type="button">
                     🎯 ${escapeHtml(t('reviewMistakesNow', { count: mistakes.length }))}
-                  </button>
-                </div>`
-              : ''
-          }
+                  </button>`
+                : ''
+            }
+          </div>
         </div>
         <div class="boarding-divider" aria-hidden="true"></div>
         <div class="hero-stats">
@@ -593,6 +612,21 @@
       </div>
       <div class="passport-watermark" aria-hidden="true">${escapeHtml(stampCode)}</div>
     `;
+
+    const pbBtn = document.getElementById('btn-open-passport-book');
+    if (pbBtn) {
+      pbBtn.addEventListener('click', () => {
+        const pt = document.getElementById('modal-passport-title');
+        if (pt) pt.textContent = t('passportBookTitle');
+        if (window.PassportBook) window.PassportBook.openPassportBook();
+      });
+    }
+    const cmHeroBtn = document.getElementById('btn-open-commute-hero');
+    if (cmHeroBtn) {
+      cmHeroBtn.addEventListener('click', () => {
+        if (window.CommutePlayer) window.CommutePlayer.open({ source: 'all' });
+      });
+    }
 
     const quickMistakeBtn = document.getElementById('btn-quick-mistakes');
     if (quickMistakeBtn) {
@@ -926,6 +960,20 @@
           </button>
         </div>
       </article>
+
+      <article class="mode-card mode-commute">
+        <div class="mode-top">
+          <span class="mode-emoji">🎧</span>
+          <span class="mode-es-sub">${escapeHtml(t('commuteSub'))}</span>
+        </div>
+        <h3 class="mode-title">${escapeHtml(t('commuteTitle'))}</h3>
+        <p class="mode-desc">${escapeHtml(t('commuteDesc'))}</p>
+        <div class="mode-footer">
+          <button class="btn btn-amber btn-block" id="btn-mode-commute" type="button">
+            ${escapeHtml(t('commutePlayBtn'))}
+          </button>
+        </div>
+      </article>
     `;
 
     modesEl.querySelectorAll('.dir-pill').forEach((btn) => {
@@ -942,6 +990,15 @@
         startGame(btn.dataset.startMode, getFilteredPool(), appState.quizDirection);
       });
     });
+
+    const modeCommuteBtn = document.getElementById('btn-mode-commute');
+    if (modeCommuteBtn) {
+      modeCommuteBtn.addEventListener('click', () => {
+        if (window.CommutePlayer) {
+          window.CommutePlayer.open({ filterPool: getFilteredPool() });
+        }
+      });
+    }
   }
 
   function isStandalonePwa() {
@@ -1082,10 +1139,24 @@
           <h2 class="panel-title">${escapeHtml(t('rutaTitle'))}</h2>
           <p class="ruta-sub">${escapeHtml(t('rutaSubtitle'))}</p>
         </div>
-        ${certChip}
+        <div class="ruta-head-actions">
+          ${certChip}
+          <button type="button" class="btn btn-primary btn-sm" id="btn-ruta-passport-book">${escapeHtml(
+            t('passportBookBtn')
+          )}</button>
+        </div>
       </div>
       <div class="ruta-grid ${levels.length === 2 ? 'ruta-grid-2' : ''}">${cardsHtml}</div>
     `;
+
+    const rutaPbBtn = document.getElementById('btn-ruta-passport-book');
+    if (rutaPbBtn) {
+      rutaPbBtn.addEventListener('click', () => {
+        const pt = document.getElementById('modal-passport-title');
+        if (pt) pt.textContent = t('passportBookTitle');
+        if (window.PassportBook) window.PassportBook.openPassportBook();
+      });
+    }
 
     panel.querySelectorAll('[data-start-exam]').forEach((btn) => {
       btn.addEventListener('click', () => startLevelExam(btn.dataset.startExam));
@@ -1468,6 +1539,11 @@
     const practiceBtn = document.getElementById('btn-practice-filtered');
     practiceBtn.textContent = `⚡ ${t('vocabPracticeFiltered')}`;
     practiceBtn.disabled = filtered.length === 0;
+    const commuteVocabBtn = document.getElementById('btn-commute-filtered');
+    if (commuteVocabBtn) {
+      commuteVocabBtn.textContent = t('commuteBtnLabel');
+      commuteVocabBtn.disabled = filtered.length === 0;
+    }
 
     const listEl = document.getElementById('vocab-list');
     if (!filtered.length) {
@@ -1499,7 +1575,7 @@
                 <button class="btn-mini-audio" data-speak-vocab="${escapeHtml(w.target)}" type="button" title="${escapeHtml(
           t('listenTitle')
         )}">🔊</button>
-                <span class="vocab-target">${escapeHtml(w.target)}</span>
+                <span class="vocab-target">${window.I18n.formatTargetHtml(w.target)}</span>
                 ${window.Storage.isShowPron() && w.pron ? `<span class="word-pron-inline">${escapeHtml(w.pron)}</span>` : ''}
               </div>
               <div class="vocab-badges">
@@ -1748,6 +1824,33 @@
     if (appState.addModalOpen) renderAddWordModalLabels();
     if (appState.backupModalOpen) renderBackupModalLabels();
     if (appState.settingsModalOpen) renderSettingsModal();
+    const pt = document.getElementById('modal-passport-title');
+    if (pt) pt.textContent = t('passportBookTitle');
+    if (window.PassportBook) window.PassportBook.rerenderIfOpen();
+    if (window.EmergencyModule) window.EmergencyModule.rerenderIfOpen();
+    if (window.CommutePlayer) window.CommutePlayer.rerenderIfOpen();
+  }
+
+  function launchPassportOnboarding() {
+    if (!window.PassportBook) return;
+    window.PassportBook.openOnboarding({
+      onComplete: async ({ courseId, startPath }) => {
+        if (courseId && courseId !== window.Storage.getActiveCourseId()) {
+          await switchCourse(courseId);
+        } else {
+          rerenderEverythingForLanguage();
+        }
+        if (startPath === 'phonics') {
+          appState.grammarSubTab = 'phonics';
+          setView('grammar');
+        } else if (startPath === 'flashcards') {
+          startGame('flashcards', window.Storage.getAllWords(), appState.quizDirection);
+        } else {
+          appState.homeSubTab = 'today';
+          setView('home');
+        }
+      },
+    });
   }
 
   function switchLanguage(targetLang) {
@@ -1831,6 +1934,42 @@
       if (e.target.id === 'settings-modal') closeSettingsModal();
     });
 
+    // Emergency Pocket Card modal
+    const emOpenBtn = document.getElementById('btn-open-emergency');
+    if (emOpenBtn) {
+      emOpenBtn.addEventListener('click', () => {
+        if (window.EmergencyModule) window.EmergencyModule.open();
+      });
+    }
+    const emCloseBtn = document.getElementById('btn-close-emergency');
+    if (emCloseBtn) emCloseBtn.addEventListener('click', () => window.EmergencyModule && window.EmergencyModule.close());
+    const emModal = document.getElementById('emergency-modal');
+    if (emModal) {
+      emModal.addEventListener('click', (e) => {
+        if (e.target.id === 'emergency-modal' && window.EmergencyModule) window.EmergencyModule.close();
+      });
+    }
+
+    // Passport Stamp Book modal
+    const pbCloseBtn = document.getElementById('btn-close-passport');
+    if (pbCloseBtn) pbCloseBtn.addEventListener('click', () => window.PassportBook && window.PassportBook.closePassportBook());
+    const pbModal = document.getElementById('passport-modal');
+    if (pbModal) {
+      pbModal.addEventListener('click', (e) => {
+        if (e.target.id === 'passport-modal' && window.PassportBook) window.PassportBook.closePassportBook();
+      });
+    }
+
+    // Commute Audio modal
+    const cmCloseBtn = document.getElementById('btn-close-commute');
+    if (cmCloseBtn) cmCloseBtn.addEventListener('click', () => window.CommutePlayer && window.CommutePlayer.close());
+    const cmModal = document.getElementById('commute-modal');
+    if (cmModal) {
+      cmModal.addEventListener('click', (e) => {
+        if (e.target.id === 'commute-modal' && window.CommutePlayer) window.CommutePlayer.close();
+      });
+    }
+
     // Backup modal controls
     document.getElementById('btn-close-backup').addEventListener('click', closeBackupModal);
     document.getElementById('btn-cancel-backup').addEventListener('click', closeBackupModal);
@@ -1897,6 +2036,15 @@
       const list = getFilteredVocabList();
       if (list.length > 0) startGame('quiz', list, appState.quizDirection);
     });
+    const commuteFilteredBtn = document.getElementById('btn-commute-filtered');
+    if (commuteFilteredBtn) {
+      commuteFilteredBtn.addEventListener('click', () => {
+        const list = getFilteredVocabList();
+        if (list.length > 0 && window.CommutePlayer) {
+          window.CommutePlayer.open({ filterPool: list });
+        }
+      });
+    }
 
     document.getElementById('btn-open-add-word').addEventListener('click', openAddModal);
     document.getElementById('btn-cancel-add').addEventListener('click', closeAddModal);
@@ -1961,8 +2109,32 @@
           closeAddModal();
           return;
         }
+        if (window.EmergencyModule && window.EmergencyModule.isOpen()) {
+          window.EmergencyModule.close();
+          return;
+        }
+        if (window.CommutePlayer && window.CommutePlayer.isOpen()) {
+          window.CommutePlayer.close();
+          return;
+        }
+        if (window.PassportBook && window.PassportBook.isPassportBookOpen()) {
+          window.PassportBook.closePassportBook();
+          return;
+        }
+        if (window.PassportBook && window.PassportBook.isOnboardingOpen()) {
+          window.PassportBook.closeOnboarding(true);
+          return;
+        }
       }
-      if (appState.settingsModalOpen || appState.backupModalOpen || appState.addModalOpen || appState.resultsOpen) {
+      if (
+        appState.settingsModalOpen ||
+        appState.backupModalOpen ||
+        appState.addModalOpen ||
+        appState.resultsOpen ||
+        (window.EmergencyModule && window.EmergencyModule.isOpen()) ||
+        (window.CommutePlayer && window.CommutePlayer.isOpen()) ||
+        (window.PassportBook && (window.PassportBook.isPassportBookOpen() || window.PassportBook.isOnboardingOpen()))
+      ) {
         return;
       }
       if (appState.view === 'play') {
@@ -2005,6 +2177,9 @@
     }
     renderAddWordModalLabels();
     setView('home');
+    if (window.Storage && !window.Storage.isOnboardingDone()) {
+      setTimeout(() => launchPassportOnboarding(), 280);
+    }
     registerServiceWorker();
   });
 })();
