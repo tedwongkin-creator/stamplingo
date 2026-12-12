@@ -37,7 +37,16 @@
     if (loadedCourses.has(courseId)) return true;
     const pack = window.CoursePacks && window.CoursePacks[courseId];
     const rps = window.CourseRoleplays && window.CourseRoleplays[courseId];
-    if (pack && Array.isArray(pack.words) && Array.isArray(pack.grammarUnits) && Array.isArray(pack.readingPassages) && pack.glossary && Array.isArray(rps)) {
+    const ph = window.CoursePhonics && window.CoursePhonics[courseId];
+    if (
+      pack &&
+      Array.isArray(pack.words) &&
+      Array.isArray(pack.grammarUnits) &&
+      Array.isArray(pack.readingPassages) &&
+      pack.glossary &&
+      Array.isArray(rps) &&
+      Array.isArray(ph)
+    ) {
       loadedCourses.add(courseId);
       return true;
     }

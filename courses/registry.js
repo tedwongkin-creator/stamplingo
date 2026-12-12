@@ -6,7 +6,135 @@
     { code: 'nl', label: '🇳🇱 Nederlands', shortLabel: 'NL' },
   ];
 
-  const DEFAULT_MODULES = ['vocab.js', 'grammar.js', 'reading.js', 'roleplay.js', 'glossary.js'];
+  const DEFAULT_MODULES = ['vocab.js', 'grammar.js', 'reading.js', 'roleplay.js', 'phonics.js', 'glossary.js'];
+
+  const COLOR_THEMES = {
+    auto: {
+      id: 'auto',
+      icon: '🛂',
+      swatches: ['#1b456b', '#c94a32'],
+      isDark: false,
+      label: { 'zh-TW': '護照原色', en: 'Passport Auto', es: 'Pasaporte', nl: 'Paspoort' },
+      vars: null, // Uses active course's themeVars
+    },
+    folio: {
+      id: 'folio',
+      icon: '🌿',
+      swatches: ['#1e4a3b', '#c17f34'],
+      isDark: false,
+      themeColor: '#1e4a3b',
+      label: { 'zh-TW': 'Folio 墨綠', en: 'Folio Forest', es: 'Folio Bosque', nl: 'Folio Bos' },
+      vars: {
+        '--bg': '#f5f4ee',
+        '--bg-accent': '#e9e7dc',
+        '--surface': '#ffffff',
+        '--surface-soft': '#faf9f5',
+        '--border': '#dad7c7',
+        '--border-strong': '#c1bda8',
+        '--text': '#1b2620',
+        '--text-muted': '#516158',
+        '--text-light': '#75857c',
+        '--primary': '#225947',
+        '--primary-hover': '#184235',
+        '--primary-soft': '#e7f2ed',
+        '--blue': '#1e4a3b',
+        '--blue-soft': '#e5f0eb',
+        '--amber': '#c17f34',
+        '--amber-hover': '#a36723',
+        '--amber-soft': '#fdf4e6',
+        '--hero-from': '#193d31',
+        '--hero-to': '#285c4a',
+        '--topbar-bg': 'rgba(245, 244, 238, 0.94)',
+        '--body-glow':
+          'radial-gradient(circle at 8% 10%, rgba(34, 89, 71, 0.06) 0%, transparent 42%), radial-gradient(circle at 92% 16%, rgba(193, 127, 52, 0.07) 0%, transparent 44%)',
+        '--ribbon-bg':
+          'repeating-linear-gradient(90deg, #1e4a3b 0px, #1e4a3b 32px, #c17f34 32px, #c17f34 64px, #3b7a62 64px, #3b7a62 96px, #e3d8c3 96px, #e3d8c3 128px)',
+      },
+    },
+    koto: {
+      id: 'koto',
+      icon: '☕',
+      swatches: ['#8a4826', '#3a251b'],
+      isDark: false,
+      themeColor: '#5c3420',
+      label: { 'zh-TW': 'Koto 焦糖', en: 'Koto Caramel', es: 'Koto Caramelo', nl: 'Koto Karamel' },
+      vars: {
+        '--bg': '#f8f2e8',
+        '--bg-accent': '#efe5d6',
+        '--surface': '#fffdf9',
+        '--surface-soft': '#fbf7ef',
+        '--border': '#e2d4c0',
+        '--border-strong': '#cbb89d',
+        '--text': '#2b1d14',
+        '--text-muted': '#6d5444',
+        '--text-light': '#917766',
+        '--primary': '#a85228',
+        '--primary-hover': '#8a401d',
+        '--primary-soft': '#fbede4',
+        '--blue': '#5c3420',
+        '--blue-soft': '#f3e8df',
+        '--amber': '#cc8a29',
+        '--amber-hover': '#ad711a',
+        '--amber-soft': '#fdf4e1',
+        '--hero-from': '#3a2419',
+        '--hero-to': '#663c26',
+        '--topbar-bg': 'rgba(248, 242, 232, 0.94)',
+        '--body-glow':
+          'radial-gradient(circle at 8% 10%, rgba(168, 82, 40, 0.07) 0%, transparent 42%), radial-gradient(circle at 92% 16%, rgba(92, 52, 32, 0.07) 0%, transparent 44%)',
+        '--ribbon-bg':
+          'repeating-linear-gradient(90deg, #3a2419 0px, #3a2419 32px, #a85228 32px, #a85228 64px, #cc8a29 64px, #cc8a29 96px, #d9c2a3 96px, #d9c2a3 128px)',
+      },
+    },
+    vellum: {
+      id: 'vellum',
+      icon: '🌙',
+      swatches: ['#181614', '#e2a447'],
+      isDark: true,
+      themeColor: '#181614',
+      label: { 'zh-TW': 'Vellum 夜讀', en: 'Vellum Night', es: 'Vellum Noche', nl: 'Vellum Nacht' },
+      vars: {
+        '--bg': '#151412',
+        '--bg-accent': '#23201c',
+        '--surface': '#1e1c19',
+        '--surface-soft': '#26231f',
+        '--border': '#353029',
+        '--border-strong': '#4a4339',
+        '--text': '#efe9de',
+        '--text-muted': '#b5aa99',
+        '--text-light': '#8a8072',
+        '--primary': '#e2a447',
+        '--primary-hover': '#f0b65b',
+        '--primary-soft': 'rgba(226, 164, 71, 0.16)',
+        '--blue': '#8ab4d8',
+        '--blue-soft': 'rgba(138, 180, 216, 0.14)',
+        '--amber': '#e2a447',
+        '--amber-hover': '#f0b65b',
+        '--amber-soft': 'rgba(226, 164, 71, 0.16)',
+        '--success': '#57b887',
+        '--success-soft': 'rgba(87, 184, 135, 0.16)',
+        '--danger': '#e56b6b',
+        '--danger-soft': 'rgba(229, 107, 107, 0.16)',
+        '--hero-from': '#211d18',
+        '--hero-to': '#312a21',
+        '--topbar-bg': 'rgba(21, 20, 18, 0.92)',
+        '--body-glow':
+          'radial-gradient(circle at 12% 10%, rgba(226, 164, 71, 0.08) 0%, transparent 44%), radial-gradient(circle at 88% 16%, rgba(138, 180, 216, 0.07) 0%, transparent 44%)',
+        '--ribbon-bg':
+          'repeating-linear-gradient(90deg, #e2a447 0px, #e2a447 32px, #353029 32px, #353029 64px, #8ab4d8 64px, #8ab4d8 96px, #23201c 96px, #23201c 128px)',
+      },
+    },
+  };
+
+  window.StampLingoThemes = {
+    ORDER: ['auto', 'folio', 'koto', 'vellum'],
+    THEMES: COLOR_THEMES,
+    get(id) {
+      return COLOR_THEMES[id] || COLOR_THEMES.auto;
+    },
+    getAll() {
+      return this.ORDER.map((id) => COLOR_THEMES[id]);
+    },
+  };
 
   const COURSES = {
     es: {

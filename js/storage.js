@@ -47,6 +47,8 @@
     return { ef, reps, interval, lapses, nextReviewAt };
   }
 
+  const VALID_THEMES = ['auto', 'folio', 'koto', 'vellum'];
+
   function createEmptyCourseState(courseId) {
     const cfg = window.CourseRegistry ? window.CourseRegistry.get(courseId) : null;
     return {
@@ -56,6 +58,7 @@
       wordProgress: {},
       grammarProgress: {},
       grammarHistory: {},
+      phonicsProgress: {},
       readingProgress: {},
       dailyReadingDates: {}, // { 'YYYY-MM-DD': { passageId, bonusClaimed: true } }
       roleplayProgress: {}, // { [scenarioId]: { completed, bestScore, attempts } }
@@ -76,6 +79,9 @@
     return {
       activeCourse: getRegisteredCourseIds()[0] || 'es',
       uiLang: 'zh-TW',
+      theme: 'auto',
+      showPron: true,
+      autoSpeak: true,
       speechRate: 0.8,
       muted: false,
       installTipDismissed: false,
@@ -116,6 +122,15 @@
       }
       if (parsed.uiLang && VALID_UI_LANGS.includes(parsed.uiLang)) {
         merged.uiLang = parsed.uiLang;
+      }
+      if (parsed.theme && VALID_THEMES.includes(parsed.theme)) {
+        merged.theme = parsed.theme;
+      }
+      if (typeof parsed.showPron === 'boolean') {
+        merged.showPron = parsed.showPron;
+      }
+      if (typeof parsed.autoSpeak === 'boolean') {
+        merged.autoSpeak = parsed.autoSpeak;
       }
       if (typeof parsed.speechRate === 'number' && ALLOWED_SPEEDS.includes(parsed.speechRate)) {
         merged.speechRate = parsed.speechRate;
@@ -158,6 +173,7 @@
           if (src.wordProgress && typeof src.wordProgress === 'object') dst.wordProgress = src.wordProgress;
           if (src.grammarProgress && typeof src.grammarProgress === 'object') dst.grammarProgress = src.grammarProgress;
           if (src.grammarHistory && typeof src.grammarHistory === 'object') dst.grammarHistory = src.grammarHistory;
+          if (src.phonicsProgress && typeof src.phonicsProgress === 'object') dst.phonicsProgress = src.phonicsProgress;
           if (src.readingProgress && typeof src.readingProgress === 'object') dst.readingProgress = src.readingProgress;
           if (src.dailyReadingDates && typeof src.dailyReadingDates === 'object') dst.dailyReadingDates = src.dailyReadingDates;
           if (src.roleplayProgress && typeof src.roleplayProgress === 'object') dst.roleplayProgress = src.roleplayProgress;
@@ -313,6 +329,73 @@
     setMuted(val) {
       state.muted = Boolean(val);
       saveState();
+    },
+
+    getTheme() {
+      return VALID_THEMES.includes(state.theme) ? state.theme : 'auto';
+    },
+
+    setTheme(themeId) {
+      state.theme = VALID_THEMES.includes(themeId) ? themeId : 'auto';
+      saveState();
+      return state.theme;
+    },
+
+    isShowPron() {
+      return state.showPron !== false;
+    },
+
+    setShowPron(val) {
+      state.showPron = Boolean(val);
+      saveState();
+      return state.showPron;
+    },
+
+    isAutoSpeak() {
+      return state.autoSpeak !== false;
+    },
+
+    setAutoSpeak(val) {
+      state.autoSpeak = Boolean(val);
+      saveState();
+      return state.autoSpeak;
+    },
+
+    getPhonicsLessons() {
+      const cid = this.getActiveCourseId();
+      return (window.CoursePhonics && window.CoursePhonics[cid]) || [];
+    },
+
+    getPhonicsProgress(lessonId) {
+      const b = ensureCourseBucket();
+      return (
+        (b.phonicsProgress && b.phonicsProgress[lessonId]) || {
+          completed: false,
+          bestScore: 0,
+          attempts: 0,
+        }
+      );
+    },
+
+    recordPhonicsQuiz(lessonId, scorePct, xpEarned = 0) {
+      touchStreak();
+      const b = ensureCourseBucket();
+      if (!b.phonicsProgress) b.phonicsProgress = {};
+      const prev = this.getPhonicsProgress(lessonId);
+      b.phonicsProgress[lessonId] = {
+        completed: prev.completed || scorePct >= 75,
+        bestScore: Math.max(prev.bestScore || 0, scorePct),
+        attempts: (prev.attempts || 0) + 1,
+      };
+      awardXp(xpEarned);
+      state.stats.sessionsCompleted += 1;
+      saveState();
+      return b.phonicsProgress[lessonId];
+    },
+
+    getCompletedPhonicsCount() {
+      const b = ensureCourseBucket();
+      return Object.values(b.phonicsProgress || {}).filter((p) => p && p.completed).length;
     },
 
     getAllWords() {

@@ -128,6 +128,14 @@
       .join(' ');
   }
 
+  function showPron() {
+    return !window.Storage || window.Storage.isShowPron();
+  }
+
+  function shouldAutoSpeak() {
+    return !window.Storage || window.Storage.isAutoSpeak();
+  }
+
   function renderHud() {
     const hud = getHudContainer();
     if (!hud || !session) return;
@@ -244,7 +252,7 @@
                 }
               </div>
               <div class="flashcard-word">${escapeHtml(word.target)}</div>
-              ${word.pron ? `<div class="word-pron-pill">${escapeHtml(word.pron)}</div>` : ''}
+              ${showPron() && word.pron ? `<div class="word-pron-pill">${escapeHtml(word.pron)}</div>` : ''}
               <div class="flashcard-audio-row">
                 <button class="btn-icon-pill" id="fc-speak-btn" type="button">
                   🔊 ${escapeHtml(t('listenBtn', { rate }))}
@@ -262,7 +270,7 @@
                 <span class="badge badge-level">${escapeHtml(word.level)}</span>
               </div>
               <div class="flashcard-back-target">${escapeHtml(word.target)}</div>
-              ${word.pron ? `<div class="word-pron-pill">${escapeHtml(word.pron)}</div>` : ''}
+              ${showPron() && word.pron ? `<div class="word-pron-pill">${escapeHtml(word.pron)}</div>` : ''}
               <div class="flashcard-meaning">${escapeHtml(meaning)}</div>
               ${warning ? `<div class="word-warning-box">${escapeHtml(warning)}</div>` : ''}
               ${
@@ -376,6 +384,9 @@
       session.index += 1;
       session.flipped = false;
       render();
+      if (shouldAutoSpeak() && session.words[session.index]) {
+        setTimeout(() => window.AudioFX.speak(session.words[session.index].target), 160);
+      }
     } else {
       finishSession();
     }
@@ -428,7 +439,7 @@
                 ${srsMetaBadge}
               </div>
               <div class="flashcard-word">${escapeHtml(word.target)}</div>
-              ${word.pron ? `<div class="word-pron-pill">${escapeHtml(word.pron)}</div>` : ''}
+              ${showPron() && word.pron ? `<div class="word-pron-pill">${escapeHtml(word.pron)}</div>` : ''}
               <div class="flashcard-audio-row">
                 <button class="btn-icon-pill" id="srs-speak-btn" type="button">
                   🔊 ${escapeHtml(t('listenBtn', { rate }))}
@@ -447,7 +458,7 @@
                 ${srsMetaBadge}
               </div>
               <div class="flashcard-back-target">${escapeHtml(word.target)}</div>
-              ${word.pron ? `<div class="word-pron-pill">${escapeHtml(word.pron)}</div>` : ''}
+              ${showPron() && word.pron ? `<div class="word-pron-pill">${escapeHtml(word.pron)}</div>` : ''}
               <div class="flashcard-meaning">${escapeHtml(meaning)}</div>
               ${warning ? `<div class="word-warning-box">${escapeHtml(warning)}</div>` : ''}
               ${
@@ -566,11 +577,13 @@
       finishSession();
     } else {
       render();
-      setTimeout(() => {
-        if (session && session.mode === 'srs' && session.queue[0]) {
-          window.AudioFX.speak(session.queue[0].target);
-        }
-      }, 180);
+      if (shouldAutoSpeak()) {
+        setTimeout(() => {
+          if (session && session.mode === 'srs' && session.queue[0]) {
+            window.AudioFX.speak(session.queue[0].target);
+          }
+        }, 180);
+      }
     }
   }
 
@@ -593,7 +606,7 @@
     if (dir === 'forward') {
       questionBodyHtml = `
         <div class="quiz-main-word">${escapeHtml(word.target)}</div>
-        ${word.pron ? `<div class="word-pron-pill">${escapeHtml(word.pron)}</div>` : ''}
+        ${showPron() && word.pron ? `<div class="word-pron-pill">${escapeHtml(word.pron)}</div>` : ''}
         <div class="quiz-audio-controls">
           <button class="btn-icon-pill" id="quiz-speak-btn" type="button">🔊 ${escapeHtml(
             t('listenBtn', { rate })
@@ -762,7 +775,7 @@
       session.selectedOptionId = null;
       session.feedback = null;
       render();
-      if (session.direction === 'listening') {
+      if (session.direction === 'listening' || (session.direction === 'forward' && shouldAutoSpeak())) {
         const q = session.questions[session.index];
         setTimeout(() => window.AudioFX.speak(q.target.target), 180);
       }
@@ -1273,7 +1286,7 @@
           </div>
           <p class="quiz-prompt">${escapeHtml(t('quizPromptForward'))}</p>
           <div class="quiz-main-word">${escapeHtml(word.target)}</div>
-          ${word.pron ? `<div class="word-pron-pill">${escapeHtml(word.pron)}</div>` : ''}
+          ${showPron() && word.pron ? `<div class="word-pron-pill">${escapeHtml(word.pron)}</div>` : ''}
           <div class="quiz-audio-controls">
             <button class="btn-icon-pill" id="exam-speak-btn" type="button">🔊 ${escapeHtml(
               t('listenBtn', { rate })
@@ -1520,6 +1533,9 @@
           masteredCount: 0,
           wrongWords: [],
         };
+        if (deck[0] && shouldAutoSpeak()) {
+          setTimeout(() => window.AudioFX.speak(deck[0].target), 240);
+        }
       } else if (mode === 'srs') {
         const deck = pool.slice(0, Math.min(pool.length, 12));
         session = {
@@ -1534,7 +1550,7 @@
           masteredCount: 0,
           wrongWords: [],
         };
-        if (deck[0]) {
+        if (deck[0] && shouldAutoSpeak()) {
           setTimeout(() => window.AudioFX.speak(deck[0].target), 240);
         }
       } else if (mode === 'quiz') {
@@ -1560,7 +1576,7 @@
           xpEarned: 0,
           wrongWords: [],
         };
-        if (direction === 'listening' && questions[0]) {
+        if ((direction === 'listening' || (direction === 'forward' && shouldAutoSpeak())) && questions[0]) {
           setTimeout(() => window.AudioFX.speak(questions[0].target.target), 260);
         }
       } else if (mode === 'match') {

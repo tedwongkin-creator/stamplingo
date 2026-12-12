@@ -46,7 +46,7 @@ def check_static():
 
 def check_runtime():
     used_t_keys = set()
-    for jf in ["js/app.js", "js/games.js", "js/grammar.js", "js/reading.js", "js/roleplay.js", "js/glossary.js", "js/i18n.js"]:
+    for jf in ["js/app.js", "js/games.js", "js/phonics.js", "js/grammar.js", "js/reading.js", "js/roleplay.js", "js/glossary.js", "js/i18n.js"]:
         txt = open(os.path.join(ROOT, jf)).read()
         used_t_keys.update(re.findall(r"\bt\(\s*'([a-zA-Z0-9_]+)'", txt))
         used_t_keys.update(re.findall(r"I18n\.t\(\s*'([a-zA-Z0-9_]+)'", txt))
@@ -74,7 +74,7 @@ for (const cfg of CourseRegistry.getAll()) {{
     load('{ROOT}/courses/' + cfg.id + '/' + mod);
   }}
 }}
-for (const s of ['js/storage.js','js/i18n.js','js/audio.js','js/glossary.js','js/games.js','js/grammar.js','js/reading.js','js/roleplay.js','js/app.js']) {{
+for (const s of ['js/storage.js','js/i18n.js','js/audio.js','js/glossary.js','js/games.js','js/phonics.js','js/grammar.js','js/reading.js','js/roleplay.js','js/app.js']) {{
   load('{ROOT}/' + s);
 }}
 
@@ -95,12 +95,21 @@ for (const cfg of CourseRegistry.getAll()) {{
   Storage.setActiveCourse(cid);
   const pack = Storage.getActivePack();
   const rps = Storage.getRoleplays();
+  const phs = Storage.getPhonicsLessons();
   const tokenRe = new RegExp(cfg.tokenRegexStr, 'g');
   let missingFields = 0;
   let missingGloss = new Set();
 
+  if (phs.length !== 6) throw new Error(cid + ' expected 6 phonics lessons, got ' + phs.length);
   for (const lg of langs) {{
     if (!cfg.heroCopy[lg] || !cfg.quizDirLabels[lg] || !cfg.matchLeftHeader[lg] || !cfg.targetName[lg]) missingFields++;
+    for (const pl of phs) {{
+      if (!pl.title[lg] || !pl.summary[lg]) missingFields++;
+      for (const tp of (pl.tips || [])) if (!tp[lg]) missingFields++;
+      for (const ex of (pl.examples || [])) if (!ex.meaning[lg] || !ex.pron) missingFields++;
+      for (const pr of (pl.pairs || [])) if (!pr.aMeaning[lg] || !pr.bMeaning[lg] || !pr.note[lg]) missingFields++;
+      for (const pq of (pl.quiz || [])) if (!pq.prompt[lg] || !pq.explain[lg]) missingFields++;
+    }}
     for (const c of pack.categories) if (!c.label[lg]) missingFields++;
     for (const w of pack.words) {{
       if (!w.meaning[lg]) missingFields++;
@@ -157,6 +166,7 @@ for (const cfg of CourseRegistry.getAll()) {{
     ' grammar=' + pack.grammarUnits.length + 'u/' + pack.grammarUnits.reduce((a, u) => a + u.questions.length, 0) + 'q' +
     ' reading=' + pack.readingPassages.length + 'p' +
     ' roleplay=' + rps.length + 's' +
+    ' phonics=' + phs.length + 'u' +
     ' glossary=' + Object.keys(pack.glossary).length +
     ' missing4Lang=0 missingGloss=0'
   );

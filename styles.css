@@ -5720,3 +5720,270 @@ body {
   text-align: center;
   font-size: 0.82rem;
 }
+
+
+/* ==========================================================================
+   V2.2: THEME SWATCH PICKER, A0 PHONICS LAB & VELLUM NIGHT MODE
+   ========================================================================== */
+
+.setting-theme-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.theme-swatch-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.theme-swatch-dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+}
+
+.settings-toggles-stack {
+  gap: 8px;
+}
+
+.grammar-subtabs {
+  margin-bottom: 18px;
+}
+
+/* A0 Beginner Pronunciation Lab */
+.phonics-symbol-chip {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--blue-soft);
+  color: var(--blue);
+  border: 1px solid var(--border);
+}
+
+.phonics-examples-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 10px;
+}
+
+.phonics-example-tile {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+}
+
+.phonics-ex-main {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.phonics-ex-word {
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  color: var(--text);
+}
+
+.phonics-ex-meaning {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.phonics-ex-btns {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.phonics-pairs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.phonics-pair-card {
+  padding: 14px;
+  border-radius: var(--radius-md);
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.phonics-pair-cols {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 10px;
+}
+
+.phonics-pair-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 12px 10px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  transition: border-color 0.14s ease, transform 0.12s ease;
+}
+
+.phonics-pair-btn:hover {
+  border-color: var(--blue);
+  transform: translateY(-1px);
+}
+
+.phonics-pair-word {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.phonics-pair-mean {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.phonics-vs {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--primary);
+  padding: 4px 8px;
+  border-radius: var(--radius-pill);
+  background: var(--primary-soft);
+}
+
+.phonics-pair-note {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* ==================== VELLUM NIGHT HOJICHA (DARK MODE) ==================== */
+body.is-dark .btn-primary {
+  background: var(--primary);
+  color: #181614;
+}
+
+body.is-dark .btn-primary:hover {
+  background: var(--primary-hover);
+  color: #181614;
+}
+
+body.is-dark .setting-pill.is-active,
+body.is-dark .level-pill.is-active,
+body.is-dark .filter-chip.is-active,
+body.is-dark .dir-pill.is-active,
+body.is-dark .view-mode-opt.is-active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #181614;
+}
+
+body.is-dark .mobile-tabbar {
+  background: rgba(21, 20, 18, 0.94);
+  border-top-color: var(--border);
+}
+
+body.is-dark .modal-card,
+body.is-dark .course-menu-panel,
+body.is-dark .flashcard-face,
+body.is-dark .quiz-card,
+body.is-dark .type-card,
+body.is-dark .panel,
+body.is-dark .vocab-card,
+body.is-dark .grammar-unit-card,
+body.is-dark .reading-card,
+body.is-dark .mode-card,
+body.is-dark .ruta-card {
+  background: var(--surface);
+  border-color: var(--border);
+  color: var(--text);
+}
+
+body.is-dark .quiz-option,
+body.is-dark .match-tile,
+body.is-dark .rp-option-btn,
+body.is-dark .order-tile,
+body.is-dark .accent-key,
+body.is-dark .cloze-select,
+body.is-dark .search-input,
+body.is-dark .select-input,
+body.is-dark .type-input,
+body.is-dark input[type='text'],
+body.is-dark textarea {
+  background: var(--surface-soft);
+  border-color: var(--border-strong);
+  color: var(--text);
+}
+
+body.is-dark .article-para-group,
+body.is-dark .article-para-trans,
+body.is-dark .reading-sentence-block,
+body.is-dark .sentence-breakdown-card,
+body.is-dark .cloze-passage-box,
+body.is-dark .grammar-example-card,
+body.is-dark .grammar-explain-box,
+body.is-dark .ex-word-popover,
+body.is-dark .gloss-chip,
+body.is-dark .chunk-chip,
+body.is-dark .inline-bd-btn,
+body.is-dark .btn-bd-audio {
+  background: var(--surface-soft);
+  border-color: var(--border);
+  color: var(--text);
+}
+
+body.is-dark .reading-sentence-block.is-speaking,
+body.is-dark .article-sent.is-speaking {
+  background: rgba(226, 164, 71, 0.22);
+}
+
+body.is-dark .word-warning-box,
+body.is-dark .coffee-maker-card {
+  background: rgba(226, 164, 71, 0.14);
+  border-color: rgba(226, 164, 71, 0.36);
+  color: #f4d6a2;
+}
+
+body.is-dark .coffee-maker-note {
+  color: #f4d6a2;
+}
+
+body.is-dark .srs-rate-btn.is-hard {
+  color: #f3c46b;
+}
+
+body.is-dark .install-tip {
+  background: rgba(226, 164, 71, 0.12);
+  border-color: rgba(226, 164, 71, 0.32);
+  color: var(--text);
+}
+
+@media (max-width: 600px) {
+  .phonics-pair-cols {
+    grid-template-columns: 1fr;
+  }
+
+  .phonics-vs {
+    justify-self: center;
+  }
+}

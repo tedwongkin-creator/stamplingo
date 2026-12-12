@@ -130,8 +130,17 @@
       <div class="game-arena" id="game-arena"></div>
     </section>
 
-    <!-- ==================== VIEW: GRAMMAR GUIDE ==================== -->
+    <!-- ==================== VIEW: GRAMMAR & PRONUNCIATION ==================== -->
     <section id="view-grammar" class="view is-hidden">
+      <div class="home-subtabs grammar-subtabs" id="grammar-subtabs" role="tablist">
+        <button class="home-subtab" id="gtab-phonics" data-gtab="phonics" type="button" role="tab">
+          🗣️ 基礎發音入門 (A0)
+        </button>
+        <button class="home-subtab is-active" id="gtab-grammar" data-gtab="grammar" type="button" role="tab">
+          📘 文法課程
+        </button>
+      </div>
+      <div id="phonics-root" class="is-hidden"></div>
       <div id="grammar-root"></div>
     </section>
 
@@ -313,6 +322,7 @@
   <script src="js/audio.js"></script>
   <script src="js/glossary.js"></script>
   <script src="js/games.js"></script>
+  <script src="js/phonics.js"></script>
   <script src="js/grammar.js"></script>
   <script src="js/reading.js"></script>
   <script src="js/roleplay.js"></script>

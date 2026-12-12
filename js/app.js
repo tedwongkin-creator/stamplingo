@@ -2,6 +2,7 @@
   const appState = {
     view: 'home', // 'home' | 'play' | 'grammar' | 'reading' | 'roleplay' | 'vocab'
     homeSubTab: 'today', // 'today' | 'freeplay' | 'cefr'
+    grammarSubTab: 'phonics', // 'phonics' | 'grammar' (A0 Pronunciation Lab first for beginners!)
     selectedCategory: 'all',
     selectedLevel: 'all',
     quizDirection: 'forward', // 'forward' | 'reverse' | 'listening'
@@ -50,10 +51,32 @@
   function applyCourseTheme(course) {
     if (!course) return;
     document.body.dataset.course = course.id;
+    const themeId = window.Storage ? window.Storage.getTheme() : 'auto';
+    const themeObj =
+      window.StampLingoThemes && window.StampLingoThemes.get
+        ? window.StampLingoThemes.get(themeId)
+        : null;
+    document.body.dataset.theme = themeId;
+    document.body.classList.toggle('is-dark', Boolean(themeObj && themeObj.isDark));
+
+    const varsToApply =
+      themeObj && themeObj.vars
+        ? themeObj.vars
+        : {
+            '--surface': '#ffffff',
+            '--success': '#2c7a54',
+            '--success-soft': '#e9f6ef',
+            '--danger': '#c73838',
+            '--danger-soft': '#fdeeee',
+            ...(course.themeVars || {}),
+          };
+
     const meta = document.getElementById('meta-theme-color');
-    if (meta) meta.setAttribute('content', course.themeColor);
-    if (course.themeVars && document.documentElement && document.documentElement.style) {
-      for (const [k, v] of Object.entries(course.themeVars)) {
+    if (meta) {
+      meta.setAttribute('content', (themeObj && themeObj.themeColor) || course.themeColor);
+    }
+    if (document.documentElement && document.documentElement.style) {
+      for (const [k, v] of Object.entries(varsToApply)) {
         document.documentElement.style.setProperty(k, v);
       }
     }
@@ -212,6 +235,7 @@
     if (window.GameEngine) window.GameEngine.stop();
     if (window.ReadingModule && window.ReadingModule.resetToList) window.ReadingModule.resetToList();
     if (window.GrammarModule && window.GrammarModule.resetToList) window.GrammarModule.resetToList();
+    if (window.PhonicsModule && window.PhonicsModule.resetToList) window.PhonicsModule.resetToList();
     if (window.RoleplayModule && window.RoleplayModule.resetToList) window.RoleplayModule.resetToList();
 
     if (window.CourseLoader && !window.CourseLoader.isLoaded(courseId)) {
@@ -325,10 +349,29 @@
     if (!body) return;
     const t = window.I18n.t.bind(window.I18n);
     const curLang = window.I18n.getLang();
+    const curTheme = window.Storage.getTheme();
     const curRate = window.Storage.getSpeechRate();
+    const showPron = window.Storage.isShowPron();
+    const autoSpeak = window.Storage.isAutoSpeak();
     const muted = window.Storage.isMuted();
 
     document.getElementById('modal-settings-title').textContent = t('settingsTitle');
+
+    const themeBtns = (window.StampLingoThemes ? window.StampLingoThemes.getAll() : [])
+      .map(
+        (th) => `
+        <button type="button" class="setting-pill setting-theme-pill ${
+          curTheme === th.id ? 'is-active' : ''
+        }" data-set-theme="${th.id}">
+          <span class="theme-swatch-dots" aria-hidden="true">
+            <span class="theme-swatch-dot" style="background:${th.swatches[0]}"></span>
+            <span class="theme-swatch-dot" style="background:${th.swatches[1]}"></span>
+          </span>
+          <span>${th.icon} ${escapeHtml(window.I18n.pick(th.label))}</span>
+        </button>
+      `
+      )
+      .join('');
 
     const langBtns = window.CourseRegistry.ALL_UI_LANGS.map(
       (l) => `
@@ -356,6 +399,11 @@
 
     body.innerHTML = `
       <div class="settings-section">
+        <div class="settings-label">🎨 ${escapeHtml(t('settingsThemeLabel'))}</div>
+        <div class="settings-pill-grid">${themeBtns}</div>
+      </div>
+
+      <div class="settings-section">
         <div class="settings-label">🌐 ${escapeHtml(t('settingsUiLangLabel'))}</div>
         <div class="settings-pill-grid">${langBtns}</div>
       </div>
@@ -365,11 +413,27 @@
         <div class="settings-pill-grid">${speedBtns}</div>
       </div>
 
-      <div class="settings-section settings-row-inline">
-        <div class="settings-label" style="margin:0;">🔔 ${escapeHtml(t('settingsSoundLabel'))}</div>
-        <button type="button" class="btn btn-sm ${muted ? 'btn-ghost' : 'btn-primary'}" id="btn-settings-mute">
-          ${muted ? `🔇 ${escapeHtml(t('soundOff'))}` : `🔊 ${escapeHtml(t('soundOn'))}`}
-        </button>
+      <div class="settings-section settings-toggles-stack">
+        <div class="settings-row-inline">
+          <div class="settings-label" style="margin:0;">🔤 ${escapeHtml(t('settingsShowPronLabel'))}</div>
+          <button type="button" class="btn btn-sm ${showPron ? 'btn-primary' : 'btn-ghost'}" id="btn-settings-pron">
+            ${showPron ? `✓ ${escapeHtml(t('toggleOn'))}` : escapeHtml(t('toggleOff'))}
+          </button>
+        </div>
+
+        <div class="settings-row-inline">
+          <div class="settings-label" style="margin:0;">🔊 ${escapeHtml(t('settingsAutoSpeakLabel'))}</div>
+          <button type="button" class="btn btn-sm ${autoSpeak ? 'btn-primary' : 'btn-ghost'}" id="btn-settings-autospeak">
+            ${autoSpeak ? `✓ ${escapeHtml(t('toggleOn'))}` : escapeHtml(t('toggleOff'))}
+          </button>
+        </div>
+
+        <div class="settings-row-inline">
+          <div class="settings-label" style="margin:0;">🔔 ${escapeHtml(t('settingsSoundLabel'))}</div>
+          <button type="button" class="btn btn-sm ${muted ? 'btn-ghost' : 'btn-primary'}" id="btn-settings-mute">
+            ${muted ? `🔇 ${escapeHtml(t('soundOff'))}` : `🔊 ${escapeHtml(t('soundOn'))}`}
+          </button>
+        </div>
       </div>
 
       <div class="settings-section">
@@ -398,6 +462,14 @@
       })()}
     `;
 
+    body.querySelectorAll('[data-set-theme]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        window.Storage.setTheme(btn.dataset.setTheme);
+        applyCourseTheme(window.Storage.getActiveCourse());
+        renderSettingsModal();
+      });
+    });
+
     body.querySelectorAll('[data-set-lang]').forEach((btn) => {
       btn.addEventListener('click', () => {
         switchLanguage(btn.dataset.setLang);
@@ -411,6 +483,18 @@
         if (appState.view === 'play') window.GameEngine.rerender();
         showToast(window.I18n.t('toastSpeedChanged', { rate }));
       });
+    });
+
+    document.getElementById('btn-settings-pron').addEventListener('click', () => {
+      window.Storage.setShowPron(!window.Storage.isShowPron());
+      renderSettingsModal();
+      if (appState.view === 'play') window.GameEngine.rerender();
+      if (appState.view === 'vocab') renderVocab();
+    });
+
+    document.getElementById('btn-settings-autospeak').addEventListener('click', () => {
+      window.Storage.setAutoSpeak(!window.Storage.isAutoSpeak());
+      renderSettingsModal();
     });
 
     document.getElementById('btn-settings-mute').addEventListener('click', () => {
@@ -1414,7 +1498,7 @@
           t('listenTitle')
         )}">🔊</button>
                 <span class="vocab-target">${escapeHtml(w.target)}</span>
-                ${w.pron ? `<span class="word-pron-inline">${escapeHtml(w.pron)}</span>` : ''}
+                ${window.Storage.isShowPron() && w.pron ? `<span class="word-pron-inline">${escapeHtml(w.pron)}</span>` : ''}
               </div>
               <div class="vocab-badges">
                 <span class="badge badge-pos">${escapeHtml(posLabel)}</span>
@@ -1587,6 +1671,29 @@
   }
 
   // ==================== VIEW SWITCHING & FULL RE-RENDER ====================
+  function renderGrammarView() {
+    const t = window.I18n.t.bind(window.I18n);
+    const phBtn = document.getElementById('gtab-phonics');
+    const grBtn = document.getElementById('gtab-grammar');
+    const phRoot = document.getElementById('phonics-root');
+    const grRoot = document.getElementById('grammar-root');
+    if (phBtn) {
+      phBtn.textContent = t('grammarSubPhonics');
+      phBtn.classList.toggle('is-active', appState.grammarSubTab === 'phonics');
+    }
+    if (grBtn) {
+      grBtn.textContent = t('grammarSubLessons');
+      grBtn.classList.toggle('is-active', appState.grammarSubTab === 'grammar');
+    }
+    if (phRoot) phRoot.classList.toggle('is-hidden', appState.grammarSubTab !== 'phonics');
+    if (grRoot) grRoot.classList.toggle('is-hidden', appState.grammarSubTab !== 'grammar');
+    if (appState.grammarSubTab === 'phonics' && window.PhonicsModule) {
+      window.PhonicsModule.render();
+    } else if (window.GrammarModule) {
+      window.GrammarModule.render();
+    }
+  }
+
   function setView(viewName) {
     closeCourseMenu();
     if (viewName !== 'reading' && window.ReadingModule && window.ReadingModule.stopAudio) {
@@ -1606,7 +1713,7 @@
 
     renderHeader();
     if (viewName === 'home') renderHome();
-    else if (viewName === 'grammar' && window.GrammarModule) window.GrammarModule.render();
+    else if (viewName === 'grammar') renderGrammarView();
     else if (viewName === 'reading' && window.ReadingModule) window.ReadingModule.render();
     else if (viewName === 'roleplay' && window.RoleplayModule) window.RoleplayModule.render();
     else if (viewName === 'vocab') renderVocab();
@@ -1621,8 +1728,8 @@
     } else if (appState.view === 'play') {
       document.getElementById('btn-back-home').textContent = `← ${t('backHome')}`;
       window.GameEngine.rerender();
-    } else if (appState.view === 'grammar' && window.GrammarModule) {
-      window.GrammarModule.render();
+    } else if (appState.view === 'grammar') {
+      renderGrammarView();
     } else if (appState.view === 'reading' && window.ReadingModule) {
       window.ReadingModule.render();
     } else if (appState.view === 'roleplay' && window.RoleplayModule) {
@@ -1666,6 +1773,14 @@
     // Home 3 sub-tabs
     document.querySelectorAll('#home-subtabs [data-htab]').forEach((btn) => {
       btn.addEventListener('click', () => setHomeSubTab(btn.dataset.htab));
+    });
+
+    // Grammar / A0 Phonics 2 sub-tabs
+    document.querySelectorAll('#grammar-subtabs [data-gtab]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        appState.grammarSubTab = btn.dataset.gtab;
+        renderGrammarView();
+      });
     });
 
     // Desktop & Mobile nav tabs
@@ -1845,8 +1960,12 @@
       }
       if (appState.view === 'play') {
         window.GameEngine.handleKeydown(e);
-      } else if (appState.view === 'grammar' && window.GrammarModule) {
-        window.GrammarModule.handleKeydown(e);
+      } else if (appState.view === 'grammar') {
+        if (appState.grammarSubTab === 'phonics' && window.PhonicsModule) {
+          window.PhonicsModule.handleKeydown(e);
+        } else if (window.GrammarModule) {
+          window.GrammarModule.handleKeydown(e);
+        }
       } else if (appState.view === 'roleplay' && window.RoleplayModule) {
         window.RoleplayModule.handleKeydown(e);
       }
