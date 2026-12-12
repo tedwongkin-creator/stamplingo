@@ -145,17 +145,29 @@ for (const cfg of CourseRegistry.getAll()) {{
     for (const entry of Object.values(pack.glossary)) if (!entry.meaning[lg]) missingFields++;
   }}
 
+  const checkSentenceGloss = (sent) => {{
+    if (!sent) return;
+    if (cfg.scriptMode === 'cjk') {{
+      const segs = ExampleGlossary.tokenizeSentence(sent);
+      for (const seg of segs) {{
+        if (seg.isToken && !seg.entry && !ExampleGlossary.lookup(seg.text)) {{
+          missingGloss.add(seg.text);
+        }}
+      }}
+    }} else {{
+      for (const tk of (sent.match(tokenRe) || [])) {{
+        if (!ExampleGlossary.lookup(tk)) missingGloss.add(tk.toLowerCase());
+      }}
+    }}
+  }};
+
   for (const w of pack.words) {{
     if (!w.exampleTarget) continue;
-    for (const tk of (w.exampleTarget.match(tokenRe) || [])) {{
-      if (!ExampleGlossary.lookup(tk)) missingGloss.add(tk.toLowerCase());
-    }}
+    checkSentenceGloss(w.exampleTarget);
   }}
   for (const p of pack.readingPassages) {{
     for (const s of p.sentences) {{
-      for (const tk of (s.text.match(tokenRe) || [])) {{
-        if (!ExampleGlossary.lookup(tk)) missingGloss.add(tk.toLowerCase());
-      }}
+      checkSentenceGloss(s.text);
     }}
   }}
 

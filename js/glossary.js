@@ -38,9 +38,76 @@
     return new RegExp(`^${cfg.tokenRegexStr}$`);
   }
 
+  const CJK_CHAR_RE = /[\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF\u30FC]/;
+  let cachedCjkKeysRef = null;
+  let cachedCjkSortedKeys = [];
+
+  function getSortedCjkKeys() {
+    const gloss = getActiveGlossary();
+    if (gloss !== cachedCjkKeysRef) {
+      cachedCjkKeysRef = gloss;
+      cachedCjkSortedKeys = Object.keys(gloss).sort((a, b) => b.length - a.length);
+    }
+    return cachedCjkSortedKeys;
+  }
+
+  function tokenizeSentence(sentence) {
+    const str = String(sentence || '');
+    const cfg = getCourseConfig();
+    if (cfg.scriptMode === 'cjk') {
+      const keys = getSortedCjkKeys();
+      const gloss = getActiveGlossary();
+      const segments = [];
+      let i = 0;
+      while (i < str.length) {
+        let matched = null;
+        if (CJK_CHAR_RE.test(str[i])) {
+          for (let k = 0; k < keys.length; k++) {
+            const key = keys[k];
+            if (key.length > 0 && str.startsWith(key, i)) {
+              matched = key;
+              break;
+            }
+          }
+        }
+        if (matched) {
+          segments.push({ text: matched, isToken: true, entry: gloss[matched] });
+          i += matched.length;
+        } else {
+          // Group consecutive non-matched characters (punctuation, Latin, numbers, or uncovered CJK)
+          const ch = str[i];
+          const isCjk = CJK_CHAR_RE.test(ch);
+          segments.push({ text: ch, isToken: isCjk, entry: null });
+          i += 1;
+        }
+      }
+      return segments;
+    }
+
+    const exactRe = getExactTokenRegex();
+    const parts = str.split(getSplitRegex());
+    const segments = [];
+    for (const part of parts) {
+      if (!part) continue;
+      if (exactRe.test(part)) {
+        segments.push({ text: part, isToken: true, entry: lookup(part.toLowerCase()) });
+      } else {
+        segments.push({ text: part, isToken: false, entry: null });
+      }
+    }
+    return segments;
+  }
+
   function getTargetTokens(targetWord) {
     if (!targetWord || !targetWord.target) return new Set();
     const cfg = getCourseConfig();
+    if (cfg.scriptMode === 'cjk') {
+      const set = new Set([targetWord.target.toLowerCase()]);
+      for (const seg of tokenizeSentence(targetWord.target)) {
+        if (seg.isToken && seg.entry) set.add(seg.text.toLowerCase());
+      }
+      return set;
+    }
     const stopSet = new Set(cfg.articlesSet || []);
     const rawTokens = targetWord.target.match(getTokenRegex()) || [];
     const meaningful = rawTokens.map((t) => t.toLowerCase()).filter((t) => !stopSet.has(t));
@@ -51,20 +118,25 @@
     if (!token) return null;
     const lower = token.toLowerCase();
     const gloss = getActiveGlossary();
+    if (gloss[token]) return gloss[token];
     if (gloss[lower]) return gloss[lower];
 
     const cfg = getCourseConfig();
     const allWords = window.Storage ? window.Storage.getAllWords() : [];
     for (const w of allWords) {
-      const stripped = w.target.replace(cfg.articleRegex, '').trim().toLowerCase();
+      const stripped = cfg.articleRegex
+        ? w.target.replace(cfg.articleRegex, '').trim().toLowerCase()
+        : w.target.toLowerCase();
       if (w.target.toLowerCase() === lower || stripped === lower) {
-        return { meaning: w.meaning };
+        return { meaning: w.meaning, base: w.pron || undefined };
       }
     }
 
-    const noAcc = stripAccents(lower);
-    for (const [k, v] of Object.entries(gloss)) {
-      if (stripAccents(k) === noAcc) return v;
+    if (cfg.scriptMode !== 'cjk') {
+      const noAcc = stripAccents(lower);
+      for (const [k, v] of Object.entries(gloss)) {
+        if (stripAccents(k) === noAcc) return v;
+      }
     }
     return null;
   }
@@ -75,14 +147,16 @@
   }
 
   function extractUniqueTokens(sentence) {
-    const matches = String(sentence || '').match(getTokenRegex()) || [];
+    const segments = tokenizeSentence(sentence);
     const seen = new Set();
     const list = [];
-    for (const raw of matches) {
+    for (const seg of segments) {
+      if (!seg.isToken) continue;
+      const raw = seg.text;
       const lower = raw.toLowerCase();
       if (seen.has(lower)) continue;
       seen.add(lower);
-      const entry = lookup(lower);
+      const entry = seg.entry || lookup(lower);
       if (entry) list.push({ raw, lower, entry });
     }
     return list;
@@ -91,14 +165,14 @@
   function renderInlineTokens(sentence, uid, targetWord = null) {
     if (!sentence) return '';
     const targetTokens = getTargetTokens(targetWord);
-    const exactRe = getExactTokenRegex();
-    const parts = String(sentence).split(getSplitRegex());
-    return parts
-      .map((part) => {
+    const segments = tokenizeSentence(sentence);
+    return segments
+      .map((seg) => {
+        const part = seg.text;
         if (!part) return '';
-        if (!exactRe.test(part)) return escapeHtml(part);
+        if (!seg.isToken) return escapeHtml(part);
         const lower = part.toLowerCase();
-        const entry = lookup(lower);
+        const entry = seg.entry || lookup(lower);
         const isTarget =
           targetTokens.has(lower) ||
           (entry && entry.base && targetTokens.has(entry.base.toLowerCase()));
@@ -258,6 +332,7 @@
 
   window.ExampleGlossary = {
     lookup,
+    tokenizeSentence,
     renderInlineTokens,
     renderInteractiveExample,
     attachDelegatedHandlers,

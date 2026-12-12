@@ -21,7 +21,7 @@
     return String(str || '')
       .normalize('NFD')
       .replace(/[\u0300-\u036f]/g, '')
-      .replace(/[¿¡?!.,]/g, '')
+      .replace(/[¿¡?!.,。、？！「」・]/g, '')
       .replace(/\s+/g, ' ')
       .trim()
       .toLowerCase();
@@ -29,7 +29,7 @@
 
   function normalizeExact(str) {
     return String(str || '')
-      .replace(/[¿¡?!.,]/g, '')
+      .replace(/[¿¡?!.,。、？！「」・]/g, '')
       .replace(/[’‘]/g, "'")
       .replace(/\s+/g, ' ')
       .trim()
@@ -106,7 +106,7 @@
 
   function buildHintMask(targetWord, revealLevel) {
     const chars = Array.from(String(targetWord || ''));
-    const letterRe = /[a-zA-ZÁÉÍÓÚÀÈÌÒÙÄËÏÖÜÑáéíóúàèìòùäëïöüñ]/;
+    const letterRe = /[a-zA-ZÁÉÍÓÚÀÈÌÒÙÄËÏÖÜÑßáéíóúàèìòùäëïöüñ\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF\u30FC]/;
     const letterIndices = [];
     chars.forEach((ch, idx) => {
       if (letterRe.test(ch)) letterIndices.push(idx);
@@ -932,9 +932,13 @@
     const posLabel = window.I18n.getPosLabel(word.pos);
     const exTrans = window.I18n.getWordExampleTranslation(word);
 
+    const hintSource =
+      course.scriptMode === 'cjk' && word.romaji
+        ? `${buildHintMask(word.target, session.hintLevel)}  (${buildHintMask(word.romaji, session.hintLevel)})`
+        : buildHintMask(word.target, session.hintLevel);
     const hintHtml =
       session.hintLevel > 0
-        ? `<div class="type-hint-box">${escapeHtml(buildHintMask(word.target, session.hintLevel))}</div>`
+        ? `<div class="type-hint-box">${escapeHtml(hintSource)}</div>`
         : '';
 
     const accentKeys = course.accentKeys || [];
@@ -1142,6 +1146,9 @@
     const userNoAccent = stripAccents(rawValue);
     const targetNoAccent = stripAccents(word.target);
     const targetNoArtNoAccent = stripAccents(stripLeadingArticle(word.target));
+    const romajiExact = word.romaji ? normalizeExact(word.romaji) : '';
+    const romajiNoSpace = romajiExact.replace(/\s+/g, '');
+    const userNoSpace = userNoAccent.replace(/\s+/g, '');
 
     let status = 'wrong';
     let isCorrect = false;
@@ -1151,6 +1158,9 @@
       status = skipped ? 'skipped' : 'wrong';
       isCorrect = false;
     } else if (userExact === targetExact) {
+      status = 'exact';
+      isCorrect = true;
+    } else if (romajiExact && (userNoAccent === romajiExact || userNoSpace === romajiNoSpace)) {
       status = 'exact';
       isCorrect = true;
     } else if (courseId === 'en' && normalizeEnVariant(rawValue) === normalizeEnVariant(word.target)) {

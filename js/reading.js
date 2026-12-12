@@ -48,9 +48,13 @@
   }
 
   function getPassageStats(passage) {
+    const course = window.Storage ? window.Storage.getActiveCourse() : null;
     const text = (passage.sentences || []).map((s) => s.text).join(' ');
-    const words = (text.match(/\S+/g) || []).length;
-    const mins = Math.max(1, Math.round(words / 115));
+    const isCjk = course && course.scriptMode === 'cjk';
+    const words = isCjk
+      ? (text.match(/[\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF\u30FC]/g) || []).length
+      : (text.match(/\S+/g) || []).length;
+    const mins = Math.max(1, Math.round(words / (isCjk ? 180 : 115)));
     const paras = new Set((passage.sentences || []).map((s) => s.para || 1)).size;
     return { words, mins, paras };
   }

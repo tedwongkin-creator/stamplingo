@@ -1,4 +1,4 @@
-const CACHE_NAME = 'stamplingo-v7';
+const CACHE_NAME = 'stamplingo-v8';
 
 const APP_SHELL_ASSETS = [
   './',
@@ -25,6 +25,18 @@ const APP_SHELL_ASSETS = [
   './courses/nl/roleplay.js',
   './courses/nl/phonics.js',
   './courses/nl/glossary.js',
+  './courses/ja/vocab.js',
+  './courses/ja/grammar.js',
+  './courses/ja/reading.js',
+  './courses/ja/roleplay.js',
+  './courses/ja/phonics.js',
+  './courses/ja/glossary.js',
+  './courses/de/vocab.js',
+  './courses/de/grammar.js',
+  './courses/de/reading.js',
+  './courses/de/roleplay.js',
+  './courses/de/phonics.js',
+  './courses/de/glossary.js',
   './js/storage.js',
   './js/i18n.js',
   './js/audio.js',

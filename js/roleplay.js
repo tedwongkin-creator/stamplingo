@@ -61,14 +61,26 @@
       .normalize('NFD')
       .replace(/[\u0300-\u036f]/g, '')
       .toLowerCase()
-      .replace(/[^a-z0-9\s]/g, ' ')
+      .replace(/[^a-z0-9\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF\u30FC\s]/g, ' ')
       .replace(/\s+/g, ' ')
       .trim();
   }
 
   function computeWordSimilarity(expected, actual) {
-    const expWords = normalizeForMatch(expected).split(' ').filter(Boolean);
-    const actWords = new Set(normalizeForMatch(actual).split(' ').filter(Boolean));
+    const expNorm = normalizeForMatch(expected);
+    const actNorm = normalizeForMatch(actual);
+    if (/[\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF]/.test(expNorm)) {
+      const expChars = Array.from(expNorm.replace(/\s+/g, ''));
+      const actSet = new Set(Array.from(actNorm.replace(/\s+/g, '')));
+      if (!expChars.length) return 0;
+      let hits = 0;
+      for (const ch of expChars) {
+        if (actSet.has(ch)) hits += 1;
+      }
+      return Math.round((hits / expChars.length) * 100);
+    }
+    const expWords = expNorm.split(' ').filter(Boolean);
+    const actWords = new Set(actNorm.split(' ').filter(Boolean));
     if (!expWords.length) return 0;
     let hits = 0;
     for (const w of expWords) {

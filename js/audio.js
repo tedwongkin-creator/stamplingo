@@ -9,7 +9,7 @@
     /\b(eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley|albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|espeak)\b/i;
 
   const NATURAL_NAMED_RE =
-    /\b(mónica|monica|paulina|marisol|jorge|juan|luciana|jimena|elena|álvaro|alvaro|samantha|alex|daniel|karen|moira|tessa|serena|kate|oliver|ava|allison|aria|guy|jenny|sonia|ryan|xander|claire|ellen|fenna|maarten|colette|arnaud|dena|frank|lotte|ruben)\b/i;
+    /\b(mónica|monica|paulina|marisol|jorge|juan|luciana|jimena|elena|álvaro|alvaro|samantha|alex|daniel|karen|moira|tessa|serena|kate|oliver|ava|allison|aria|guy|jenny|sonia|ryan|xander|claire|ellen|fenna|maarten|colette|arnaud|dena|frank|lotte|ruben|kyoko|o-ren|otoya|hattori|nanami|keita|shiori|daichi|anna|petra|markus|viktor|katja|conrad|amala|florian|seraphina|helene|yannick|martin)\b/i;
 
   function isRoboticVoice(voice) {
     if (!voice || !voice.name) return false;
@@ -20,10 +20,10 @@
     if (!voice || !voice.name) return 'standard';
     if (isRoboticVoice(voice)) return 'robotic';
     const name = voice.name;
-    if (/online\s*\(natural\)|neural|google\s+(español|us english|uk english|nederlands)/i.test(name)) {
+    if (/online\s*\(natural\)|neural|google\s+(español|us english|uk english|nederlands|deutsch|日本語)/i.test(name)) {
       return 'neural';
     }
-    if (/premium|enhanced|siri|進階|增強|verbeterd/i.test(name)) {
+    if (/premium|enhanced|siri|進階|增強|verbeterd|erweitert|拡張/i.test(name)) {
       return 'enhanced';
     }
     if (NATURAL_NAMED_RE.test(name)) {
