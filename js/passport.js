@@ -12,10 +12,11 @@
     open: false,
     step: 1,
     courseId: 'es',
-    uiLang: 'zh-TW',
+    uiLang: 'en',
     dailyGoal: 5,
     travelerName: '',
     startPath: 'today', // 'phonics' | 'today' | 'flashcards'
+    onLangChange: null,
     onComplete: null,
   };
 
@@ -35,10 +36,11 @@
       open: true,
       step: 1,
       courseId: window.Storage ? window.Storage.getActiveCourseId() : 'es',
-      uiLang: window.I18n ? window.I18n.getLang() : 'zh-TW',
+      uiLang: window.I18n ? window.I18n.getLang() : 'en',
       dailyGoal: window.Storage ? window.Storage.getDailyGoalMin() : 5,
       travelerName: window.Storage ? window.Storage.getTravelerName() : '',
       startPath: 'today',
+      onLangChange: options.onLangChange || null,
       onComplete: options.onComplete || null,
     };
     const modal = document.getElementById('onboarding-modal');
@@ -166,7 +168,20 @@
       `;
     }
 
+    const topLangBarHtml = uiLangs
+      .map(
+        (l) => `
+        <button type="button" class="ob-top-lang-pill ${
+          obState.uiLang === l.code ? 'is-active' : ''
+        }" data-ob-lang="${l.code}">${escapeHtml(l.label)}</button>
+      `
+      )
+      .join('');
+
     body.innerHTML = `
+      <div class="ob-top-lang-bar" role="group" aria-label="Interface Language">
+        ${topLangBarHtml}
+      </div>
       <div class="ob-header">
         <div>
           <div class="ob-kicker">STAMPLINGO · WORKING HOLIDAY PASSPORT</div>
@@ -222,6 +237,9 @@
       btn.addEventListener('click', () => {
         obState.uiLang = btn.dataset.obLang;
         window.I18n.setLang(obState.uiLang);
+        if (typeof obState.onLangChange === 'function') {
+          obState.onLangChange(obState.uiLang);
+        }
         renderOnboarding();
       });
     });

@@ -71,6 +71,25 @@
     return (window.CourseRegistry && window.CourseRegistry.ORDER) || ['es', 'en', 'nl'];
   }
 
+  function detectBrowserUiLang() {
+    try {
+      const candidates = [];
+      if (typeof navigator !== 'undefined') {
+        if (Array.isArray(navigator.languages)) candidates.push(...navigator.languages);
+        if (navigator.language) candidates.push(navigator.language);
+      }
+      for (const raw of candidates) {
+        const code = String(raw || '').toLowerCase().trim();
+        if (!code) continue;
+        if (code.startsWith('zh')) return 'zh-TW';
+        if (code.startsWith('es')) return 'es';
+        if (code.startsWith('nl')) return 'nl';
+        if (code.startsWith('en')) return 'en';
+      }
+    } catch (e) {}
+    return 'en';
+  }
+
   function cloneDefaults() {
     const courses = {};
     for (const cid of getRegisteredCourseIds()) {
@@ -78,7 +97,7 @@
     }
     return {
       activeCourse: getRegisteredCourseIds()[0] || 'es',
-      uiLang: 'zh-TW',
+      uiLang: detectBrowserUiLang(),
       theme: 'auto',
       showPron: true,
       autoSpeak: true,

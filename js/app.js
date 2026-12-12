@@ -98,6 +98,20 @@
       if (cid && window.CourseRegistry.COURSES[cid]) {
         window.Storage.setActiveCourse(cid);
       }
+      const rawLang = (params.get('lang') || '').toLowerCase().trim();
+      if (rawLang) {
+        const langMap = {
+          'zh-tw': 'zh-TW',
+          'zh-hk': 'zh-TW',
+          'zh-hant': 'zh-TW',
+          zh: 'zh-TW',
+          en: 'en',
+          es: 'es',
+          nl: 'nl',
+        };
+        const mapped = langMap[rawLang];
+        if (mapped) window.Storage.setLang(mapped);
+      }
     } catch (e) {}
   }
 
@@ -1834,6 +1848,9 @@
   function launchPassportOnboarding() {
     if (!window.PassportBook) return;
     window.PassportBook.openOnboarding({
+      onLangChange: () => {
+        rerenderEverythingForLanguage();
+      },
       onComplete: async ({ courseId, startPath }) => {
         if (courseId && courseId !== window.Storage.getActiveCourseId()) {
           await switchCourse(courseId);

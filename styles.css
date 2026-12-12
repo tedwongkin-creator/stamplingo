@@ -6121,7 +6121,38 @@ ruby.ja-ruby rt {
 /* 4. 30-Second New Traveler Onboarding Modal */
 .modal-onboarding {
   max-width: 580px;
-  padding: 24px 26px;
+  padding: 22px 26px 24px;
+}
+
+.ob-top-lang-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.ob-top-lang-pill {
+  padding: 5px 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+  color: var(--text);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+
+.ob-top-lang-pill:hover {
+  border-color: var(--blue);
+}
+
+.ob-top-lang-pill.is-active {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #ffffff;
 }
 
 .ob-header {
