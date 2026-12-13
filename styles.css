@@ -1569,13 +1569,16 @@ button {
 .modal-backdrop {
   position: fixed;
   inset: 0;
-  z-index: 60;
-  background: rgba(24, 18, 13, 0.52);
+  z-index: 200;
+  background: rgba(24, 18, 13, 0.56);
   backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
   display: none;
-  align-items: center;
   justify-content: center;
-  padding: 20px;
+  align-items: flex-start;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: max(14px, env(safe-area-inset-top, 14px)) 14px max(20px, env(safe-area-inset-bottom, 20px));
 }
 
 .modal-backdrop.is-open {
@@ -1585,11 +1588,15 @@ button {
 .modal-card {
   width: 100%;
   max-width: 540px;
-  max-height: 90vh;
+  max-height: calc(100vh - 34px);
+  max-height: calc(100dvh - 30px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+  margin: auto;
   overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
   background: var(--surface);
   border-radius: var(--radius-lg);
-  padding: 26px 28px;
+  padding: 24px 26px;
   box-shadow: var(--shadow-lg);
   animation: popIn 0.22s ease;
 }
@@ -1773,7 +1780,7 @@ button {
   bottom: 24px;
   left: 50%;
   transform: translate(-50%, 16px);
-  z-index: 80;
+  z-index: 260;
   background: #241d18;
   color: #ffffff;
   padding: 11px 20px;
@@ -3315,7 +3322,7 @@ button {
     left: 0;
     right: 0;
     bottom: 0;
-    z-index: 60;
+    z-index: 50;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 4px;
@@ -6121,7 +6128,26 @@ ruby.ja-ruby rt {
 /* 4. 30-Second New Traveler Onboarding Modal */
 .modal-onboarding {
   max-width: 580px;
-  padding: 22px 26px 24px;
+  padding: 20px 24px 20px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.ob-top-lang-bar,
+.ob-header,
+.ob-steps-bar,
+.ob-footer {
+  flex-shrink: 0;
+}
+
+.ob-step-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  padding-right: 2px;
 }
 
 .ob-top-lang-bar {
@@ -6373,8 +6399,6 @@ ruby.ja-ruby rt {
 /* 5. My Passport Stamp Book Modal */
 .modal-passport {
   max-width: 720px;
-  max-height: 90vh;
-  overflow-y: auto;
 }
 
 .pb-cover-banner {
@@ -6568,8 +6592,6 @@ ruby.ja-ruby rt {
 /* 6. Overseas Emergency Pocket Card Modal */
 .modal-emergency {
   max-width: 780px;
-  max-height: 90vh;
-  overflow-y: auto;
 }
 
 .em-top-bar {
@@ -6791,8 +6813,6 @@ body.is-dark .em-hotline-num {
 /* 7. Commute Hands-Free Audio Loop Modal */
 .modal-commute {
   max-width: 560px;
-  max-height: 90vh;
-  overflow-y: auto;
 }
 
 .cm-source-block {
@@ -6918,6 +6938,51 @@ body.is-dark .em-hotline-num {
 @media (max-width: 640px) {
   .ctrl-em-lbl {
     display: none;
+  }
+
+  .modal-card {
+    padding: 18px 16px;
+  }
+
+  .modal-onboarding {
+    padding: 16px 16px 16px;
+  }
+
+  .ob-top-lang-bar {
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    gap: 5px;
+  }
+
+  .ob-top-lang-pill {
+    padding: 4px 9px;
+    font-size: 0.74rem;
+  }
+
+  .ob-title {
+    font-size: 1.14rem;
+  }
+
+  .ob-subtitle {
+    font-size: 0.82rem;
+  }
+
+  .ob-steps-bar {
+    margin: 10px 0 12px;
+  }
+
+  .ob-dest-card {
+    padding: 9px 11px;
+  }
+
+  .ob-name-group input,
+  .pb-name-input {
+    font-size: 16px;
+  }
+
+  .ob-footer {
+    margin-top: 12px;
+    padding-top: 12px;
   }
 
   .ob-dest-grid,
