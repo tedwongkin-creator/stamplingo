@@ -1,4 +1,4 @@
-const CACHE_NAME = 'stamplingo-v12';
+const CACHE_NAME = 'stamplingo-v13';
 
 const APP_SHELL_ASSETS = [
   './',
@@ -89,28 +89,44 @@ self.addEventListener('fetch', (event) => {
 
   if (req.mode === 'navigate' && url.origin === self.location.origin) {
     event.respondWith(
-      caches.match('./').then((cached) => {
-        const networkFetch = fetch('./')
-          .then((res) => {
-            if (res && res.status === 200 && !res.redirected) {
-              const copy = res.clone();
-              caches.open(CACHE_NAME).then((cache) => cache.put('./', copy));
-            }
-            return res;
-          })
-          .catch(() => null);
-
-        if (cached) {
-          event.waitUntil(networkFetch);
-          return cached;
-        }
-        return networkFetch.then((res) => res || caches.match('./'));
-      })
+      fetch('./', { cache: 'no-cache' })
+        .then((res) => {
+          if (res && res.status === 200 && !res.redirected) {
+            const copy = res.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put('./', copy));
+          }
+          return res;
+        })
+        .catch(() => caches.match('./'))
     );
     return;
   }
 
   if (url.origin === self.location.origin) {
+    const isCoreShell =
+      url.pathname.endsWith('/styles.css') ||
+      url.pathname.includes('/js/') ||
+      url.pathname.endsWith('/registry.js') ||
+      url.pathname.endsWith('/manifest.json');
+
+    if (isCoreShell) {
+      // Network-first for core shell so UI/CSS fixes arrive on the very next open, with full offline fallback
+      event.respondWith(
+        fetch(req, { cache: 'no-cache' })
+          .then((res) => {
+            if (res && res.status === 200 && !res.redirected) {
+              const copy = res.clone();
+              caches.open(CACHE_NAME).then((cache) => cache.put(req, copy));
+            }
+            return res;
+          })
+          .catch(() =>
+            caches.match(req).then((cached) => cached || new Response('', { status: 504, statusText: 'Offline' }))
+          )
+      );
+      return;
+    }
+
     event.respondWith(
       caches.match(req).then((cached) => {
         const networkFetch = fetch(req)

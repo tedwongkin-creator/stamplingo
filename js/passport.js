@@ -47,6 +47,7 @@
     if (!modal) return;
     renderOnboarding();
     modal.classList.add('is-open');
+    document.body.classList.add('has-modal-open');
   }
 
   function closeOnboarding(markDone = true) {
@@ -54,6 +55,7 @@
     if (markDone && window.Storage) window.Storage.setOnboardingDone(true);
     const modal = document.getElementById('onboarding-modal');
     if (modal) modal.classList.remove('is-open');
+    document.body.classList.remove('has-modal-open');
   }
 
   function renderOnboarding() {

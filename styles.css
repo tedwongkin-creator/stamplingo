@@ -1566,6 +1566,10 @@ button {
 }
 
 /* ==================== MODALS ==================== */
+body.has-modal-open {
+  overflow: hidden;
+}
+
 .modal-backdrop {
   position: fixed;
   inset: 0;
@@ -1578,7 +1582,8 @@ button {
   align-items: flex-start;
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
-  padding: max(14px, env(safe-area-inset-top, 14px)) 14px max(20px, env(safe-area-inset-bottom, 20px));
+  overscroll-behavior: contain;
+  padding: calc(12px + env(safe-area-inset-top, 0px)) 14px calc(16px + env(safe-area-inset-bottom, 0px));
 }
 
 .modal-backdrop.is-open {
@@ -1589,7 +1594,7 @@ button {
   width: 100%;
   max-width: 540px;
   max-height: calc(100vh - 34px);
-  max-height: calc(100dvh - 30px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+  max-height: calc(100dvh - 28px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
   margin: auto;
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
@@ -6128,10 +6133,11 @@ ruby.ja-ruby rt {
 /* 4. 30-Second New Traveler Onboarding Modal */
 .modal-onboarding {
   max-width: 580px;
-  padding: 20px 24px 20px;
+  padding: 18px 22px 0;
   display: flex;
   flex-direction: column;
-  overflow: hidden;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
 }
 
 .ob-top-lang-bar,
@@ -6147,7 +6153,7 @@ ruby.ja-ruby rt {
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
   overscroll-behavior: contain;
-  padding-right: 2px;
+  padding: 0 2px 12px;
 }
 
 .ob-top-lang-bar {
@@ -6387,13 +6393,17 @@ ruby.ja-ruby rt {
 }
 
 .ob-footer {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 10px;
-  margin-top: 20px;
-  padding-top: 14px;
+  margin-top: 8px;
+  padding: 12px 0 16px;
   border-top: 1px solid var(--border);
+  background: var(--surface);
 }
 
 /* 5. My Passport Stamp Book Modal */
@@ -6945,7 +6955,7 @@ body.is-dark .em-hotline-num {
   }
 
   .modal-onboarding {
-    padding: 16px 16px 16px;
+    padding: 14px 16px 0;
   }
 
   .ob-top-lang-bar {
@@ -6981,8 +6991,8 @@ body.is-dark .em-hotline-num {
   }
 
   .ob-footer {
-    margin-top: 12px;
-    padding-top: 12px;
+    margin-top: 6px;
+    padding: 10px 0 14px;
   }
 
   .ob-dest-grid,
