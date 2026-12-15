@@ -11,6 +11,15 @@
     },
     "base": "ab / abfahren"
   },
+  "abdeckt": {
+    "meaning": {
+      "zh-TW": "涵蓋、給付（保險範圍）",
+      "en": "covers (insurance, costs)",
+      "es": "cubre (seguro, gastos)",
+      "nl": "dekt (verzekering, kosten)"
+    },
+    "base": "abdecken"
+  },
   "abend": {
     "meaning": {
       "zh-TW": "晚上、傍晚",
@@ -46,6 +55,33 @@
     },
     "base": "abfeiern"
   },
+  "abgerufen": {
+    "meaning": {
+      "zh-TW": "調取、查詢取得（資料）",
+      "en": "retrieved, fetched (data)",
+      "es": "recuperado, consultado (datos)",
+      "nl": "opgehaald, opgevraagd (gegevens)"
+    },
+    "base": "abrufen"
+  },
+  "abgeschickt": {
+    "meaning": {
+      "zh-TW": "寄出、送出",
+      "en": "sent off, dispatched",
+      "es": "enviado, despachado",
+      "nl": "verstuurd, verzonden"
+    },
+    "base": "abschicken"
+  },
+  "abgezogen": {
+    "meaning": {
+      "zh-TW": "扣除（從薪水中）",
+      "en": "deducted (from salary)",
+      "es": "deducido, descontado (del salario)",
+      "nl": "ingehouden, afgetrokken (van het salaris)"
+    },
+    "base": "abziehen"
+  },
   "abitur": {
     "meaning": {
       "zh-TW": "德國高中畢業會考（大學入學資格）",
@@ -54,6 +90,15 @@
       "nl": "Duits vwo-diploma (Abitur)"
     },
     "base": "das Abitur"
+  },
+  "abläufe": {
+    "meaning": {
+      "zh-TW": "流程、作業程序（複數）",
+      "en": "processes, workflows (plural)",
+      "es": "procesos, procedimientos (plural)",
+      "nl": "processen, werkprocessen (meervoud)"
+    },
+    "base": "der Ablauf"
   },
   "abrechnung": {
     "meaning": {
@@ -64,6 +109,33 @@
     },
     "base": "die Abrechnung"
   },
+  "abschiedsfeier": {
+    "meaning": {
+      "zh-TW": "歡送會、告別派對",
+      "en": "farewell party",
+      "es": "fiesta de despedida",
+      "nl": "afscheidsfeest"
+    },
+    "base": "die Abschiedsfeier"
+  },
+  "abschließen": {
+    "meaning": {
+      "zh-TW": "簽訂（合約）、締結",
+      "en": "to conclude, sign (a contract)",
+      "es": "firmar, celebrar (un contrato)",
+      "nl": "afsluiten (een contract)"
+    },
+    "base": "abschließen"
+  },
+  "absetzen": {
+    "meaning": {
+      "zh-TW": "抵稅、申報扣除",
+      "en": "to deduct (from taxes)",
+      "es": "desgravar, deducir (de impuestos)",
+      "nl": "aftrekken (van de belasting)"
+    },
+    "base": "absetzen"
+  },
   "abstand": {
     "meaning": {
       "zh-TW": "距離、間隔",
@@ -72,6 +144,14 @@
       "nl": "afstand"
     },
     "base": "der Abstand"
+  },
+  "acht": {
+    "meaning": {
+      "zh-TW": "八",
+      "en": "eight",
+      "es": "ocho",
+      "nl": "acht"
+    }
   },
   "achte": {
     "meaning": {
@@ -90,6 +170,15 @@
       "nl": "achttien"
     }
   },
+  "adresse": {
+    "meaning": {
+      "zh-TW": "地址、住址",
+      "en": "address",
+      "es": "dirección",
+      "nl": "adres"
+    },
+    "base": "die Adresse"
+  },
   "akku": {
     "meaning": {
       "zh-TW": "充電電池、電量",
@@ -107,6 +196,23 @@
       "nl": "momenteel, actueel"
     }
   },
+  "aldi": {
+    "meaning": {
+      "zh-TW": "Aldi（德國平價連鎖超市）",
+      "en": "Aldi (German discount supermarket chain)",
+      "es": "Aldi (cadena alemana de supermercados de descuento)",
+      "nl": "Aldi (Duitse discountsupermarktketen)"
+    }
+  },
+  "all": {
+    "meaning": {
+      "zh-TW": "所有、全部的",
+      "en": "all",
+      "es": "todo, todos",
+      "nl": "al, alle"
+    },
+    "base": "alle"
+  },
   "alle": {
     "meaning": {
       "zh-TW": "全部的、所有的",
@@ -115,6 +221,15 @@
       "nl": "alle"
     },
     "base": "all-"
+  },
+  "alleinstehende": {
+    "meaning": {
+      "zh-TW": "單身人士、獨居者（複數）",
+      "en": "single people (plural)",
+      "es": "personas solteras (plural)",
+      "nl": "alleenstaanden (meervoud)"
+    },
+    "base": "der/die Alleinstehende"
   },
   "allem": {
     "meaning": {
@@ -134,6 +249,14 @@
     },
     "base": "all-"
   },
+  "allerdings": {
+    "meaning": {
+      "zh-TW": "不過、然而、但要注意的是",
+      "en": "however, though, admittedly",
+      "es": "sin embargo, aunque",
+      "nl": "echter, weliswaar, maar"
+    }
+  },
   "allerwichtigsten": {
     "meaning": {
       "zh-TW": "最最要緊的、最重要的",
@@ -151,6 +274,14 @@
       "nl": "alles"
     }
   },
+  "allmählich": {
+    "meaning": {
+      "zh-TW": "逐漸、漸漸地",
+      "en": "gradually, little by little",
+      "es": "paulatinamente, poco a poco",
+      "nl": "geleidelijk, langzamerhand"
+    }
+  },
   "alltag": {
     "meaning": {
       "zh-TW": "日常生活",
@@ -159,6 +290,15 @@
       "nl": "dagelijks leven"
     },
     "base": "der Alltag"
+  },
+  "alltagsdeutsch": {
+    "meaning": {
+      "zh-TW": "日常德語、生活德語",
+      "en": "everyday German",
+      "es": "alemán cotidiano",
+      "nl": "alledaags Duits"
+    },
+    "base": "das Alltagsdeutsch"
   },
   "als": {
     "meaning": {
@@ -193,6 +333,15 @@
       "nl": "oude"
     },
     "base": "alt"
+  },
+  "altglascontainer": {
+    "meaning": {
+      "zh-TW": "舊玻璃回收箱",
+      "en": "glass recycling container, bottle bank",
+      "es": "contenedor de reciclaje de vidrio",
+      "nl": "glasbak"
+    },
+    "base": "der Altglascontainer"
   },
   "am": {
     "meaning": {
@@ -229,6 +378,15 @@
     },
     "base": "anbieten"
   },
+  "andere": {
+    "meaning": {
+      "zh-TW": "其他的、另一班的",
+      "en": "other, another",
+      "es": "otra, otro",
+      "nl": "andere"
+    },
+    "base": "anderer"
+  },
   "anderen": {
     "meaning": {
       "zh-TW": "其他的、別的",
@@ -255,6 +413,24 @@
       "nl": "aanvankelijk, in het begin"
     }
   },
+  "angeboten": {
+    "meaning": {
+      "zh-TW": "提供、主動提議",
+      "en": "offered",
+      "es": "ofrecido",
+      "nl": "aangeboden"
+    },
+    "base": "anbieten"
+  },
+  "angegeben": {
+    "meaning": {
+      "zh-TW": "標明、註明",
+      "en": "stated, indicated, listed",
+      "es": "indicado, especificado",
+      "nl": "vermeld, aangegeven"
+    },
+    "base": "angeben"
+  },
   "angekommen": {
     "meaning": {
       "zh-TW": "到達；安頓下來、融入",
@@ -264,6 +440,15 @@
     },
     "base": "ankommen"
   },
+  "angenehme": {
+    "meaning": {
+      "zh-TW": "宜人的、舒適愉快的",
+      "en": "pleasant, agreeable",
+      "es": "agradable",
+      "nl": "aangename, prettige"
+    },
+    "base": "angenehm"
+  },
   "angesprochen": {
     "meaning": {
       "zh-TW": "被提及、指出",
@@ -272,6 +457,33 @@
       "nl": "aangesproken, aangekaart"
     },
     "base": "ansprechen"
+  },
+  "angst": {
+    "meaning": {
+      "zh-TW": "害怕、恐懼",
+      "en": "fear, anxiety",
+      "es": "miedo, temor",
+      "nl": "angst"
+    },
+    "base": "die Angst"
+  },
+  "ankommt": {
+    "meaning": {
+      "zh-TW": "送達、抵達",
+      "en": "arrives",
+      "es": "llega",
+      "nl": "aankomt"
+    },
+    "base": "ankommen"
+  },
+  "anmeldeformular": {
+    "meaning": {
+      "zh-TW": "登記表、入籍申報表",
+      "en": "registration form",
+      "es": "formulario de registro / empadronamiento",
+      "nl": "inschrijfformulier, aanmeldingsformulier"
+    },
+    "base": "das Anmeldeformular"
   },
   "anmelden": {
     "meaning": {
@@ -290,6 +502,15 @@
     },
     "base": "die Anmeldung"
   },
+  "ans": {
+    "meaning": {
+      "zh-TW": "到……（an das 的縮寫；ans Herz legen：鄭重叮囑）",
+      "en": "to the (contraction of an das; ans Herz legen: to urge)",
+      "es": "al, a lo (contracción de an das)",
+      "nl": "aan het (samentrekking van an das)"
+    },
+    "base": "an das"
+  },
   "anschluss": {
     "meaning": {
       "zh-TW": "轉乘班次、銜接列車",
@@ -307,6 +528,15 @@
       "nl": "aansluitende trein"
     },
     "base": "der Anschlusszug"
+  },
+  "anschreiben": {
+    "meaning": {
+      "zh-TW": "求職信、自薦信",
+      "en": "cover letter",
+      "es": "carta de presentación",
+      "nl": "sollicitatiebrief, motivatiebrief"
+    },
+    "base": "das Anschreiben"
   },
   "anstrengend": {
     "meaning": {
@@ -333,6 +563,15 @@
       "nl": "antwoord"
     },
     "base": "die Antwort"
+  },
+  "antwortet": {
+    "meaning": {
+      "zh-TW": "回覆、回答",
+      "en": "answers, replies",
+      "es": "responde, contesta",
+      "nl": "antwoordt, reageert"
+    },
+    "base": "antworten"
   },
   "anzeige": {
     "meaning": {
@@ -361,6 +600,15 @@
     },
     "base": "die Apfelschorle"
   },
+  "apfelstrudel": {
+    "meaning": {
+      "zh-TW": "蘋果捲（德奧傳統甜點）",
+      "en": "apple strudel",
+      "es": "strudel de manzana",
+      "nl": "apfelstrudel, appelstrudel"
+    },
+    "base": "der Apfelstrudel"
+  },
   "apotheke": {
     "meaning": {
       "zh-TW": "藥局",
@@ -369,6 +617,15 @@
       "nl": "apotheek"
     },
     "base": "die Apotheke"
+  },
+  "apothekerin": {
+    "meaning": {
+      "zh-TW": "女藥師、女藥劑師",
+      "en": "female pharmacist",
+      "es": "farmacéutica",
+      "nl": "apothekeres, vrouwelijke apotheker"
+    },
+    "base": "die Apothekerin"
   },
   "app": {
     "meaning": {
@@ -397,6 +654,15 @@
     },
     "base": "die Arbeit"
   },
+  "arbeite": {
+    "meaning": {
+      "zh-TW": "工作（第一人稱單數）",
+      "en": "work (1st person singular)",
+      "es": "trabajo (verbo)",
+      "nl": "werk (ik-vorm)"
+    },
+    "base": "arbeiten"
+  },
   "arbeitet": {
     "meaning": {
       "zh-TW": "工作；指導新人（搭配 ein）",
@@ -405,6 +671,15 @@
       "nl": "werkt; werkt in (met ein)"
     },
     "base": "arbeiten / einarbeiten"
+  },
+  "arbeitete": {
+    "meaning": {
+      "zh-TW": "工作過、當時工作（過去式）",
+      "en": "worked (past tense)",
+      "es": "trabajaba, trabajé",
+      "nl": "werkte"
+    },
+    "base": "arbeiten"
   },
   "arbeitgeber": {
     "meaning": {
@@ -415,6 +690,15 @@
     },
     "base": "der Arbeitgeber"
   },
+  "arbeitsalltag": {
+    "meaning": {
+      "zh-TW": "日常工作、職場日常",
+      "en": "everyday working life",
+      "es": "rutina laboral, día a día en el trabajo",
+      "nl": "dagelijks werk, werkdagelijkse praktijk"
+    },
+    "base": "der Arbeitsalltag"
+  },
   "arbeitserlaubnis": {
     "meaning": {
       "zh-TW": "工作許可",
@@ -424,6 +708,33 @@
     },
     "base": "die Arbeitserlaubnis"
   },
+  "arbeitskleidung": {
+    "meaning": {
+      "zh-TW": "工作服、制服",
+      "en": "work clothes, workwear",
+      "es": "ropa de trabajo",
+      "nl": "werkkleding"
+    },
+    "base": "die Arbeitskleidung"
+  },
+  "arbeitslosenversicherung": {
+    "meaning": {
+      "zh-TW": "失業保險",
+      "en": "unemployment insurance",
+      "es": "seguro de desempleo",
+      "nl": "werkloosheidsverzekering"
+    },
+    "base": "die Arbeitslosenversicherung"
+  },
+  "arbeitsunfähigkeitsbescheinigung": {
+    "meaning": {
+      "zh-TW": "病假證明書、無法工作證明（簡稱 AU）",
+      "en": "medical certificate of incapacity for work (sick note, AU)",
+      "es": "parte de baja médica (AU)",
+      "nl": "doktersverklaring voor arbeidsongeschiktheid (ziektebriefje)"
+    },
+    "base": "die Arbeitsunfähigkeitsbescheinigung"
+  },
   "arbeitsvertrag": {
     "meaning": {
       "zh-TW": "勞動契約、工作合約",
@@ -432,6 +743,24 @@
       "nl": "arbeidscontract"
     },
     "base": "der Arbeitsvertrag"
+  },
+  "arbeitsvertrags": {
+    "meaning": {
+      "zh-TW": "勞動合約的、聘僱契約的（所有格）",
+      "en": "of the employment contract (genitive)",
+      "es": "del contrato de trabajo",
+      "nl": "van het arbeidscontract"
+    },
+    "base": "der Arbeitsvertrag"
+  },
+  "arbeitsweg": {
+    "meaning": {
+      "zh-TW": "通勤路線、上下班路程",
+      "en": "commute, way to work",
+      "es": "trayecto al trabajo",
+      "nl": "woon-werkverkeer, weg naar het werk"
+    },
+    "base": "der Arbeitsweg"
   },
   "arbeitszeit": {
     "meaning": {
@@ -469,6 +798,33 @@
     },
     "base": "der Arzt"
   },
+  "arztbesuch": {
+    "meaning": {
+      "zh-TW": "看醫生、就診",
+      "en": "doctor's visit",
+      "es": "visita al médico",
+      "nl": "doktersbezoek"
+    },
+    "base": "der Arztbesuch"
+  },
+  "arztbesuche": {
+    "meaning": {
+      "zh-TW": "看診、就醫（複數）",
+      "en": "doctor's visits (plural)",
+      "es": "visitas al médico (plural)",
+      "nl": "doktersbezoeken (meervoud)"
+    },
+    "base": "der Arztbesuch"
+  },
+  "au": {
+    "meaning": {
+      "zh-TW": "病假證明簡稱（即無法工作證明）",
+      "en": "sick note abbreviation (Arbeitsunfähigkeitsbescheinigung)",
+      "es": "abreviatura de baja médica (Arbeitsunfähigkeitsbescheinigung)",
+      "nl": "afkorting voor arbeidsongeschiktheidsverklaring (ziektebriefje)"
+    },
+    "base": "die Arbeitsunfähigkeitsbescheinigung"
+  },
   "auch": {
     "meaning": {
       "zh-TW": "也、同樣",
@@ -485,6 +841,24 @@
       "nl": "op"
     }
   },
+  "aufbau": {
+    "meaning": {
+      "zh-TW": "搭建、佈置（場地）",
+      "en": "setting up, assembly (of an event/structure)",
+      "es": "montaje, preparación",
+      "nl": "opbouw"
+    },
+    "base": "der Aufbau"
+  },
+  "aufenthalts": {
+    "meaning": {
+      "zh-TW": "居留期間的、停留的（所有格）",
+      "en": "of the stay, residence (genitive)",
+      "es": "de la estancia",
+      "nl": "van het verblijf"
+    },
+    "base": "der Aufenthalt"
+  },
   "aufenthaltserlaubnis": {
     "meaning": {
       "zh-TW": "居留許可、居留證",
@@ -493,6 +867,33 @@
       "nl": "verblijfsvergunning"
     },
     "base": "die Aufenthaltserlaubnis"
+  },
+  "aufgerundeten": {
+    "meaning": {
+      "zh-TW": "進位取整後的（金額）",
+      "en": "rounded-up (amount)",
+      "es": "redondeado al alza (importe)",
+      "nl": "naar boven afgeronde (bedrag)"
+    },
+    "base": "aufgerundet"
+  },
+  "auftaucht": {
+    "meaning": {
+      "zh-TW": "出現、準時到場",
+      "en": "shows up, turns up",
+      "es": "aparece, se presenta",
+      "nl": "opdaagt, verschijnt"
+    },
+    "base": "auftauchen"
+  },
+  "aufzubewahren": {
+    "meaning": {
+      "zh-TW": "妥善保存、留存",
+      "en": "to keep, store safely",
+      "es": "guardar, conservar",
+      "nl": "te bewaren"
+    },
+    "base": "aufbewahren"
   },
   "aufzug": {
     "meaning": {
@@ -503,6 +904,15 @@
     },
     "base": "der Aufzug"
   },
+  "auge": {
+    "meaning": {
+      "zh-TW": "眼睛（ins Auge fallen：映入眼簾）",
+      "en": "eye (ins Auge fallen: to catch one's eye)",
+      "es": "ojo (ins Auge fallen: llamar la atención)",
+      "nl": "oog (ins Auge fallen: in het oog springen)"
+    },
+    "base": "das Auge"
+  },
   "aus": {
     "meaning": {
       "zh-TW": "從、出於；分離動詞前綴（如 aussehen 看起來）",
@@ -512,6 +922,68 @@
     },
     "base": "aus / aussehen"
   },
+  "ausflüge": {
+    "meaning": {
+      "zh-TW": "郊遊、短途旅行（複數）",
+      "en": "excursions, day trips (plural)",
+      "es": "excursiones, paseos (plural)",
+      "nl": "uitstapjes, excursies (meervoud)"
+    },
+    "base": "der Ausflug"
+  },
+  "ausgaben": {
+    "meaning": {
+      "zh-TW": "支出、開銷（複數）",
+      "en": "expenses, expenditures (plural)",
+      "es": "gastos (plural)",
+      "nl": "uitgaven, onkosten (meervoud)"
+    },
+    "base": "die Ausgabe"
+  },
+  "ausgefüllt": {
+    "meaning": {
+      "zh-TW": "填寫完畢（表單）",
+      "en": "filled out, completed (form)",
+      "es": "rellenado, completado (formulario)",
+      "nl": "ingevuld (formulier)"
+    },
+    "base": "ausfüllen"
+  },
+  "ausgefüllte": {
+    "meaning": {
+      "zh-TW": "已填寫好的",
+      "en": "filled-out, completed",
+      "es": "rellenado, cumplimentado",
+      "nl": "ingevulde"
+    },
+    "base": "ausgefüllt"
+  },
+  "ausgesprochen": {
+    "meaning": {
+      "zh-TW": "非常、極其",
+      "en": "exceptionally, decidedly, remarkably",
+      "es": "sumamente, extraordinariamente",
+      "nl": "uitgesproken, bijzonder"
+    }
+  },
+  "aushilfsjob": {
+    "meaning": {
+      "zh-TW": "臨時工、兼職幫手工作",
+      "en": "temp job, casual/part-time job",
+      "es": "trabajo temporal / de apoyo",
+      "nl": "bijbaan, tijdelijk werk"
+    },
+    "base": "der Aushilfsjob"
+  },
+  "auslandsjahr": {
+    "meaning": {
+      "zh-TW": "海外一年、出國旅居年",
+      "en": "year abroad",
+      "es": "año en el extranjero",
+      "nl": "jaar in het buitenland"
+    },
+    "base": "das Auslandsjahr"
+  },
   "ausnahmsweise": {
     "meaning": {
       "zh-TW": "破例地、例外地",
@@ -519,6 +991,32 @@
       "es": "excepcionalmente",
       "nl": "bij uitzondering"
     }
+  },
+  "ausruhen": {
+    "meaning": {
+      "zh-TW": "好好休息、休養",
+      "en": "to rest, recover",
+      "es": "descansar, reposar",
+      "nl": "uitrusten"
+    },
+    "base": "ausruhen"
+  },
+  "ausschließlich": {
+    "meaning": {
+      "zh-TW": "僅限、專門、只",
+      "en": "exclusively, solely",
+      "es": "exclusivamente, únicamente",
+      "nl": "uitsluitend, enkel"
+    }
+  },
+  "ausweis": {
+    "meaning": {
+      "zh-TW": "身分證件、證件",
+      "en": "ID card, identification document",
+      "es": "documento de identidad, identificación",
+      "nl": "identiteitsbewijs, legitimatie"
+    },
+    "base": "der Ausweis"
   },
   "auszug": {
     "meaning": {
@@ -529,12 +1027,29 @@
     },
     "base": "der Auszug"
   },
+  "automaten": {
+    "meaning": {
+      "zh-TW": "自動販賣機、售票機",
+      "en": "vending / ticket machine",
+      "es": "máquina expendedora / de billetes",
+      "nl": "automaat, kaartjesautomaat"
+    },
+    "base": "der Automat"
+  },
   "automatisch": {
     "meaning": {
       "zh-TW": "自動地",
       "en": "automatically",
       "es": "automáticamente",
       "nl": "automatisch"
+    }
+  },
+  "außen": {
+    "meaning": {
+      "zh-TW": "外面、外表",
+      "en": "outside, on the outside",
+      "es": "por fuera, en el exterior",
+      "nl": "buiten, van buiten"
     }
   },
   "außerdem": {
@@ -545,6 +1060,14 @@
       "nl": "bovendien"
     }
   },
+  "b": {
+    "meaning": {
+      "zh-TW": "B 級（歐盟語言分級，如 B2）",
+      "en": "B (CEFR language level, e.g. B2)",
+      "es": "B (nivel de idioma MCER, p. ej. B2)",
+      "nl": "B (ERK-taalniveau, bijv. B2)"
+    }
+  },
   "bahn": {
     "meaning": {
       "zh-TW": "鐵路、火車（如 S-Bahn 市郊鐵路）",
@@ -553,6 +1076,24 @@
       "nl": "trein, spoorweg"
     },
     "base": "die Bahn"
+  },
+  "bananenschalen": {
+    "meaning": {
+      "zh-TW": "香蕉皮（複數）",
+      "en": "banana peels (plural)",
+      "es": "cáscaras de plátano (plural)",
+      "nl": "bananenschillen (meervoud)"
+    },
+    "base": "die Bananenschale"
+  },
+  "band": {
+    "meaning": {
+      "zh-TW": "結帳輸送帶",
+      "en": "conveyor belt (at checkout)",
+      "es": "cinta transportadora (de la caja)",
+      "nl": "lopende band (bij de kassa)"
+    },
+    "base": "das Band"
   },
   "banking": {
     "meaning": {
@@ -579,6 +1120,15 @@
       "nl": "werkzaamheden, bouwwerkzaamheden"
     },
     "base": "die Bauarbeiten (Pl.)"
+  },
+  "bayerische": {
+    "meaning": {
+      "zh-TW": "巴伐利亞的",
+      "en": "Bavarian",
+      "es": "bávaro, bávara",
+      "nl": "Beierse"
+    },
+    "base": "bayerisch"
   },
   "beantragen": {
     "meaning": {
@@ -614,6 +1164,15 @@
       "nl": "tijdelijk, voor bepaalde tijd"
     }
   },
+  "befristetes": {
+    "meaning": {
+      "zh-TW": "有期限的、限期的",
+      "en": "fixed-term, temporary, time-limited",
+      "es": "temporal, de duración determinada",
+      "nl": "tijdelijk, voor bepaalde tijd"
+    },
+    "base": "befristet"
+  },
   "beginnt": {
     "meaning": {
       "zh-TW": "開始",
@@ -622,6 +1181,15 @@
       "nl": "begint"
     },
     "base": "beginnen"
+  },
+  "behält": {
+    "meaning": {
+      "zh-TW": "保留、留下（薪資）",
+      "en": "keeps, retains",
+      "es": "conserva, se queda con",
+      "nl": "behoudt, houdt over"
+    },
+    "base": "behalten"
   },
   "bei": {
     "meaning": {
@@ -640,6 +1208,33 @@
     },
     "base": "bei dem"
   },
+  "beiträge": {
+    "meaning": {
+      "zh-TW": "保費、繳納款項（複數）",
+      "en": "contributions, dues (plural)",
+      "es": "cotizaciones, contribuciones (plural)",
+      "nl": "premies, bijdragen (meervoud)"
+    },
+    "base": "der Beitrag"
+  },
+  "beizutreten": {
+    "meaning": {
+      "zh-TW": "加入（協會、社團）",
+      "en": "to join (a club, association)",
+      "es": "unirse a, afiliarse a (un club)",
+      "nl": "lid te worden van, toe te treden tot"
+    },
+    "base": "beitreten"
+  },
+  "bekannte": {
+    "meaning": {
+      "zh-TW": "女性熟人、朋友",
+      "en": "female acquaintance",
+      "es": "conocida",
+      "nl": "vrouwelijke bekende, kennis"
+    },
+    "base": "die Bekannte"
+  },
   "bekomme": {
     "meaning": {
       "zh-TW": "得到、收到",
@@ -657,6 +1252,15 @@
       "nl": "krijgen, ontvangen"
     }
   },
+  "bekommst": {
+    "meaning": {
+      "zh-TW": "收到、拿到（第二人稱單數）",
+      "en": "get, receive (2nd person singular)",
+      "es": "recibes, obtienes",
+      "nl": "krijgt, ontvangt"
+    },
+    "base": "bekommen"
+  },
   "bekommt": {
     "meaning": {
       "zh-TW": "得到、買得到",
@@ -665,6 +1269,15 @@
       "nl": "krijgt"
     },
     "base": "bekommen"
+  },
+  "belege": {
+    "meaning": {
+      "zh-TW": "收據、單據憑證（複數）",
+      "en": "receipts, vouchers, supporting documents (plural)",
+      "es": "recibos, comprobantes (plural)",
+      "nl": "bonnetjes, bewijsstukken (meervoud)"
+    },
+    "base": "der Beleg"
   },
   "beliebte": {
     "meaning": {
@@ -698,6 +1311,23 @@
       "en": "conveniently, comfortably",
       "es": "cómodamente",
       "nl": "gemakkelijk, comfortabel"
+    }
+  },
+  "berechnet": {
+    "meaning": {
+      "zh-TW": "計算",
+      "en": "calculated, computed",
+      "es": "calculado",
+      "nl": "berekend"
+    },
+    "base": "berechnen"
+  },
+  "bereits": {
+    "meaning": {
+      "zh-TW": "已經、早已",
+      "en": "already",
+      "es": "ya",
+      "nl": "al, reeds"
     }
   },
   "bericht": {
@@ -734,6 +1364,15 @@
     },
     "base": "der Beruf"
   },
+  "berufliche": {
+    "meaning": {
+      "zh-TW": "職業上的、工作相關的",
+      "en": "work-related, professional",
+      "es": "profesionales, laborales",
+      "nl": "beroepsmatige, werkgerelateerde"
+    },
+    "base": "beruflich"
+  },
   "berufsalltag": {
     "meaning": {
       "zh-TW": "職場日常",
@@ -752,6 +1391,32 @@
     },
     "base": "berühmt"
   },
+  "bescheid": {
+    "meaning": {
+      "zh-TW": "通知、消息（Bescheid sagen：告知）",
+      "en": "notice, word (Bescheid sagen: to let know)",
+      "es": "aviso, noticia (Bescheid sagen: avisar)",
+      "nl": "bericht, bescheid (Bescheid sagen: laten weten)"
+    },
+    "base": "der Bescheid"
+  },
+  "besonders": {
+    "meaning": {
+      "zh-TW": "特別、尤其",
+      "en": "especially, particularly",
+      "es": "especialmente, particularmente",
+      "nl": "bijzonder, vooral"
+    }
+  },
+  "bestandenen": {
+    "meaning": {
+      "zh-TW": "通過的、考過的（考試）",
+      "en": "passed (exam)",
+      "es": "aprobado, superado (examen)",
+      "nl": "geslaagde, behaalde (examen)"
+    },
+    "base": "bestanden"
+  },
   "bestelle": {
     "meaning": {
       "zh-TW": "點餐、訂購",
@@ -760,6 +1425,15 @@
       "nl": "bestel"
     },
     "base": "bestellen"
+  },
+  "besten": {
+    "meaning": {
+      "zh-TW": "最好（am besten：最好是）",
+      "en": "best (am besten: best of all)",
+      "es": "mejor (am besten: lo mejor)",
+      "nl": "beste (am besten: het beste)"
+    },
+    "base": "gut"
   },
   "bestätigung": {
     "meaning": {
@@ -770,6 +1444,24 @@
     },
     "base": "die Bestätigung"
   },
+  "bestätigungsmail": {
+    "meaning": {
+      "zh-TW": "確認電子郵件",
+      "en": "confirmation email",
+      "es": "correo de confirmación",
+      "nl": "bevestigingsmail"
+    },
+    "base": "die Bestätigungsmail"
+  },
+  "besuche": {
+    "meaning": {
+      "zh-TW": "去上（課）、參加（第一人稱單數）",
+      "en": "attend (a course), visit (1st person singular)",
+      "es": "asisto a (un curso), visito",
+      "nl": "volg (een cursus), bezoek"
+    },
+    "base": "besuchen"
+  },
   "besuchen": {
     "meaning": {
       "zh-TW": "拜訪、探望",
@@ -777,6 +1469,15 @@
       "es": "visitar",
       "nl": "bezoeken"
     }
+  },
+  "betrag": {
+    "meaning": {
+      "zh-TW": "金額、總額",
+      "en": "amount, sum",
+      "es": "importe, monto",
+      "nl": "bedrag"
+    },
+    "base": "der Betrag"
   },
   "betrieben": {
     "meaning": {
@@ -822,6 +1523,24 @@
     },
     "base": "der Bewerber"
   },
+  "bewerbungskosten": {
+    "meaning": {
+      "zh-TW": "求職費用、應徵支出",
+      "en": "job application expenses",
+      "es": "gastos de solicitud de empleo",
+      "nl": "sollicitatiekosten"
+    },
+    "base": "die Bewerbungskosten"
+  },
+  "bezahlbaren": {
+    "meaning": {
+      "zh-TW": "負擔得起的、平價的",
+      "en": "affordable",
+      "es": "asequible",
+      "nl": "betaalbare"
+    },
+    "base": "bezahlbar"
+  },
   "bezahle": {
     "meaning": {
       "zh-TW": "付款、支付",
@@ -848,6 +1567,15 @@
     },
     "base": "bezahlen"
   },
+  "bezahlten": {
+    "meaning": {
+      "zh-TW": "支薪的、有給薪的",
+      "en": "paid",
+      "es": "remunerado, pagado",
+      "nl": "betaalde"
+    },
+    "base": "bezahlt"
+  },
   "biergarten": {
     "meaning": {
       "zh-TW": "露天啤酒花園",
@@ -857,6 +1585,24 @@
     },
     "base": "der Biergarten"
   },
+  "bildet": {
+    "meaning": {
+      "zh-TW": "形成、產生（如發霉）",
+      "en": "forms, develops",
+      "es": "se forma, se produce",
+      "nl": "vormt, ontstaat"
+    },
+    "base": "bilden"
+  },
+  "bildschirm": {
+    "meaning": {
+      "zh-TW": "螢幕、顯示器",
+      "en": "screen, display",
+      "es": "pantalla",
+      "nl": "scherm, beeldscherm"
+    },
+    "base": "der Bildschirm"
+  },
   "bin": {
     "meaning": {
       "zh-TW": "是（我）",
@@ -865,6 +1611,15 @@
       "nl": "ben"
     },
     "base": "sein"
+  },
+  "biotonne": {
+    "meaning": {
+      "zh-TW": "廚餘桶、有機垃圾桶",
+      "en": "organic waste bin, compost bin",
+      "es": "contenedor de residuos orgánicos",
+      "nl": "gft-bak, biobak"
+    },
+    "base": "die Biotonne"
   },
   "bis": {
     "meaning": {
@@ -891,6 +1646,24 @@
       "nl": "alsjeblieft, alstublieft"
     }
   },
+  "blaue": {
+    "meaning": {
+      "zh-TW": "藍色的",
+      "en": "blue",
+      "es": "azul",
+      "nl": "blauwe"
+    },
+    "base": "blau"
+  },
+  "bleiben": {
+    "meaning": {
+      "zh-TW": "保持、維持（狀態）",
+      "en": "to remain, stay",
+      "es": "permanecer, quedarse",
+      "nl": "blijven"
+    },
+    "base": "bleiben"
+  },
   "bleibst": {
     "meaning": {
       "zh-TW": "留下、待著（你）",
@@ -909,12 +1682,39 @@
     },
     "base": "blinken"
   },
+  "bohren": {
+    "meaning": {
+      "zh-TW": "鑽孔、使用電鑽",
+      "en": "to drill",
+      "es": "taladrar",
+      "nl": "boren"
+    },
+    "base": "bohren"
+  },
+  "bon": {
+    "meaning": {
+      "zh-TW": "收據、退瓶券",
+      "en": "receipt, voucher",
+      "es": "recibo, vale, ticket",
+      "nl": "bon, bonnetje"
+    },
+    "base": "der Bon"
+  },
   "brauche": {
     "meaning": {
       "zh-TW": "需要（我）",
       "en": "need",
       "es": "necesito",
       "nl": "heb nodig"
+    },
+    "base": "brauchen"
+  },
+  "brauchen": {
+    "meaning": {
+      "zh-TW": "需要",
+      "en": "to need",
+      "es": "necesitar",
+      "nl": "nodig hebben"
     },
     "base": "brauchen"
   },
@@ -927,6 +1727,33 @@
     },
     "base": "brauchen"
   },
+  "brauchte": {
+    "meaning": {
+      "zh-TW": "需要（過去式）",
+      "en": "needed (past tense)",
+      "es": "necesitaba, necesité",
+      "nl": "had nodig"
+    },
+    "base": "brauchen"
+  },
+  "braune": {
+    "meaning": {
+      "zh-TW": "棕色的、咖啡色的",
+      "en": "brown",
+      "es": "marrón",
+      "nl": "bruine"
+    },
+    "base": "braun"
+  },
+  "brett": {
+    "meaning": {
+      "zh-TW": "木板（schwarzes Brett：公佈欄）",
+      "en": "board (schwarzes Brett: bulletin board)",
+      "es": "tablón (schwarzes Brett: tablón de anuncios)",
+      "nl": "bord (schwarzes Brett: prikbord)"
+    },
+    "base": "das Brett"
+  },
   "brezel": {
     "meaning": {
       "zh-TW": "德式扭結麵包（蝴蝶餅）",
@@ -935,6 +1762,15 @@
       "nl": "krakeling, pretzel"
     },
     "base": "die Brezel"
+  },
+  "bring": {
+    "meaning": {
+      "zh-TW": "帶著、帶來（命令式，常與 mit 連用）",
+      "en": "bring (imperative, often with mit)",
+      "es": "trae, lleva (imperativo)",
+      "nl": "neem mee, breng (gebiedende wijs)"
+    },
+    "base": "bringen"
   },
   "bringe": {
     "meaning": {
@@ -945,6 +1781,24 @@
     },
     "base": "bringen / zurückbringen"
   },
+  "bringen": {
+    "meaning": {
+      "zh-TW": "拿到、送去、帶去",
+      "en": "to bring, take",
+      "es": "llevar, traer",
+      "nl": "brengen"
+    },
+    "base": "bringen"
+  },
+  "bringt": {
+    "meaning": {
+      "zh-TW": "帶來、退回（押金）",
+      "en": "brings, yields (deposit return)",
+      "es": "da, devuelve (depósito)",
+      "nl": "brengt op, levert op"
+    },
+    "base": "bringen"
+  },
   "brotzeit": {
     "meaning": {
       "zh-TW": "巴伐利亞冷盤點心（麵包配起司火腿等）",
@@ -954,6 +1808,23 @@
     },
     "base": "die Brotzeit"
   },
+  "brotzeiten": {
+    "meaning": {
+      "zh-TW": "巴伐利亞冷盤點心、輕食拼盤（複數）",
+      "en": "Bavarian savory snacks / cold platters (plural)",
+      "es": "meriendas bávaras de pan y embutidos (plural)",
+      "nl": "Beierse koude broodmaaltijden / borrelplanken (meervoud)"
+    },
+    "base": "die Brotzeit"
+  },
+  "brutto": {
+    "meaning": {
+      "zh-TW": "稅前的（如稅前薪資 Bruttogehalt）",
+      "en": "gross (before taxes/deductions)",
+      "es": "bruto (antes de impuestos)",
+      "nl": "bruto (vóór belastingen)"
+    }
+  },
   "brötchen": {
     "meaning": {
       "zh-TW": "小圓麵包、餐包",
@@ -962,6 +1833,24 @@
       "nl": "broodje(s)"
     },
     "base": "das Brötchen"
+  },
+  "buchungs": {
+    "meaning": {
+      "zh-TW": "預約的、預訂的（複合詞前綴，如預約 App）",
+      "en": "booking, reservation (compound prefix, e.g. booking app)",
+      "es": "de reservas (prefijo compuesto)",
+      "nl": "boekings-, reserverings- (samenstellingsdeel)"
+    },
+    "base": "die Buchung"
+  },
+  "bus": {
+    "meaning": {
+      "zh-TW": "公車、巴士",
+      "en": "bus",
+      "es": "autobús",
+      "nl": "bus"
+    },
+    "base": "der Bus"
   },
   "busse": {
     "meaning": {
@@ -1007,6 +1896,15 @@
       "nl": "gemeenteloket, burgerzaken"
     },
     "base": "das Bürgeramt"
+  },
+  "büro": {
+    "meaning": {
+      "zh-TW": "辦公室",
+      "en": "office",
+      "es": "oficina",
+      "nl": "kantoor"
+    },
+    "base": "das Büro"
   },
   "bürokratie": {
     "meaning": {
@@ -1071,12 +1969,54 @@
     },
     "base": "der Chef"
   },
+  "chefin": {
+    "meaning": {
+      "zh-TW": "女主管、女老闆",
+      "en": "female boss, manager",
+      "es": "jefa",
+      "nl": "bazin, vrouwelijke leidinggevende"
+    },
+    "base": "die Chefin"
+  },
+  "computer": {
+    "meaning": {
+      "zh-TW": "電腦",
+      "en": "computer",
+      "es": "ordenador, computadora",
+      "nl": "computer"
+    },
+    "base": "der Computer"
+  },
   "da": {
     "meaning": {
       "zh-TW": "在這裡、在那裡；因為",
       "en": "here, there; since",
       "es": "aquí, ahí; ya que",
       "nl": "hier, daar; aangezien"
+    }
+  },
+  "dabei": {
+    "meaning": {
+      "zh-TW": "隨身攜帶著、在場",
+      "en": "with one, along, on hand",
+      "es": "encima, consigo",
+      "nl": "bij zich, mee"
+    }
+  },
+  "dafür": {
+    "meaning": {
+      "zh-TW": "為此、為了這件事",
+      "en": "for that, for it",
+      "es": "para eso, por eso",
+      "nl": "daarvoor"
+    }
+  },
+  "dahinter": {
+    "meaning": {
+      "zh-TW": "在後面",
+      "en": "behind it",
+      "es": "detrás (de ello)",
+      "nl": "daarachter, erachter"
     }
   },
   "damit": {
@@ -1128,6 +2068,15 @@
       "nl": "daarop, ervan"
     }
   },
+  "darf": {
+    "meaning": {
+      "zh-TW": "可以、被允許",
+      "en": "may, is allowed to",
+      "es": "puede, tiene permiso para",
+      "nl": "mag"
+    },
+    "base": "dürfen"
+  },
   "das": {
     "meaning": {
       "zh-TW": "這、那（中性定冠詞）",
@@ -1144,6 +2093,15 @@
       "nl": "dat (voegwoord)"
     }
   },
+  "dasselbe": {
+    "meaning": {
+      "zh-TW": "同一個、相同的（中性）",
+      "en": "the same (neuter)",
+      "es": "el mismo, lo mismo",
+      "nl": "hetzelfde"
+    },
+    "base": "derselbe"
+  },
   "daumen": {
     "meaning": {
       "zh-TW": "大拇指（片語意為祝好運）",
@@ -1152,6 +2110,14 @@
       "nl": "duim(en) (voor iemand duimen)"
     },
     "base": "der Daumen"
+  },
+  "davor": {
+    "meaning": {
+      "zh-TW": "針對那件事、在此之前（如 warnen davor：警告別……）",
+      "en": "against that, before it (e.g. warn against)",
+      "es": "de eso, ante ello, antes de eso",
+      "nl": "daarvoor, ervoor"
+    }
   },
   "dazu": {
     "meaning": {
@@ -1266,6 +2232,24 @@
       "nl": "de"
     }
   },
+  "deren": {
+    "meaning": {
+      "zh-TW": "其、它們的（關係代名詞所有格）",
+      "en": "whose, of which (relative pronoun)",
+      "es": "cuyos, cuyas, de los cuales",
+      "nl": "waarvan, wier"
+    },
+    "base": "die"
+  },
+  "des": {
+    "meaning": {
+      "zh-TW": "……的（陽性/中性定冠詞所有格）",
+      "en": "of the (masculine/neuter genitive article)",
+      "es": "del (artículo genitivo)",
+      "nl": "van de, van het (genitief lidwoord)"
+    },
+    "base": "der / das"
+  },
   "deshalb": {
     "meaning": {
       "zh-TW": "因此、所以",
@@ -1282,6 +2266,23 @@
       "nl": "des te (met je)"
     },
     "base": "je ... desto"
+  },
+  "deutlich": {
+    "meaning": {
+      "zh-TW": "清楚地、明顯地",
+      "en": "clearly, noticeably, significantly",
+      "es": "claramente, notablemente",
+      "nl": "duidelijk, aanzienlijk"
+    }
+  },
+  "deutliche": {
+    "meaning": {
+      "zh-TW": "明顯的、顯著的",
+      "en": "clear, marked, noticeable",
+      "es": "clara, notable",
+      "nl": "duidelijke"
+    },
+    "base": "deutlich"
   },
   "deutsch": {
     "meaning": {
@@ -1310,6 +2311,24 @@
     },
     "base": "deutsch"
   },
+  "deutsches": {
+    "meaning": {
+      "zh-TW": "德國的（中性）",
+      "en": "German (neuter)",
+      "es": "alemán (neutro)",
+      "nl": "Duits"
+    },
+    "base": "deutsch"
+  },
+  "deutschkurs": {
+    "meaning": {
+      "zh-TW": "德語課程",
+      "en": "German course",
+      "es": "curso de alemán",
+      "nl": "cursus Duits"
+    },
+    "base": "der Deutschkurs"
+  },
   "deutschland": {
     "meaning": {
       "zh-TW": "德國",
@@ -1327,6 +2346,15 @@
     },
     "base": "das Deutschlandticket"
   },
+  "deutschsprechen": {
+    "meaning": {
+      "zh-TW": "說德語（動名詞）",
+      "en": "speaking German",
+      "es": "hablar alemán",
+      "nl": "Duits spreken"
+    },
+    "base": "das Deutschsprechen"
+  },
   "dich": {
     "meaning": {
       "zh-TW": "你（第四格受詞）",
@@ -1343,6 +2371,15 @@
       "es": "la, los, las",
       "nl": "de"
     }
+  },
+  "dienstagabend": {
+    "meaning": {
+      "zh-TW": "星期二晚上",
+      "en": "Tuesday evening",
+      "es": "martes por la tarde / noche",
+      "nl": "dinsdagavond"
+    },
+    "base": "der Dienstagabend"
   },
   "dienstliche": {
     "meaning": {
@@ -1371,6 +2408,15 @@
     },
     "base": "dieser"
   },
+  "diesen": {
+    "meaning": {
+      "zh-TW": "這個（陽性受格/複數與格）",
+      "en": "this, these",
+      "es": "este, estos",
+      "nl": "deze, dit"
+    },
+    "base": "dieser"
+  },
   "dieser": {
     "meaning": {
       "zh-TW": "這個（陽性）",
@@ -1387,6 +2433,24 @@
       "nl": "dit"
     },
     "base": "dieser"
+  },
+  "differenz": {
+    "meaning": {
+      "zh-TW": "差額、差距",
+      "en": "difference, gap",
+      "es": "diferencia",
+      "nl": "verschil"
+    },
+    "base": "die Differenz"
+  },
+  "dinge": {
+    "meaning": {
+      "zh-TW": "事情、東西（複數）",
+      "en": "things (plural)",
+      "es": "cosas (plural)",
+      "nl": "dingen (meervoud)"
+    },
+    "base": "das Ding"
   },
   "dir": {
     "meaning": {
@@ -1405,6 +2469,15 @@
       "nl": "direct, vlak"
     }
   },
+  "direkte": {
+    "meaning": {
+      "zh-TW": "直接的、坦率的",
+      "en": "direct, straightforward",
+      "es": "directa, franca",
+      "nl": "directe, rechtstreekse"
+    },
+    "base": "direkt"
+  },
   "direktheit": {
     "meaning": {
       "zh-TW": "直率、直接",
@@ -1422,6 +2495,15 @@
       "nl": "maar, toch"
     }
   },
+  "dokumentenmappe": {
+    "meaning": {
+      "zh-TW": "文件夾、證件資料夾",
+      "en": "document folder",
+      "es": "carpeta de documentos",
+      "nl": "documentenmap"
+    },
+    "base": "die Dokumentenmappe"
+  },
   "donnerstag": {
     "meaning": {
       "zh-TW": "星期四",
@@ -1438,6 +2520,32 @@
       "es": "allí",
       "nl": "daar"
     }
+  },
+  "dorthin": {
+    "meaning": {
+      "zh-TW": "往那裡、去那兒",
+      "en": "there, to that place",
+      "es": "hacia allí, allá",
+      "nl": "daarheen, erheen"
+    }
+  },
+  "dosen": {
+    "meaning": {
+      "zh-TW": "鋁罐、罐子（複數）",
+      "en": "cans, tins (plural)",
+      "es": "latas (plural)",
+      "nl": "blikjes (meervoud)"
+    },
+    "base": "die Dose"
+  },
+  "dosierung": {
+    "meaning": {
+      "zh-TW": "劑量、服用量",
+      "en": "dosage",
+      "es": "dosis, dosificación",
+      "nl": "dosering"
+    },
+    "base": "die Dosierung"
   },
   "dran": {
     "meaning": {
@@ -1465,6 +2573,14 @@
     },
     "base": "die Dreier-WG"
   },
+  "dreißig": {
+    "meaning": {
+      "zh-TW": "三十",
+      "en": "thirty",
+      "es": "treinta",
+      "nl": "dertig"
+    }
+  },
   "dritten": {
     "meaning": {
       "zh-TW": "第三的",
@@ -1483,12 +2599,30 @@
     },
     "base": "der Druckbuchstabe"
   },
+  "druckt": {
+    "meaning": {
+      "zh-TW": "列印（第三人稱單數）",
+      "en": "prints",
+      "es": "imprime",
+      "nl": "print, drukt af"
+    },
+    "base": "drucken"
+  },
   "drücke": {
     "meaning": {
       "zh-TW": "按壓；祝好運（搭配 die Daumen）",
       "en": "press; keep fingers crossed (with Daumen)",
       "es": "aprieto; cruzo los dedos (con Daumen)",
       "nl": "druk; duim (met Daumen)"
+    },
+    "base": "drücken"
+  },
+  "drückt": {
+    "meaning": {
+      "zh-TW": "按壓、蓋（章）",
+      "en": "presses, stamps",
+      "es": "presiona, estampa",
+      "nl": "drukt, zet (een stempel)"
     },
     "base": "drücken"
   },
@@ -1500,6 +2634,15 @@
       "nl": "jij, je"
     }
   },
+  "dunkelgrüne": {
+    "meaning": {
+      "zh-TW": "深綠色的",
+      "en": "dark green",
+      "es": "verde oscuro",
+      "nl": "donkergroene"
+    },
+    "base": "dunkelgrün"
+  },
   "durch": {
     "meaning": {
       "zh-TW": "穿過、從頭到尾（分離前綴，如 durchlesen 通讀）",
@@ -1508,6 +2651,15 @@
       "nl": "door (scheidbaar voorvoegsel)"
     },
     "base": "durch / durchlesen"
+  },
+  "durchbruch": {
+    "meaning": {
+      "zh-TW": "突破、轉機",
+      "en": "breakthrough",
+      "es": "avance decisivo, punto de inflexión",
+      "nl": "doorbraak"
+    },
+    "base": "der Durchbruch"
   },
   "duzt": {
     "meaning": {
@@ -1541,6 +2693,15 @@
       "en": "real, genuine",
       "es": "verdadera, real",
       "nl": "echte"
+    },
+    "base": "echt"
+  },
+  "echtes": {
+    "meaning": {
+      "zh-TW": "真正的、道地的（中性）",
+      "en": "real, genuine, authentic (neuter)",
+      "es": "verdadero, auténtico",
+      "nl": "echt"
     },
     "base": "echt"
   },
@@ -1584,6 +2745,42 @@
       "es": "sinceramente, honesto",
       "nl": "eerlijk"
     }
+  },
+  "ehrliche": {
+    "meaning": {
+      "zh-TW": "誠實的、真誠的",
+      "en": "honest, sincere",
+      "es": "honesta, sincera",
+      "nl": "eerlijke, oprechte"
+    },
+    "base": "ehrlich"
+  },
+  "eigene": {
+    "meaning": {
+      "zh-TW": "自己的",
+      "en": "own",
+      "es": "propia, propio",
+      "nl": "eigen"
+    },
+    "base": "eigen"
+  },
+  "eigenen": {
+    "meaning": {
+      "zh-TW": "自己的（變格形式）",
+      "en": "own (inflected)",
+      "es": "propios, propias",
+      "nl": "eigen"
+    },
+    "base": "eigen"
+  },
+  "eigentliche": {
+    "meaning": {
+      "zh-TW": "真正的、實際上的",
+      "en": "actual, real, true",
+      "es": "verdadero, propiamente dicho",
+      "nl": "eigenlijke, werkelijke"
+    },
+    "base": "eigentlich"
   },
   "ein": {
     "meaning": {
@@ -1629,6 +2826,23 @@
     },
     "base": "ein"
   },
+  "eines": {
+    "meaning": {
+      "zh-TW": "一個……的（陽性/中性不定冠詞所有格）",
+      "en": "of a, of an (masculine/neuter genitive)",
+      "es": "de un",
+      "nl": "van een"
+    },
+    "base": "ein"
+  },
+  "einfach": {
+    "meaning": {
+      "zh-TW": "簡單地、直接、就只是",
+      "en": "simply, just, easily",
+      "es": "simplemente, fácilmente",
+      "nl": "gewoon, eenvoudig"
+    }
+  },
   "eingang": {
     "meaning": {
       "zh-TW": "入口",
@@ -1637,6 +2851,15 @@
       "nl": "ingang"
     },
     "base": "der Eingang"
+  },
+  "eingearbeitet": {
+    "meaning": {
+      "zh-TW": "帶上手、培訓（新工作）",
+      "en": "trained, onboarded",
+      "es": "capacitado, formado (en el trabajo)",
+      "nl": "ingewerkt"
+    },
+    "base": "einarbeiten"
   },
   "eingeladen": {
     "meaning": {
@@ -1647,6 +2870,68 @@
     },
     "base": "einladen"
   },
+  "eingerahmte": {
+    "meaning": {
+      "zh-TW": "裝框的、裱框的",
+      "en": "framed",
+      "es": "enmarcada",
+      "nl": "ingelijste"
+    },
+    "base": "eingerahmt"
+  },
+  "eingerichtet": {
+    "meaning": {
+      "zh-TW": "設定好、建立（定期轉帳等）",
+      "en": "set up, configured",
+      "es": "configurado, establecido",
+      "nl": "ingesteld, ingericht"
+    },
+    "base": "einrichten"
+  },
+  "eingestuft": {
+    "meaning": {
+      "zh-TW": "歸類、劃分等級（如稅級）",
+      "en": "classified, assigned (e.g. to a tax bracket)",
+      "es": "clasificado, asignado (a una categoría)",
+      "nl": "ingedeeld, ingeschaald"
+    },
+    "base": "einstufen"
+  },
+  "einging": {
+    "meaning": {
+      "zh-TW": "入帳、收到（款項，過去式）",
+      "en": "arrived, was credited (money, past tense)",
+      "es": "ingresó, llegó (dinero a la cuenta)",
+      "nl": "binnenkwam, werd bijgeschreven"
+    },
+    "base": "eingehen"
+  },
+  "einhält": {
+    "meaning": {
+      "zh-TW": "遵守、履行（約定）",
+      "en": "keeps, adheres to (appointments/rules)",
+      "es": "cumple, respeta (citas/normas)",
+      "nl": "nakomt, zich houdt aan"
+    },
+    "base": "einhalten"
+  },
+  "einige": {
+    "meaning": {
+      "zh-TW": "幾個、一些",
+      "en": "several, some, a few",
+      "es": "algunos, varios",
+      "nl": "enkele, enige"
+    }
+  },
+  "einigen": {
+    "meaning": {
+      "zh-TW": "達成共識、談妥（sich einigen auf）",
+      "en": "to agree on, reach an agreement",
+      "es": "ponerse de acuerdo, acordar",
+      "nl": "het eens worden"
+    },
+    "base": "einigen"
+  },
   "einkauf": {
     "meaning": {
       "zh-TW": "採購、購買的物品",
@@ -1656,6 +2941,42 @@
     },
     "base": "der Einkauf"
   },
+  "einkaufswagen": {
+    "meaning": {
+      "zh-TW": "購物車",
+      "en": "shopping cart, trolley",
+      "es": "carrito de compras",
+      "nl": "winkelwagen"
+    },
+    "base": "der Einkaufswagen"
+  },
+  "einkommen": {
+    "meaning": {
+      "zh-TW": "收入、所得",
+      "en": "income",
+      "es": "ingresos, renta",
+      "nl": "inkomen"
+    },
+    "base": "das Einkommen"
+  },
+  "einkommensnachweis": {
+    "meaning": {
+      "zh-TW": "收入證明、財力證明",
+      "en": "proof of income",
+      "es": "comprobante de ingresos",
+      "nl": "inkomensverklaring, bewijs van inkomen"
+    },
+    "base": "der Einkommensnachweis"
+  },
+  "einkommensteuererklärung": {
+    "meaning": {
+      "zh-TW": "所得稅申報、報稅表",
+      "en": "income tax return",
+      "es": "declaración de la renta",
+      "nl": "aangifte inkomstenbelasting"
+    },
+    "base": "die Einkommensteuererklärung"
+  },
   "einkäufe": {
     "meaning": {
       "zh-TW": "購買的物品、採買的東西（複數）",
@@ -1664,6 +2985,15 @@
       "nl": "boodschappen"
     },
     "base": "der Einkauf"
+  },
+  "einlösen": {
+    "meaning": {
+      "zh-TW": "兌換、折抵（折價券/退瓶券）",
+      "en": "to redeem, cash in (a voucher)",
+      "es": "canjear (un vale)",
+      "nl": "inwisselen, verzilveren"
+    },
+    "base": "einlösen"
   },
   "einmal": {
     "meaning": {
@@ -1681,6 +3011,32 @@
       "nl": "inpakken"
     }
   },
+  "einreichen": {
+    "meaning": {
+      "zh-TW": "提交、遞交（申請/文件）",
+      "en": "to submit, file (an application/return)",
+      "es": "presentar, entregar (una solicitud)",
+      "nl": "indienen"
+    },
+    "base": "einreichen"
+  },
+  "eins": {
+    "meaning": {
+      "zh-TW": "一（數字）",
+      "en": "one (number)",
+      "es": "uno",
+      "nl": "een, één"
+    }
+  },
+  "einschalten": {
+    "meaning": {
+      "zh-TW": "開啟、啟動（電器）",
+      "en": "to switch on, turn on",
+      "es": "encender, poner en marcha",
+      "nl": "aanzetten, inschakelen"
+    },
+    "base": "einschalten"
+  },
   "einsteigen": {
     "meaning": {
       "zh-TW": "上車（名詞化動名詞）",
@@ -1689,6 +3045,77 @@
       "nl": "instappen"
     },
     "base": "das Einsteigen / einsteigen"
+  },
+  "eintragen": {
+    "meaning": {
+      "zh-TW": "登記、輸入、登錄",
+      "en": "to enter, register, record",
+      "es": "registrar, inscribir",
+      "nl": "invullen, inschrijven, registreren"
+    },
+    "base": "eintragen"
+  },
+  "einzieht": {
+    "meaning": {
+      "zh-TW": "搬進、入住",
+      "en": "moves in",
+      "es": "se muda a",
+      "nl": "intrekt, gaat wonen"
+    },
+    "base": "einziehen"
+  },
+  "einzog": {
+    "meaning": {
+      "zh-TW": "搬進、入住（過去式）",
+      "en": "moved in (past tense)",
+      "es": "se mudó, me mudé",
+      "nl": "introk"
+    },
+    "base": "einziehen"
+  },
+  "einzug": {
+    "meaning": {
+      "zh-TW": "搬入、入住",
+      "en": "moving in",
+      "es": "mudanza (entrada a una vivienda)",
+      "nl": "intrek, verhuizing naar binnen"
+    },
+    "base": "der Einzug"
+  },
+  "einzureichen": {
+    "meaning": {
+      "zh-TW": "提交、遞交（zu 不定詞）",
+      "en": "to submit, hand in",
+      "es": "presentar, entregar",
+      "nl": "in te dienen"
+    },
+    "base": "einreichen"
+  },
+  "elektronische": {
+    "meaning": {
+      "zh-TW": "電子的、數位化的",
+      "en": "electronic",
+      "es": "electrónica",
+      "nl": "elektronische"
+    },
+    "base": "elektronisch"
+  },
+  "elster": {
+    "meaning": {
+      "zh-TW": "ELSTER（德國官方電子報稅入口網站）",
+      "en": "ELSTER (official German electronic tax filing portal)",
+      "es": "ELSTER (portal oficial alemán de declaración electrónica de impuestos)",
+      "nl": "ELSTER (officieel Duits digitaal belastingportaal)"
+    }
+  },
+  "empfiehlt": {
+    "meaning": {
+      "zh-TW": "建議、推薦（es empfiehlt sich：建議……）",
+      "en": "recommends (es empfiehlt sich: it is advisable)",
+      "es": "recomienda (es empfiehlt sich: es recomendable)",
+      "nl": "beveelt aan (es empfiehlt sich: het is aan te raden)"
+    },
+    "base": "empfehlen"
   },
   "ende": {
     "meaning": {
@@ -1707,6 +3134,32 @@
       "nl": "eindelijk"
     }
   },
+  "engagieren": {
+    "meaning": {
+      "zh-TW": "積極參與、投入（社團/公益）",
+      "en": "to get involved, participate actively",
+      "es": "involucrarse, participar activamente",
+      "nl": "zich inzetten, actief betrokken zijn"
+    },
+    "base": "engagieren"
+  },
+  "engagierte": {
+    "meaning": {
+      "zh-TW": "熱心的、積極投入的",
+      "en": "committed, dedicated, engaged",
+      "es": "comprometidas, dedicadas",
+      "nl": "betrokken, bevlogen"
+    },
+    "base": "engagiert"
+  },
+  "enorm": {
+    "meaning": {
+      "zh-TW": "極大地、非常顯著地",
+      "en": "enormously, tremendously",
+      "es": "enormemente",
+      "nl": "enorm"
+    }
+  },
   "enthalten": {
     "meaning": {
       "zh-TW": "包含、含有",
@@ -1723,6 +3176,14 @@
       "nl": "bevat"
     },
     "base": "enthalten"
+  },
+  "entscheidend": {
+    "meaning": {
+      "zh-TW": "關鍵的、決定性的",
+      "en": "crucial, decisive",
+      "es": "decisivo, crucial",
+      "nl": "beslissend, doorslaggevend"
+    }
   },
   "entschuldigung": {
     "meaning": {
@@ -1758,6 +3219,59 @@
       "nl": "afstempelen, ontwaarden"
     }
   },
+  "er": {
+    "meaning": {
+      "zh-TW": "他",
+      "en": "he",
+      "es": "él",
+      "nl": "hij"
+    }
+  },
+  "erfolgen": {
+    "meaning": {
+      "zh-TW": "進行、辦理、以……方式完成",
+      "en": "to take place, be carried out, be made",
+      "es": "efectuarse, realizarse",
+      "nl": "plaatsvinden, geschieden"
+    },
+    "base": "erfolgen"
+  },
+  "erfolgreichen": {
+    "meaning": {
+      "zh-TW": "成功的、順利的",
+      "en": "successful",
+      "es": "exitoso, exitosa",
+      "nl": "succesvolle"
+    },
+    "base": "erfolgreich"
+  },
+  "ergattert": {
+    "meaning": {
+      "zh-TW": "搶到、好不容易弄到（預約）",
+      "en": "snagged, managed to get (an appointment)",
+      "es": "conseguido (con dificultad, una cita)",
+      "nl": "bemachtigd, te pakken gekregen"
+    },
+    "base": "ergattern"
+  },
+  "erhalten": {
+    "meaning": {
+      "zh-TW": "收到、取得",
+      "en": "received, obtained",
+      "es": "recibido, obtenido",
+      "nl": "ontvangen, gekregen"
+    },
+    "base": "erhalten"
+  },
+  "erhaltene": {
+    "meaning": {
+      "zh-TW": "保存狀況……的（gut erhaltene：保存良好的）",
+      "en": "preserved, in good condition (gut erhaltene)",
+      "es": "conservadas (gut erhaltene: en buen estado)",
+      "nl": "bewaarde, in goede staat verkerende"
+    },
+    "base": "erhalten"
+  },
   "erhielt": {
     "meaning": {
       "zh-TW": "收到、獲得（過去式）",
@@ -1775,6 +3289,33 @@
       "nl": "herstel, ontspanning"
     },
     "base": "die Erholung"
+  },
+  "erklärt": {
+    "meaning": {
+      "zh-TW": "解釋、說明",
+      "en": "explains",
+      "es": "explica",
+      "nl": "legt uit"
+    },
+    "base": "erklären"
+  },
+  "erklärte": {
+    "meaning": {
+      "zh-TW": "解釋了、說明了（過去式）",
+      "en": "explained (past tense)",
+      "es": "explicó",
+      "nl": "legde uit"
+    },
+    "base": "erklären"
+  },
+  "erklärung": {
+    "meaning": {
+      "zh-TW": "申報表（此指報稅單）、說明",
+      "en": "declaration, return (here: tax return), explanation",
+      "es": "declaración (de impuestos), explicación",
+      "nl": "aangifte (belasting), verklaring"
+    },
+    "base": "die Erklärung"
   },
   "erkältung": {
     "meaning": {
@@ -1819,6 +3360,23 @@
     },
     "base": "erreichen"
   },
+  "erscheint": {
+    "meaning": {
+      "zh-TW": "出現、顯示",
+      "en": "appears",
+      "es": "aparece",
+      "nl": "verschijnt"
+    },
+    "base": "erscheinen"
+  },
+  "erschöpft": {
+    "meaning": {
+      "zh-TW": "精疲力竭的、疲憊不堪的",
+      "en": "exhausted",
+      "es": "agotado, exhausto",
+      "nl": "uitgeput"
+    }
+  },
   "erst": {
     "meaning": {
       "zh-TW": "才、滿……以上才（限制門檻）",
@@ -1826,6 +3384,15 @@
       "es": "solo a partir de, recién",
       "nl": "pas, slechts vanaf"
     }
+  },
+  "erste": {
+    "meaning": {
+      "zh-TW": "第一的、最初的",
+      "en": "first",
+      "es": "primera, primero",
+      "nl": "eerste"
+    },
+    "base": "erster"
   },
   "ersten": {
     "meaning": {
@@ -1845,6 +3412,33 @@
     },
     "base": "erst-"
   },
+  "erwischt": {
+    "meaning": {
+      "zh-TW": "被抓到、被查獲",
+      "en": "caught",
+      "es": "atrapado, pillado",
+      "nl": "betrapt"
+    },
+    "base": "erwischen"
+  },
+  "erzielen": {
+    "meaning": {
+      "zh-TW": "獲得、賺取（收入）",
+      "en": "to earn, generate, achieve (income)",
+      "es": "obtener, percibir (ingresos)",
+      "nl": "verwerven, behalen (inkomen)"
+    },
+    "base": "erzielen"
+  },
+  "eröffnen": {
+    "meaning": {
+      "zh-TW": "開立（帳戶）、開設",
+      "en": "to open (a bank account)",
+      "es": "abrir (una cuenta bancaria)",
+      "nl": "openen (een bankrekening)"
+    },
+    "base": "eröffnen"
+  },
   "es": {
     "meaning": {
       "zh-TW": "它、這件事",
@@ -1852,6 +3446,15 @@
       "es": "ello, lo",
       "nl": "het"
     }
+  },
+  "espressomaschine": {
+    "meaning": {
+      "zh-TW": "義式濃縮咖啡機",
+      "en": "espresso machine",
+      "es": "máquina de espresso",
+      "nl": "espressomachine"
+    },
+    "base": "die Espressomaschine"
   },
   "essen": {
     "meaning": {
@@ -1861,6 +3464,24 @@
       "nl": "eten"
     },
     "base": "das Essen"
+  },
+  "essensreste": {
+    "meaning": {
+      "zh-TW": "廚餘、剩飯剩菜（複數）",
+      "en": "food scraps, leftovers (plural)",
+      "es": "restos de comida (plural)",
+      "nl": "etensresten (meervoud)"
+    },
+    "base": "die Essensreste"
+  },
+  "essensstand": {
+    "meaning": {
+      "zh-TW": "小吃攤、食物攤位",
+      "en": "food stall, food stand",
+      "es": "puesto de comida",
+      "nl": "eetkraampje"
+    },
+    "base": "der Essensstand"
   },
   "etwa": {
     "meaning": {
@@ -1912,6 +3533,14 @@
       "nl": "extra"
     }
   },
+  "extrem": {
+    "meaning": {
+      "zh-TW": "極度、極其",
+      "en": "extremely",
+      "es": "extremadamente",
+      "nl": "extreem"
+    }
+  },
   "fabrik": {
     "meaning": {
       "zh-TW": "工廠",
@@ -1921,12 +3550,30 @@
     },
     "base": "die Fabrik"
   },
+  "facharzt": {
+    "meaning": {
+      "zh-TW": "專科醫師",
+      "en": "medical specialist",
+      "es": "médico especialista",
+      "nl": "medisch specialist"
+    },
+    "base": "der Facharzt"
+  },
   "fahre": {
     "meaning": {
       "zh-TW": "騎車、搭車、前往（我）",
       "en": "ride, drive, go (by vehicle)",
       "es": "voy (en bici/vehículo), conduzco",
       "nl": "rijd, ga (met fiets/trein)"
+    },
+    "base": "fahren"
+  },
+  "fahren": {
+    "meaning": {
+      "zh-TW": "搭乘（交通工具）、行駛",
+      "en": "to go (by vehicle), ride, drive",
+      "es": "ir (en transporte), viajar, conducir",
+      "nl": "rijden, gaan (met vervoer)"
     },
     "base": "fahren"
   },
@@ -1948,6 +3595,40 @@
     },
     "base": "das Fahrrad"
   },
+  "fair": {
+    "meaning": {
+      "zh-TW": "公平地、公正地",
+      "en": "fairly, fair",
+      "es": "de manera justa, equitativamente",
+      "nl": "eerlijk"
+    }
+  },
+  "falafel": {
+    "meaning": {
+      "zh-TW": "炸鷹嘴豆泥球、中東蔬菜球",
+      "en": "falafel",
+      "es": "falafel",
+      "nl": "falafel"
+    },
+    "base": "die Falafel"
+  },
+  "fall": {
+    "meaning": {
+      "zh-TW": "情況（auf jeden Fall：無論如何、一定）",
+      "en": "case (auf jeden Fall: definitely)",
+      "es": "caso (auf jeden Fall: sin duda, por supuesto)",
+      "nl": "geval (auf jeden Fall: in ieder geval, zeker)"
+    },
+    "base": "der Fall"
+  },
+  "falls": {
+    "meaning": {
+      "zh-TW": "如果、萬一",
+      "en": "in case, if",
+      "es": "en caso de que, si",
+      "nl": "indien, mocht, als"
+    }
+  },
   "fand": {
     "meaning": {
       "zh-TW": "覺得、認為（過去式）",
@@ -1966,6 +3647,15 @@
     },
     "base": "anfangen"
   },
+  "farben": {
+    "meaning": {
+      "zh-TW": "顏色（複數）",
+      "en": "colors (plural)",
+      "es": "colores (plural)",
+      "nl": "kleuren (meervoud)"
+    },
+    "base": "die Farbe"
+  },
   "fast": {
     "meaning": {
       "zh-TW": "幾乎、差點",
@@ -1973,6 +3663,15 @@
       "es": "casi",
       "nl": "bijna"
     }
+  },
+  "fehlendes": {
+    "meaning": {
+      "zh-TW": "缺少的、遺漏的",
+      "en": "missing",
+      "es": "faltante, que falta",
+      "nl": "ontbrekend"
+    },
+    "base": "fehlend"
   },
   "fehler": {
     "meaning": {
@@ -1983,6 +3682,15 @@
     },
     "base": "der Fehler"
   },
+  "fehlt": {
+    "meaning": {
+      "zh-TW": "缺少、沒有",
+      "en": "is missing, lacks",
+      "es": "falta",
+      "nl": "ontbreekt"
+    },
+    "base": "fehlen"
+  },
   "feierabend": {
     "meaning": {
       "zh-TW": "下班時間、收工後的悠閒時光",
@@ -1991,6 +3699,15 @@
       "nl": "einde van de werkdag, vrije avond"
     },
     "base": "der Feierabend"
+  },
+  "feiertagen": {
+    "meaning": {
+      "zh-TW": "國定假日、節日（複數與格）",
+      "en": "public holidays (plural dative)",
+      "es": "días festivos (plural)",
+      "nl": "feestdagen (meervoud)"
+    },
+    "base": "der Feiertag"
   },
   "felder": {
     "meaning": {
@@ -2010,6 +3727,15 @@
     },
     "base": "das Fenster"
   },
+  "ferien": {
+    "meaning": {
+      "zh-TW": "假期（此指假期打工 Ferienjob）",
+      "en": "holidays, vacation (here: holiday job)",
+      "es": "vacaciones (aquí: trabajo de vacaciones)",
+      "nl": "vakantie (hier: vakantiebaan)"
+    },
+    "base": "die Ferien"
+  },
   "fernzüge": {
     "meaning": {
       "zh-TW": "長途列車（複數）",
@@ -2027,6 +3753,33 @@
       "nl": "stevig, hard"
     }
   },
+  "feuerwehr": {
+    "meaning": {
+      "zh-TW": "消防隊",
+      "en": "fire department, fire brigade",
+      "es": "bomberos, cuerpo de bomberos",
+      "nl": "brandweer"
+    },
+    "base": "die Feuerwehr"
+  },
+  "fieber": {
+    "meaning": {
+      "zh-TW": "發燒",
+      "en": "fever",
+      "es": "fiebre",
+      "nl": "koorts"
+    },
+    "base": "das Fieber"
+  },
+  "fiel": {
+    "meaning": {
+      "zh-TW": "落入（ins Auge fallen 過去式：映入眼簾）",
+      "en": "fell (fiel ins Auge: caught one's eye)",
+      "es": "cayó (fiel ins Auge: llamó la atención)",
+      "nl": "viel (fiel ins Auge: viel op)"
+    },
+    "base": "fallen"
+  },
   "filterkaffee": {
     "meaning": {
       "zh-TW": "濾泡咖啡、美式黑咖啡",
@@ -2036,6 +3789,23 @@
     },
     "base": "der Filterkaffee"
   },
+  "finanzamt": {
+    "meaning": {
+      "zh-TW": "稅務局、國稅局",
+      "en": "tax office",
+      "es": "oficina de impuestos, Hacienda",
+      "nl": "belastingdienst, belastingkantoor"
+    },
+    "base": "das Finanzamt"
+  },
+  "finanziell": {
+    "meaning": {
+      "zh-TW": "在財務上、在經濟上",
+      "en": "financially",
+      "es": "económicamente, financieramente",
+      "nl": "financieel"
+    }
+  },
   "finde": {
     "meaning": {
       "zh-TW": "找到、覺得（我）",
@@ -2044,6 +3814,15 @@
       "nl": "vind"
     },
     "base": "finden"
+  },
+  "firma": {
+    "meaning": {
+      "zh-TW": "公司、企業",
+      "en": "company, firm",
+      "es": "empresa, compañía",
+      "nl": "bedrijf, firma"
+    },
+    "base": "die Firma"
   },
   "fitnessstudio": {
     "meaning": {
@@ -2089,6 +3868,15 @@
       "nl": "flexibel"
     }
   },
+  "flohmarkt": {
+    "meaning": {
+      "zh-TW": "跳蚤市場",
+      "en": "flea market",
+      "es": "mercadillo, rastro",
+      "nl": "vlooienmarkt, rommelmarkt"
+    },
+    "base": "der Flohmarkt"
+  },
   "floskeln": {
     "meaning": {
       "zh-TW": "客套話、空泛的禮貌套語（複數）",
@@ -2098,12 +3886,39 @@
     },
     "base": "die Floskel"
   },
+  "flughafen": {
+    "meaning": {
+      "zh-TW": "機場",
+      "en": "airport",
+      "es": "aeropuerto",
+      "nl": "luchthaven, vliegveld"
+    },
+    "base": "der Flughafen"
+  },
+  "fluss": {
+    "meaning": {
+      "zh-TW": "河流",
+      "en": "river",
+      "es": "río",
+      "nl": "rivier"
+    },
+    "base": "der Fluss"
+  },
   "folgt": {
     "meaning": {
       "zh-TW": "遵循、跟隨",
       "en": "follows",
       "es": "sigue",
       "nl": "volgt"
+    },
+    "base": "folgen"
+  },
+  "folgte": {
+    "meaning": {
+      "zh-TW": "聽從了、照做了（過去式）",
+      "en": "followed (past tense)",
+      "es": "siguió, seguí",
+      "nl": "volgde"
     },
     "base": "folgen"
   },
@@ -2125,6 +3940,15 @@
     },
     "base": "das Formular"
   },
+  "formulare": {
+    "meaning": {
+      "zh-TW": "表格、表單（複數）",
+      "en": "forms (plural)",
+      "es": "formularios (plural)",
+      "nl": "formulieren (meervoud)"
+    },
+    "base": "das Formular"
+  },
   "fotos": {
     "meaning": {
       "zh-TW": "照片（複數）",
@@ -2143,6 +3967,33 @@
     },
     "base": "fragen / nachfragen"
   },
+  "fragen": {
+    "meaning": {
+      "zh-TW": "問題（複數）",
+      "en": "questions (plural)",
+      "es": "preguntas (plural)",
+      "nl": "vragen (meervoud)"
+    },
+    "base": "die Frage"
+  },
+  "fragt": {
+    "meaning": {
+      "zh-TW": "問、詢問（第三人稱單數）",
+      "en": "asks",
+      "es": "pregunta",
+      "nl": "vraagt"
+    },
+    "base": "fragen"
+  },
+  "fragte": {
+    "meaning": {
+      "zh-TW": "問了、詢問（過去式）",
+      "en": "asked (past tense)",
+      "es": "preguntó",
+      "nl": "vroeg"
+    },
+    "base": "fragen"
+  },
   "frankfurt": {
     "meaning": {
       "zh-TW": "法蘭克福",
@@ -2159,6 +4010,24 @@
       "nl": "vrije, beschikbare"
     },
     "base": "frei"
+  },
+  "freitag": {
+    "meaning": {
+      "zh-TW": "星期五",
+      "en": "Friday",
+      "es": "viernes",
+      "nl": "vrijdag"
+    },
+    "base": "der Freitag"
+  },
+  "freiwillige": {
+    "meaning": {
+      "zh-TW": "自願的、非強制的",
+      "en": "voluntary",
+      "es": "voluntaria",
+      "nl": "vrijwillige"
+    },
+    "base": "freiwillig"
   },
   "freue": {
     "meaning": {
@@ -2186,6 +4055,15 @@
       "nl": "vriendelijk"
     }
   },
+  "freundliche": {
+    "meaning": {
+      "zh-TW": "親切的、友善的",
+      "en": "friendly, kind",
+      "es": "amable, simpática",
+      "nl": "vriendelijke"
+    },
+    "base": "freundlich"
+  },
   "freundlichen": {
     "meaning": {
       "zh-TW": "親切的、誠摯的（書信敬語）",
@@ -2194,6 +4072,15 @@
       "nl": "vriendelijke"
     },
     "base": "freundlich"
+  },
+  "freundschaften": {
+    "meaning": {
+      "zh-TW": "友誼、友情（複數）",
+      "en": "friendships (plural)",
+      "es": "amistades (plural)",
+      "nl": "vriendschappen (meervoud)"
+    },
+    "base": "die Freundschaft"
   },
   "frische": {
     "meaning": {
@@ -2213,6 +4100,24 @@
     },
     "base": "frisch"
   },
+  "frisches": {
+    "meaning": {
+      "zh-TW": "新鮮的（中性）",
+      "en": "fresh (neuter)",
+      "es": "fresco",
+      "nl": "vers"
+    },
+    "base": "frisch"
+  },
+  "frist": {
+    "meaning": {
+      "zh-TW": "期限、截止日期",
+      "en": "deadline, time limit",
+      "es": "plazo, fecha límite",
+      "nl": "termijn, deadline"
+    },
+    "base": "die Frist"
+  },
   "früh": {
     "meaning": {
       "zh-TW": "早、提早",
@@ -2220,6 +4125,24 @@
       "es": "temprano",
       "nl": "vroeg"
     }
+  },
+  "früher": {
+    "meaning": {
+      "zh-TW": "更早、提前",
+      "en": "earlier, sooner",
+      "es": "antes, más temprano",
+      "nl": "eerder, vroeger"
+    },
+    "base": "früh"
+  },
+  "frühling": {
+    "meaning": {
+      "zh-TW": "春天、春季",
+      "en": "spring",
+      "es": "primavera",
+      "nl": "lente, voorjaar"
+    },
+    "base": "der Frühling"
   },
   "frühschicht": {
     "meaning": {
@@ -2274,6 +4197,15 @@
     },
     "base": "fühlen"
   },
+  "fühlte": {
+    "meaning": {
+      "zh-TW": "感覺、覺得（過去式）",
+      "en": "felt (past tense)",
+      "es": "se sintió, sentía",
+      "nl": "voelde"
+    },
+    "base": "fühlen"
+  },
   "füllen": {
     "meaning": {
       "zh-TW": "填寫（搭配前綴 aus）；裝滿",
@@ -2289,6 +4221,30 @@
       "en": "five",
       "es": "cinco",
       "nl": "vijf"
+    }
+  },
+  "fünfundzwanzig": {
+    "meaning": {
+      "zh-TW": "二十五",
+      "en": "twenty-five",
+      "es": "veinticinco",
+      "nl": "vijfentwintig"
+    }
+  },
+  "fünfzehn": {
+    "meaning": {
+      "zh-TW": "十五",
+      "en": "fifteen",
+      "es": "quince",
+      "nl": "vijftien"
+    }
+  },
+  "fünfzig": {
+    "meaning": {
+      "zh-TW": "五十",
+      "en": "fifty",
+      "es": "cincuenta",
+      "nl": "vijftig"
     }
   },
   "für": {
@@ -2333,6 +4289,23 @@
       "nl": "de hele dag"
     }
   },
+  "ganztägige": {
+    "meaning": {
+      "zh-TW": "全天的、整日的",
+      "en": "all-day",
+      "es": "de todo el día",
+      "nl": "de hele dag durende"
+    },
+    "base": "ganztägig"
+  },
+  "gar": {
+    "meaning": {
+      "zh-TW": "完全、根本（gar nicht：一點也不）",
+      "en": "at all (gar nicht: not at all)",
+      "es": "en absoluto (gar nicht: nada en absoluto)",
+      "nl": "helemaal (gar nicht: helemaal niet)"
+    }
+  },
   "gearbeitet": {
     "meaning": {
       "zh-TW": "工作（過去分詞）",
@@ -2342,6 +4315,77 @@
     },
     "base": "arbeiten"
   },
+  "gebe": {
+    "meaning": {
+      "zh-TW": "給、遞給（第一人稱單數）",
+      "en": "give (1st person singular)",
+      "es": "doy",
+      "nl": "geef"
+    },
+    "base": "geben"
+  },
+  "gebeten": {
+    "meaning": {
+      "zh-TW": "被請求、受邀（過去分詞）",
+      "en": "asked, requested (past participle)",
+      "es": "pedido, invitado (participio)",
+      "nl": "gevraagd, verzocht"
+    },
+    "base": "bitten"
+  },
+  "gebrauchtem": {
+    "meaning": {
+      "zh-TW": "二手的、使用過的",
+      "en": "used, secondhand",
+      "es": "usado, de segunda mano",
+      "nl": "gebruikt, tweedehands"
+    },
+    "base": "gebraucht"
+  },
+  "geburtstagsparty": {
+    "meaning": {
+      "zh-TW": "生日派對",
+      "en": "birthday party",
+      "es": "fiesta de cumpleaños",
+      "nl": "verjaardagsfeestje"
+    },
+    "base": "die Geburtstagsparty"
+  },
+  "gebäude": {
+    "meaning": {
+      "zh-TW": "建築物、大樓",
+      "en": "building",
+      "es": "edificio",
+      "nl": "gebouw"
+    },
+    "base": "das Gebäude"
+  },
+  "geduldig": {
+    "meaning": {
+      "zh-TW": "耐心地、有耐心的",
+      "en": "patiently, patient",
+      "es": "pacientemente, paciente",
+      "nl": "geduldig"
+    }
+  },
+  "geeigneten": {
+    "meaning": {
+      "zh-TW": "合適的、適當的",
+      "en": "suitable, appropriate",
+      "es": "adecuado, apropiado",
+      "nl": "geschikte"
+    },
+    "base": "geeignet"
+  },
+  "gefunden": {
+    "meaning": {
+      "zh-TW": "找到了（過去分詞）",
+      "en": "found (past participle)",
+      "es": "encontrado",
+      "nl": "gevonden"
+    },
+    "base": "finden"
+  },
   "gefährliches": {
     "meaning": {
       "zh-TW": "危險的（中性）",
@@ -2350,6 +4394,32 @@
       "nl": "gevaarlijk"
     },
     "base": "gefährlich"
+  },
+  "gefällt": {
+    "meaning": {
+      "zh-TW": "令……喜歡、討人喜歡",
+      "en": "pleases (mir gefällt: I like)",
+      "es": "gusta (mir gefällt: me gusta)",
+      "nl": "bevalt (mir gefällt: ik vind het fijn)"
+    },
+    "base": "gefallen"
+  },
+  "gefühl": {
+    "meaning": {
+      "zh-TW": "感覺、感受",
+      "en": "feeling, impression",
+      "es": "sensación, sentimiento",
+      "nl": "gevoel"
+    },
+    "base": "das Gefühl"
+  },
+  "gegen": {
+    "meaning": {
+      "zh-TW": "對抗、防止、針對",
+      "en": "against",
+      "es": "contra",
+      "nl": "tegen"
+    }
   },
   "gehalt": {
     "meaning": {
@@ -2369,6 +4439,15 @@
     },
     "base": "gehen"
   },
+  "gehst": {
+    "meaning": {
+      "zh-TW": "去、走（第二人稱單數）",
+      "en": "go (2nd person singular)",
+      "es": "vas",
+      "nl": "gaat"
+    },
+    "base": "gehen"
+  },
   "gehälter": {
     "meaning": {
       "zh-TW": "薪資（複數）",
@@ -2377,6 +4456,41 @@
       "nl": "salarissen"
     },
     "base": "das Gehalt"
+  },
+  "gehören": {
+    "meaning": {
+      "zh-TW": "屬於、應該放進",
+      "en": "to belong (to / in)",
+      "es": "pertenecer, corresponder",
+      "nl": "horen, behoren"
+    },
+    "base": "gehören"
+  },
+  "gelang": {
+    "meaning": {
+      "zh-TW": "成功達成（過去式）",
+      "en": "succeeded, managed (past tense)",
+      "es": "logró, consiguió",
+      "nl": "lukte, slaagde"
+    },
+    "base": "gelingen"
+  },
+  "gelassen": {
+    "meaning": {
+      "zh-TW": "冷靜的、從容淡定的",
+      "en": "calm, composed, relaxed",
+      "es": "tranquilo, sereno",
+      "nl": "kalm, ontspannen, gelaten"
+    }
+  },
+  "gelben": {
+    "meaning": {
+      "zh-TW": "黃色的（Gelber Sack：黃色塑膠金屬回收袋）",
+      "en": "yellow (Gelber Sack: yellow recycling bag)",
+      "es": "amarillo (Gelber Sack: bolsa amarilla de reciclaje)",
+      "nl": "gele (Gelber Sack: gele afvalzak voor verpakkingen)"
+    },
+    "base": "gelb"
   },
   "geld": {
     "meaning": {
@@ -2387,6 +4501,49 @@
     },
     "base": "das Geld"
   },
+  "gelegt": {
+    "meaning": {
+      "zh-TW": "放置（ans Herz gelegt：鄭重叮囑）",
+      "en": "laid, placed (ans Herz gelegt: urged)",
+      "es": "puesto (ans Herz gelegt: recomendado encarecidamente)",
+      "nl": "gelegd (ans Herz gelegt: op het hart gedrukt)"
+    },
+    "base": "legen"
+  },
+  "gelernt": {
+    "meaning": {
+      "zh-TW": "學到了、學會了（過去分詞）",
+      "en": "learned (past participle)",
+      "es": "aprendido",
+      "nl": "geleerd"
+    },
+    "base": "lernen"
+  },
+  "geltend": {
+    "meaning": {
+      "zh-TW": "有效的（geltend machen：申報抵扣、主張）",
+      "en": "valid (geltend machen: to claim, deduct)",
+      "es": "válido (geltend machen: reclamar, deducir)",
+      "nl": "geldend (geltend machen: opvoeren, aanspraak maken op)"
+    }
+  },
+  "gemeinsam": {
+    "meaning": {
+      "zh-TW": "一起、共同地",
+      "en": "together, jointly",
+      "es": "juntos, en común",
+      "nl": "samen, gezamenlijk"
+    }
+  },
+  "gemeinsame": {
+    "meaning": {
+      "zh-TW": "共同的、一起的",
+      "en": "shared, common, joint",
+      "es": "comunes, compartidos",
+      "nl": "gezamenlijke, gemeenschappelijke"
+    },
+    "base": "gemeinsam"
+  },
   "gemeinsamen": {
     "meaning": {
       "zh-TW": "共同的、一起的",
@@ -2395,6 +4552,42 @@
       "nl": "gezamenlijke"
     },
     "base": "gemeinsam"
+  },
+  "gemischten": {
+    "meaning": {
+      "zh-TW": "混合的（男女混合等）",
+      "en": "mixed (e.g. co-ed)",
+      "es": "mixto, mixta",
+      "nl": "gemengde"
+    },
+    "base": "gemischt"
+  },
+  "gemüse": {
+    "meaning": {
+      "zh-TW": "蔬菜",
+      "en": "vegetables",
+      "es": "verduras, vegetales",
+      "nl": "groente"
+    },
+    "base": "das Gemüse"
+  },
+  "gemütlichen": {
+    "meaning": {
+      "zh-TW": "溫馨舒適的、愜意的",
+      "en": "cozy, comfortable",
+      "es": "acogedor, agradable",
+      "nl": "gezellige, knusse"
+    },
+    "base": "gemütlich"
+  },
+  "gemütliches": {
+    "meaning": {
+      "zh-TW": "溫馨舒適的（中性）",
+      "en": "cozy, welcoming (neuter)",
+      "es": "acogedor (neutro)",
+      "nl": "gezellig, knus"
+    },
+    "base": "gemütlich"
   },
   "genau": {
     "meaning": {
@@ -2413,6 +4606,15 @@
     },
     "base": "genießen"
   },
+  "genießen": {
+    "meaning": {
+      "zh-TW": "享受",
+      "en": "to enjoy",
+      "es": "disfrutar",
+      "nl": "genieten van"
+    },
+    "base": "genießen"
+  },
   "genommen": {
     "meaning": {
       "zh-TW": "拿、看待（過去分詞，如往心裡去）",
@@ -2421,6 +4623,23 @@
       "nl": "genomen, opgevat"
     },
     "base": "nehmen"
+  },
+  "genug": {
+    "meaning": {
+      "zh-TW": "足夠、夠多",
+      "en": "enough",
+      "es": "suficiente",
+      "nl": "genoeg"
+    }
+  },
+  "geputzt": {
+    "meaning": {
+      "zh-TW": "打掃、清潔（過去分詞）",
+      "en": "cleaned (past participle)",
+      "es": "limpiado",
+      "nl": "schoongemaakt, gepoetst"
+    },
+    "base": "putzen"
   },
   "gerade": {
     "meaning": {
@@ -2438,6 +4657,15 @@
       "nl": "geregend"
     },
     "base": "regnen"
+  },
+  "gericht": {
+    "meaning": {
+      "zh-TW": "餐點、菜餚",
+      "en": "dish, meal",
+      "es": "plato, comida",
+      "nl": "gerecht"
+    },
+    "base": "das Gericht"
   },
   "gerichte": {
     "meaning": {
@@ -2482,6 +4710,33 @@
     },
     "base": "sammeln"
   },
+  "gesamten": {
+    "meaning": {
+      "zh-TW": "整個的、全部的",
+      "en": "entire, whole, total",
+      "es": "completo, total, entero",
+      "nl": "gehele, volledige"
+    },
+    "base": "gesamt"
+  },
+  "geschafft": {
+    "meaning": {
+      "zh-TW": "做到了、完成（過去分詞）",
+      "en": "accomplished, achieved, made it",
+      "es": "logrado, conseguido",
+      "nl": "gehaald, voor elkaar gekregen"
+    },
+    "base": "schaffen"
+  },
+  "geschirr": {
+    "meaning": {
+      "zh-TW": "餐具、碗盤",
+      "en": "dishes, tableware, crockery",
+      "es": "vajilla",
+      "nl": "servies, vaatwerk"
+    },
+    "base": "das Geschirr"
+  },
   "geschlossen": {
     "meaning": {
       "zh-TW": "關閉的、打烊的",
@@ -2490,6 +4745,33 @@
       "nl": "gesloten"
     },
     "base": "schließen"
+  },
+  "geschäfte": {
+    "meaning": {
+      "zh-TW": "商店、店鋪（複數）",
+      "en": "shops, stores (plural)",
+      "es": "tiendas, comercios (plural)",
+      "nl": "winkels (meervoud)"
+    },
+    "base": "das Geschäft"
+  },
+  "geschätzt": {
+    "meaning": {
+      "zh-TW": "受到重視、被珍視",
+      "en": "valued, appreciated",
+      "es": "valorado, apreciado",
+      "nl": "gewaardeerd"
+    },
+    "base": "schätzen"
+  },
+  "gesetzliche": {
+    "meaning": {
+      "zh-TW": "法定的、法律規定的",
+      "en": "statutory, legal",
+      "es": "legal, establecido por ley",
+      "nl": "wettelijke"
+    },
+    "base": "gesetzlich"
   },
   "gesetzlichen": {
     "meaning": {
@@ -2509,6 +4791,14 @@
     },
     "base": "gesetzlich"
   },
+  "gestern": {
+    "meaning": {
+      "zh-TW": "昨天",
+      "en": "yesterday",
+      "es": "ayer",
+      "nl": "gisteren"
+    }
+  },
   "gesucht": {
     "meaning": {
       "zh-TW": "尋找的、徵求（WG-Gesucht 租房網名）",
@@ -2527,6 +4817,15 @@
     },
     "base": "trennen"
   },
+  "gewinnt": {
+    "meaning": {
+      "zh-TW": "贏得、獲得（信任）",
+      "en": "wins, gains (e.g. trust)",
+      "es": "gana, consigue (p. ej. confianza)",
+      "nl": "wint, verwerft (bijv. vertrouwen)"
+    },
+    "base": "gewinnen"
+  },
   "gewusst": {
     "meaning": {
       "zh-TW": "知道（過去分詞）",
@@ -2543,6 +4842,15 @@
       "es": "al que cuesta acostumbrarse",
       "nl": "even wennen"
     }
+  },
+  "geöffnet": {
+    "meaning": {
+      "zh-TW": "營業中、開放的",
+      "en": "open",
+      "es": "abierto",
+      "nl": "geopend, open"
+    },
+    "base": "öffnen"
   },
   "gibt": {
     "meaning": {
@@ -2589,6 +4897,24 @@
     },
     "base": "das Girokonto"
   },
+  "glas": {
+    "meaning": {
+      "zh-TW": "玻璃",
+      "en": "glass",
+      "es": "vidrio, cristal",
+      "nl": "glas"
+    },
+    "base": "das Glas"
+  },
+  "glasflaschen": {
+    "meaning": {
+      "zh-TW": "玻璃瓶（複數）",
+      "en": "glass bottles (plural)",
+      "es": "botellas de vidrio (plural)",
+      "nl": "glazen flessen (meervoud)"
+    },
+    "base": "die Glasflasche"
+  },
   "gleich": {
     "meaning": {
       "zh-TW": "立刻、馬上；相同的",
@@ -2615,6 +4941,24 @@
     },
     "base": "das Glück"
   },
+  "glückwunsch": {
+    "meaning": {
+      "zh-TW": "祝賀、恭喜",
+      "en": "congratulations",
+      "es": "felicitación, enhorabuena",
+      "nl": "gelukwens, felicitatie"
+    },
+    "base": "der Glückwunsch"
+  },
+  "grenze": {
+    "meaning": {
+      "zh-TW": "上限、界限、門檻",
+      "en": "limit, threshold, border",
+      "es": "límite, tope",
+      "nl": "grens, limiet"
+    },
+    "base": "die Grenze"
+  },
   "grenzen": {
     "meaning": {
       "zh-TW": "界線、邊界（複數）",
@@ -2624,12 +4968,48 @@
     },
     "base": "die Grenze"
   },
+  "grill": {
+    "meaning": {
+      "zh-TW": "烤肉架、燒烤台",
+      "en": "grill, barbecue",
+      "es": "parrilla, barbacoa",
+      "nl": "barbecue, grill"
+    },
+    "base": "der Grill"
+  },
   "große": {
     "meaning": {
       "zh-TW": "大的",
       "en": "big, large",
       "es": "grande",
       "nl": "grote"
+    },
+    "base": "groß"
+  },
+  "großen": {
+    "meaning": {
+      "zh-TW": "大的",
+      "en": "big, large",
+      "es": "grande",
+      "nl": "grote"
+    },
+    "base": "groß"
+  },
+  "großes": {
+    "meaning": {
+      "zh-TW": "豐盛的、大型的（中性）",
+      "en": "big, large (neuter)",
+      "es": "grande, abundante (neutro)",
+      "nl": "groot, uitgebreid"
+    },
+    "base": "groß"
+  },
+  "größten": {
+    "meaning": {
+      "zh-TW": "最大的（最高級）",
+      "en": "biggest, greatest (superlative)",
+      "es": "mayor, más grande (superlativo)",
+      "nl": "grootste (overtreffende trap)"
     },
     "base": "groß"
   },
@@ -2646,6 +5026,15 @@
       "zh-TW": "綠色的",
       "en": "green",
       "es": "verdes",
+      "nl": "groene"
+    },
+    "base": "grün"
+  },
+  "grünen": {
+    "meaning": {
+      "zh-TW": "綠色的",
+      "en": "green",
+      "es": "verde",
       "nl": "groene"
     },
     "base": "grün"
@@ -2668,6 +5057,23 @@
     },
     "base": "der Gruß"
   },
+  "gut": {
+    "meaning": {
+      "zh-TW": "好、保重（mach es gut：保重、再見）",
+      "en": "good, well (mach es gut: take care)",
+      "es": "bien, bueno (mach es gut: cuídate)",
+      "nl": "goed (mach es gut: het ga je goed)"
+    }
+  },
+  "gute": {
+    "meaning": {
+      "zh-TW": "美好的事物（alles Gute：祝一切順利）",
+      "en": "good, all the best (alles Gute)",
+      "es": "lo mejor (alles Gute: todo lo mejor)",
+      "nl": "goede, het allerbeste (alles Gute)"
+    },
+    "base": "das Gute"
+  },
   "guten": {
     "meaning": {
       "zh-TW": "好的（問候語：Guten Tag 你好）",
@@ -2686,12 +5092,56 @@
     },
     "base": "das Gymnasium"
   },
+  "gäste": {
+    "meaning": {
+      "zh-TW": "客人、顧客（複數）",
+      "en": "guests, customers (plural)",
+      "es": "clientes, invitados (plural)",
+      "nl": "gasten (meervoud)"
+    },
+    "base": "der Gast"
+  },
+  "günstig": {
+    "meaning": {
+      "zh-TW": "划算的、便宜實惠的",
+      "en": "inexpensive, affordable, reasonably priced",
+      "es": "económico, barato",
+      "nl": "voordelig, goedkoop"
+    }
+  },
+  "günstiges": {
+    "meaning": {
+      "zh-TW": "實惠的、平價的（中性）",
+      "en": "affordable, inexpensive (neuter)",
+      "es": "económico (neutro)",
+      "nl": "voordelig, goedkoop"
+    },
+    "base": "günstig"
+  },
+  "hab": {
+    "meaning": {
+      "zh-TW": "有（命令式，如 Hab keine Angst：別害怕）",
+      "en": "have (imperative, e.g. don't be afraid)",
+      "es": "ten (imperativo, p. ej. no tengas miedo)",
+      "nl": "heb (gebiedende wijs)"
+    },
+    "base": "haben"
+  },
   "habe": {
     "meaning": {
       "zh-TW": "有（我）",
       "en": "have",
       "es": "tengo, he",
       "nl": "heb"
+    },
+    "base": "haben"
+  },
+  "haben": {
+    "meaning": {
+      "zh-TW": "有；完成式助動詞",
+      "en": "to have; auxiliary verb for perfect tense",
+      "es": "tener; verbo auxiliar haber",
+      "nl": "hebben"
     },
     "base": "haben"
   },
@@ -2713,6 +5163,50 @@
     },
     "base": "die Haftpflichtversicherung"
   },
+  "halb": {
+    "meaning": {
+      "zh-TW": "一半（halb so schlimm：沒那麼糟糕）",
+      "en": "half (halb so schlimm: not that bad)",
+      "es": "medio, mitad (halb so schlimm: no es para tanto)",
+      "nl": "half (halb so schlimm: valt reuze mee)"
+    }
+  },
+  "halbe": {
+    "meaning": {
+      "zh-TW": "一半的、半個的",
+      "en": "half",
+      "es": "media, medio",
+      "nl": "halve"
+    },
+    "base": "halb"
+  },
+  "hals": {
+    "meaning": {
+      "zh-TW": "喉嚨、脖子",
+      "en": "throat, neck",
+      "es": "garganta, cuello",
+      "nl": "keel, hals"
+    },
+    "base": "der Hals"
+  },
+  "halsschmerzen": {
+    "meaning": {
+      "zh-TW": "喉嚨痛",
+      "en": "sore throat",
+      "es": "dolor de garganta",
+      "nl": "keelpijn"
+    },
+    "base": "die Halsschmerzen"
+  },
+  "halte": {
+    "meaning": {
+      "zh-TW": "拿著、靠向（如感應手機）",
+      "en": "hold (1st person singular)",
+      "es": "acerco, sostengo",
+      "nl": "houd"
+    },
+    "base": "halten"
+  },
   "haltestelle": {
     "meaning": {
       "zh-TW": "車站、公車/電車站牌",
@@ -2730,6 +5224,15 @@
       "nl": "Hamburg"
     }
   },
+  "handeln": {
+    "meaning": {
+      "zh-TW": "殺價、討價還價",
+      "en": "to haggle, bargain, negotiate",
+      "es": "regatear, negociar",
+      "nl": "afdingen, onderhandelen"
+    },
+    "base": "handeln"
+  },
   "handy": {
     "meaning": {
       "zh-TW": "手機",
@@ -2738,6 +5241,14 @@
       "nl": "mobiele telefoon, mobiel"
     },
     "base": "das Handy"
+  },
+  "hart": {
+    "meaning": {
+      "zh-TW": "堅硬的、嚴肅冷淡的",
+      "en": "hard, tough",
+      "es": "duro, dura",
+      "nl": "hard"
+    }
   },
   "hast": {
     "meaning": {
@@ -2784,6 +5295,15 @@
     },
     "base": "das Haus"
   },
+  "hausflur": {
+    "meaning": {
+      "zh-TW": "大樓走廊、門廳走道",
+      "en": "hallway, corridor (of an apartment building)",
+      "es": "pasillo, vestíbulo del edificio",
+      "nl": "gang, hal (van een woongebouw)"
+    },
+    "base": "der Hausflur"
+  },
   "haustür": {
     "meaning": {
       "zh-TW": "大門、家門",
@@ -2802,6 +5322,15 @@
     },
     "base": "heilig"
   },
+  "heimweg": {
+    "meaning": {
+      "zh-TW": "回家的路上、歸途",
+      "en": "way home",
+      "es": "camino a casa",
+      "nl": "weg naar huis, terugweg"
+    },
+    "base": "der Heimweg"
+  },
   "heizung": {
     "meaning": {
       "zh-TW": "暖氣",
@@ -2811,6 +5340,23 @@
     },
     "base": "die Heizung"
   },
+  "heißen": {
+    "meaning": {
+      "zh-TW": "熱的、滾燙的",
+      "en": "hot",
+      "es": "caliente",
+      "nl": "hete, warme"
+    },
+    "base": "heiß"
+  },
+  "heraus": {
+    "meaning": {
+      "zh-TW": "出來（sich herausstellen：結果發現）",
+      "en": "out (sich herausstellen: to turn out)",
+      "es": "fuera (sich herausstellen: resultar)",
+      "nl": "eruit (sich herausstellen: blijken)"
+    }
+  },
   "herrlich": {
     "meaning": {
       "zh-TW": "美妙地、棒極了",
@@ -2819,6 +5365,24 @@
       "nl": "heerlijk"
     }
   },
+  "herrscht": {
+    "meaning": {
+      "zh-TW": "施行、盛行、處於（某種規定或狀態）",
+      "en": "prevails, applies (e.g. quiet hours apply)",
+      "es": "rige, impera",
+      "nl": "heerst, geldt"
+    },
+    "base": "herrschen"
+  },
+  "herz": {
+    "meaning": {
+      "zh-TW": "心臟、心（ans Herz legen：鄭重提醒）",
+      "en": "heart (ans Herz legen: to strongly advise)",
+      "es": "corazón (ans Herz legen: recomendar encarecidamente)",
+      "nl": "hart (ans Herz legen: op het hart drukken)"
+    },
+    "base": "das Herz"
+  },
   "herzlich": {
     "meaning": {
       "zh-TW": "誠摯地、熱烈地",
@@ -2826,6 +5390,15 @@
       "es": "cordialmente, calurosamente",
       "nl": "hartelijk"
     }
+  },
+  "herzlichen": {
+    "meaning": {
+      "zh-TW": "誠摯的、衷心的（常用於祝賀語）",
+      "en": "warm, heartfelt (Herzlichen Glückwunsch: congratulations)",
+      "es": "cordial, sincero (Herzlichen Glückwunsch: felicidades)",
+      "nl": "hartelijke (Herzlichen Glückwunsch: van harte gefeliciteerd)"
+    },
+    "base": "herzlich"
   },
   "heute": {
     "meaning": {
@@ -2852,6 +5425,39 @@
     },
     "base": "die Hilfe"
   },
+  "hilfsbereit": {
+    "meaning": {
+      "zh-TW": "樂於助人的、熱心的",
+      "en": "helpful",
+      "es": "servicial, dispuesto a ayudar",
+      "nl": "behulpzaam"
+    }
+  },
+  "hilft": {
+    "meaning": {
+      "zh-TW": "有幫助、有效",
+      "en": "helps",
+      "es": "ayuda, sirve",
+      "nl": "helpt"
+    },
+    "base": "helfen"
+  },
+  "hinein": {
+    "meaning": {
+      "zh-TW": "往裡面、投入",
+      "en": "in, into",
+      "es": "adentro, hacia dentro",
+      "nl": "erin, naar binnen"
+    }
+  },
+  "hinten": {
+    "meaning": {
+      "zh-TW": "後面（nach hinten verschieben：往後延期）",
+      "en": "back (nach hinten verschieben: to push back / postpone)",
+      "es": "atrás (nach hinten verschieben: posponer)",
+      "nl": "achteren (nach hinten verschieben: uitstellen)"
+    }
+  },
   "hinter": {
     "meaning": {
       "zh-TW": "在……後面",
@@ -2859,6 +5465,15 @@
       "es": "detrás de",
       "nl": "achter"
     }
+  },
+  "hinterhof": {
+    "meaning": {
+      "zh-TW": "後院、中庭",
+      "en": "backyard, inner courtyard",
+      "es": "patio trasero, patio interior",
+      "nl": "binnenplaats, achterplaats"
+    },
+    "base": "der Hinterhof"
   },
   "hinweise": {
     "meaning": {
@@ -2868,6 +5483,32 @@
       "nl": "aanwijzingen, opmerkingen"
     },
     "base": "der Hinweis"
+  },
+  "hobbys": {
+    "meaning": {
+      "zh-TW": "興趣、嗜好（複數）",
+      "en": "hobbies (plural)",
+      "es": "aficiones, pasatiempos (plural)",
+      "nl": "hobby's (meervoud)"
+    },
+    "base": "das Hobby"
+  },
+  "hoffentlich": {
+    "meaning": {
+      "zh-TW": "希望、但願",
+      "en": "hopefully",
+      "es": "ojalá, con suerte",
+      "nl": "hopelijk"
+    }
+  },
+  "hohe": {
+    "meaning": {
+      "zh-TW": "高額的、高的",
+      "en": "high, large (e.g. refund)",
+      "es": "alta, elevada",
+      "nl": "hoge"
+    },
+    "base": "hoch"
   },
   "hohes": {
     "meaning": {
@@ -2904,6 +5545,51 @@
       "nl": "honderd"
     }
   },
+  "hunderte": {
+    "meaning": {
+      "zh-TW": "數百個",
+      "en": "hundreds of",
+      "es": "cientos de",
+      "nl": "honderden"
+    },
+    "base": "hundert"
+  },
+  "hälfte": {
+    "meaning": {
+      "zh-TW": "一半（常指各負擔一半）",
+      "en": "half",
+      "es": "mitad",
+      "nl": "helft"
+    },
+    "base": "die Hälfte"
+  },
+  "hält": {
+    "meaning": {
+      "zh-TW": "停靠（大眾運輸）",
+      "en": "stops (public transport)",
+      "es": "para, se detiene (transporte)",
+      "nl": "stopt (openbaar vervoer)"
+    },
+    "base": "halten"
+  },
+  "händler": {
+    "meaning": {
+      "zh-TW": "攤販、商家（複數）",
+      "en": "vendors, dealers, merchants",
+      "es": "vendedores, comerciantes",
+      "nl": "handelaren, verkopers"
+    },
+    "base": "der Händler"
+  },
+  "hängt": {
+    "meaning": {
+      "zh-TW": "張貼、懸掛（常與 auf 連用）",
+      "en": "hangs, puts up (with auf: aufhängen)",
+      "es": "cuelga, pone (con auf: aufhängen)",
+      "nl": "hangt (op)"
+    },
+    "base": "hängen"
+  },
   "hätte": {
     "meaning": {
       "zh-TW": "會有；想要（禮貌請求用語）",
@@ -2912,6 +5598,15 @@
       "nl": "zou hebben; wil graag (met gern)"
     },
     "base": "haben (Konjunktiv II)"
+  },
+  "höfe": {
+    "meaning": {
+      "zh-TW": "院子、中庭（複數）",
+      "en": "courtyards (plural)",
+      "es": "patios (plural)",
+      "nl": "binnenplaatsen, hoven (meervoud)"
+    },
+    "base": "der Hof"
   },
   "höflich": {
     "meaning": {
@@ -2938,6 +5633,15 @@
       "nl": "beleefdheidsafstand"
     },
     "base": "die Höflichkeitsdistanz"
+  },
+  "hören": {
+    "meaning": {
+      "zh-TW": "聽、聆聽",
+      "en": "to listen to, hear",
+      "es": "escuchar, oír",
+      "nl": "luisteren naar, horen"
+    },
+    "base": "hören"
   },
   "ic": {
     "meaning": {
@@ -2973,6 +5677,15 @@
       "nl": "identificatienummer (ID)"
     },
     "base": "die Identifikationsnummer"
+  },
+  "ihn": {
+    "meaning": {
+      "zh-TW": "他、它（陽性受格代名詞）",
+      "en": "him, it (masculine accusative)",
+      "es": "lo, le (pronombre masculino acusativo)",
+      "nl": "hem (lijdend voorwerp)"
+    },
+    "base": "er"
   },
   "ihr": {
     "meaning": {
@@ -3016,6 +5729,15 @@
       "nl": "in"
     }
   },
+  "inhalt": {
+    "meaning": {
+      "zh-TW": "裡面的錢、內容物",
+      "en": "contents",
+      "es": "contenido",
+      "nl": "inhoud"
+    },
+    "base": "der Inhalt"
+  },
   "inklusive": {
     "meaning": {
       "zh-TW": "包含在內的、含……",
@@ -3023,6 +5745,24 @@
       "es": "incluido, inclusive",
       "nl": "inclusief, inbegrepen"
     }
+  },
+  "innenstadt": {
+    "meaning": {
+      "zh-TW": "市中心",
+      "en": "city center, downtown",
+      "es": "centro de la ciudad",
+      "nl": "binnenstad, centrum"
+    },
+    "base": "die Innenstadt"
+  },
+  "inneren": {
+    "meaning": {
+      "zh-TW": "內裡、內心（im Inneren：在內裡）",
+      "en": "inside, interior (im Inneren: on the inside)",
+      "es": "interior (im Inneren: por dentro)",
+      "nl": "binnenste (im Inneren: van binnen)"
+    },
+    "base": "das Innere"
   },
   "innerhalb": {
     "meaning": {
@@ -3032,6 +5772,24 @@
       "nl": "binnen"
     }
   },
+  "ins": {
+    "meaning": {
+      "zh-TW": "進入……（in das 的縮寫）",
+      "en": "into the (contraction of in das)",
+      "es": "al, en el (contracción de in das)",
+      "nl": "in het, naar het (samentrekking van in das)"
+    },
+    "base": "in das"
+  },
+  "inserat": {
+    "meaning": {
+      "zh-TW": "租屋廣告、分類廣告",
+      "en": "listing, classified ad",
+      "es": "anuncio (de vivienda)",
+      "nl": "advertentie (woningadvertentie)"
+    },
+    "base": "das Inserat"
+  },
   "internationalen": {
     "meaning": {
       "zh-TW": "國際的",
@@ -3040,6 +5798,14 @@
       "nl": "internationale"
     },
     "base": "international"
+  },
+  "inzwischen": {
+    "meaning": {
+      "zh-TW": "如今、現在已經、這期間",
+      "en": "by now, meanwhile, in the meantime",
+      "es": "mientras tanto, ya hoy en día",
+      "nl": "intussen, inmiddels"
+    }
   },
   "ist": {
     "meaning": {
@@ -3058,6 +5824,15 @@
       "nl": "ja; tja (in 'na ja')"
     }
   },
+  "jacke": {
+    "meaning": {
+      "zh-TW": "夾克、外套",
+      "en": "jacket",
+      "es": "chaqueta, campera",
+      "nl": "jas, jack"
+    },
+    "base": "die Jacke"
+  },
   "jahr": {
     "meaning": {
       "zh-TW": "年",
@@ -3066,6 +5841,33 @@
       "nl": "jaar"
     },
     "base": "das Jahr"
+  },
+  "jahres": {
+    "meaning": {
+      "zh-TW": "年的（所有格，如 Working-Holiday-Jahres）",
+      "en": "of the year (genitive)",
+      "es": "del año",
+      "nl": "van het jaar"
+    },
+    "base": "das Jahr"
+  },
+  "jahresbeitrag": {
+    "meaning": {
+      "zh-TW": "年費、年度會費",
+      "en": "annual membership fee, yearly dues",
+      "es": "cuota anual",
+      "nl": "jaarlijkse contributie, jaarbijdrage"
+    },
+    "base": "der Jahresbeitrag"
+  },
+  "jahresende": {
+    "meaning": {
+      "zh-TW": "年底、歲末",
+      "en": "end of the year",
+      "es": "fin de año",
+      "nl": "einde van het jaar, jaareinde"
+    },
+    "base": "das Jahresende"
   },
   "je": {
     "meaning": {
@@ -3076,6 +5878,24 @@
     },
     "base": "je ... desto"
   },
+  "jeansjacke": {
+    "meaning": {
+      "zh-TW": "牛仔外套、丹寧夾克",
+      "en": "denim jacket",
+      "es": "chaqueta vaquera / de mezclilla",
+      "nl": "spijkerjasje"
+    },
+    "base": "die Jeansjacke"
+  },
+  "jedem": {
+    "meaning": {
+      "zh-TW": "每一次、每一個（與格）",
+      "en": "every, each (dative)",
+      "es": "cada",
+      "nl": "elk, ieder"
+    },
+    "base": "jeder"
+  },
   "jeden": {
     "meaning": {
       "zh-TW": "每個（陽性第四格，如 jeden Morgen 每天早上）",
@@ -3084,6 +5904,14 @@
       "nl": "elke, iedere"
     },
     "base": "jeder"
+  },
+  "jeder": {
+    "meaning": {
+      "zh-TW": "每個人、各個",
+      "en": "everyone, each person",
+      "es": "cada uno, todos",
+      "nl": "iedereen, ieder"
+    }
   },
   "jedoch": {
     "meaning": {
@@ -3099,6 +5927,14 @@
       "en": "now",
       "es": "ahora",
       "nl": "nu"
+    }
+  },
+  "jeweils": {
+    "meaning": {
+      "zh-TW": "分別、各自",
+      "en": "each, respectively",
+      "es": "respectivamente, cada vez",
+      "nl": "telkens, respectievelijk"
     }
   },
   "job": {
@@ -3128,6 +5964,24 @@
     },
     "base": "jung"
   },
+  "jährliche": {
+    "meaning": {
+      "zh-TW": "每年的、年度的",
+      "en": "annual, yearly",
+      "es": "anual",
+      "nl": "jaarlijkse"
+    },
+    "base": "jährlich"
+  },
+  "jährlichen": {
+    "meaning": {
+      "zh-TW": "每年舉辦的、年度的",
+      "en": "annual, yearly (inflected)",
+      "es": "anual (flexionado)",
+      "nl": "jaarlijkse"
+    },
+    "base": "jährlich"
+  },
   "kaffee": {
     "meaning": {
       "zh-TW": "咖啡",
@@ -3137,6 +5991,24 @@
     },
     "base": "der Kaffee"
   },
+  "kaffeesatz": {
+    "meaning": {
+      "zh-TW": "咖啡渣",
+      "en": "coffee grounds",
+      "es": "posos de café",
+      "nl": "koffiedik"
+    },
+    "base": "der Kaffeesatz"
+  },
+  "kaffeetrinken": {
+    "meaning": {
+      "zh-TW": "喝咖啡（動名詞）",
+      "en": "having coffee, drinking coffee",
+      "es": "tomar café",
+      "nl": "koffiedrinken"
+    },
+    "base": "das Kaffeetrinken"
+  },
   "kaltmiete": {
     "meaning": {
       "zh-TW": "冷租（不含暖氣與水電雜費的基本房租）",
@@ -3145,6 +6017,24 @@
       "nl": "kale huur"
     },
     "base": "die Kaltmiete"
+  },
+  "kam": {
+    "meaning": {
+      "zh-TW": "來了、寄達了（過去式）",
+      "en": "came, arrived (past tense)",
+      "es": "llegó, vino",
+      "nl": "kwam"
+    },
+    "base": "kommen"
+  },
+  "kamen": {
+    "meaning": {
+      "zh-TW": "來了、前來（過去式複數）",
+      "en": "came, arrived (past tense plural)",
+      "es": "vinieron, llegaron",
+      "nl": "kwamen"
+    },
+    "base": "kommen"
   },
   "kann": {
     "meaning": {
@@ -3191,6 +6081,33 @@
     },
     "base": "die Kasse"
   },
+  "kassenbon": {
+    "meaning": {
+      "zh-TW": "收銀機發票、購物收據",
+      "en": "cash register receipt",
+      "es": "ticket de compra, recibo",
+      "nl": "kassabon"
+    },
+    "base": "der Kassenbon"
+  },
+  "kassensystem": {
+    "meaning": {
+      "zh-TW": "收銀系統、POS 系統",
+      "en": "cash register system, POS system",
+      "es": "sistema de caja registradora",
+      "nl": "kassasysteem"
+    },
+    "base": "das Kassensystem"
+  },
+  "kassiererin": {
+    "meaning": {
+      "zh-TW": "女收銀員",
+      "en": "female cashier",
+      "es": "cajera",
+      "nl": "caissière"
+    },
+    "base": "die Kassiererin"
+  },
   "kaufe": {
     "meaning": {
       "zh-TW": "買、採購（搭配 ein：einkaufen）",
@@ -3200,6 +6117,23 @@
     },
     "base": "kaufen / einkaufen"
   },
+  "kaufen": {
+    "meaning": {
+      "zh-TW": "購買、買",
+      "en": "to buy",
+      "es": "comprar",
+      "nl": "kopen"
+    },
+    "base": "kaufen"
+  },
+  "kaum": {
+    "meaning": {
+      "zh-TW": "幾乎不、很少",
+      "en": "hardly, barely",
+      "es": "apenas, casi no",
+      "nl": "nauwelijks"
+    }
+  },
   "kaution": {
     "meaning": {
       "zh-TW": "押金（租屋保證金）",
@@ -3208,6 +6142,14 @@
       "nl": "borg, waarborgsom"
     },
     "base": "die Kaution"
+  },
+  "kein": {
+    "meaning": {
+      "zh-TW": "沒有、不是（否定冠詞）",
+      "en": "no, not any",
+      "es": "ningún, no",
+      "nl": "geen"
+    }
   },
   "keine": {
     "meaning": {
@@ -3235,6 +6177,15 @@
       "nl": "geenszins, helemaal niet"
     }
   },
+  "kennenlernen": {
+    "meaning": {
+      "zh-TW": "認識、熟悉、了解",
+      "en": "to get to know",
+      "es": "conocer",
+      "nl": "leren kennen"
+    },
+    "base": "kennenlernen"
+  },
   "klar": {
     "meaning": {
       "zh-TW": "清楚的；好的（Alles klar 沒問題）",
@@ -3251,6 +6202,32 @@
       "nl": "duidelijke"
     },
     "base": "klar"
+  },
+  "klebe": {
+    "meaning": {
+      "zh-TW": "貼上、黏貼（命令式/第一人稱）",
+      "en": "stick, glue (imperative / 1st person singular)",
+      "es": "pega, pego",
+      "nl": "plak"
+    },
+    "base": "kleben"
+  },
+  "kleidung": {
+    "meaning": {
+      "zh-TW": "衣服、服飾",
+      "en": "clothing, clothes",
+      "es": "ropa",
+      "nl": "kleding"
+    },
+    "base": "die Kleidung"
+  },
+  "klein": {
+    "meaning": {
+      "zh-TW": "小的",
+      "en": "small, little",
+      "es": "pequeño",
+      "nl": "klein"
+    }
   },
   "kleine": {
     "meaning": {
@@ -3288,6 +6265,24 @@
     },
     "base": "klein"
   },
+  "kleingeld": {
+    "meaning": {
+      "zh-TW": "零錢、硬幣",
+      "en": "small change, coins",
+      "es": "cambio, suelto, monedas",
+      "nl": "kleingeld, wisselgeld"
+    },
+    "base": "das Kleingeld"
+  },
+  "klopfe": {
+    "meaning": {
+      "zh-TW": "敲門（第一人稱單數）",
+      "en": "knock (1st person singular)",
+      "es": "llamo a la puerta, toco",
+      "nl": "klop"
+    },
+    "base": "klopfen"
+  },
   "klärten": {
     "meaning": {
       "zh-TW": "釐清、談清楚（過去式）",
@@ -3296,6 +6291,24 @@
       "nl": "bespraken, klaarden op"
     },
     "base": "klären"
+  },
+  "knopf": {
+    "meaning": {
+      "zh-TW": "按鈕、按鍵",
+      "en": "button",
+      "es": "botón",
+      "nl": "knop"
+    },
+    "base": "der Knopf"
+  },
+  "koche": {
+    "meaning": {
+      "zh-TW": "煮、泡（茶，第一人稱單數）",
+      "en": "cook, boil, brew (1st person singular)",
+      "es": "preparo, hiervo, cocino",
+      "nl": "kook, zet (thee)"
+    },
+    "base": "kochen"
   },
   "kocht": {
     "meaning": {
@@ -3306,6 +6319,24 @@
     },
     "base": "kochen"
   },
+  "kokosnuss": {
+    "meaning": {
+      "zh-TW": "椰子",
+      "en": "coconut",
+      "es": "coco",
+      "nl": "kokosnoot"
+    },
+    "base": "die Kokosnuss"
+  },
+  "kollegen": {
+    "meaning": {
+      "zh-TW": "同事（複數）",
+      "en": "colleagues, coworkers (plural)",
+      "es": "colegas, compañeros de trabajo (plural)",
+      "nl": "collega's (meervoud)"
+    },
+    "base": "der Kollege"
+  },
   "kollegin": {
     "meaning": {
       "zh-TW": "女同事",
@@ -3314,6 +6345,42 @@
       "nl": "collega (vrouw)"
     },
     "base": "die Kollegin"
+  },
+  "kolleginnen": {
+    "meaning": {
+      "zh-TW": "女性同事（複數）",
+      "en": "female colleagues (plural)",
+      "es": "colegas, compañeras de trabajo (plural)",
+      "nl": "vrouwelijke collega's (meervoud)"
+    },
+    "base": "die Kollegin"
+  },
+  "komme": {
+    "meaning": {
+      "zh-TW": "來、到達（第一人稱單數）",
+      "en": "come, get to (1st person singular)",
+      "es": "vengo, llego",
+      "nl": "kom"
+    },
+    "base": "kommen"
+  },
+  "kommen": {
+    "meaning": {
+      "zh-TW": "來、前來、到達",
+      "en": "to come",
+      "es": "venir, llegar",
+      "nl": "komen"
+    },
+    "base": "kommen"
+  },
+  "kommst": {
+    "meaning": {
+      "zh-TW": "來、到達（第二人稱單數）",
+      "en": "come (2nd person singular)",
+      "es": "vienes, llegas",
+      "nl": "komt"
+    },
+    "base": "kommen"
   },
   "kommt": {
     "meaning": {
@@ -3332,6 +6399,15 @@
       "nl": "ingewikkeld, gecompliceerd"
     }
   },
+  "konnte": {
+    "meaning": {
+      "zh-TW": "能夠、可以（過去式）",
+      "en": "could, was able to (past tense)",
+      "es": "pudo, pude, podía",
+      "nl": "kon"
+    },
+    "base": "können"
+  },
   "konto": {
     "meaning": {
       "zh-TW": "銀行帳戶、帳號",
@@ -3341,12 +6417,46 @@
     },
     "base": "das Konto"
   },
+  "kontoeröffnung": {
+    "meaning": {
+      "zh-TW": "開戶、銀行帳戶開立",
+      "en": "opening of a bank account",
+      "es": "apertura de cuenta bancaria",
+      "nl": "openen van een bankrekening"
+    },
+    "base": "die Kontoeröffnung"
+  },
   "konzentriert": {
     "meaning": {
       "zh-TW": "專注地、集中注意力地",
       "en": "focused, with concentration",
       "es": "concentrado, con concentración",
       "nl": "geconcentreerd"
+    }
+  },
+  "korrekt": {
+    "meaning": {
+      "zh-TW": "正確地、準確無誤地",
+      "en": "correctly, accurately",
+      "es": "correctamente",
+      "nl": "correct, juist"
+    }
+  },
+  "kosten": {
+    "meaning": {
+      "zh-TW": "費用、成本（複數）",
+      "en": "costs, expenses (plural)",
+      "es": "costes, costos, gastos (plural)",
+      "nl": "kosten (meervoud)"
+    },
+    "base": "die Kosten"
+  },
+  "kostenlos": {
+    "meaning": {
+      "zh-TW": "免費地、無須費用",
+      "en": "free of charge, for free",
+      "es": "gratis, gratuitamente",
+      "nl": "gratis, kosteloos"
     }
   },
   "kostet": {
@@ -3366,6 +6476,24 @@
       "nl": "ziek"
     }
   },
+  "kranken": {
+    "meaning": {
+      "zh-TW": "醫療、健康（此為 Krankenversicherung 的並列省略形）",
+      "en": "health (shortened from Krankenversicherung: health insurance)",
+      "es": "salud / enfermedad (abreviado de Krankenversicherung)",
+      "nl": "ziektekosten- (verkort van Krankenversicherung)"
+    },
+    "base": "die Krankenversicherung"
+  },
+  "krankenhausaufenthalte": {
+    "meaning": {
+      "zh-TW": "住院治療、住院期間（複數）",
+      "en": "hospital stays (plural)",
+      "es": "estancias hospitalarias (plural)",
+      "nl": "ziekenhuisopnames (meervoud)"
+    },
+    "base": "der Krankenhausaufenthalt"
+  },
   "krankenkasse": {
     "meaning": {
       "zh-TW": "健康保險機構（德國公保/健保）",
@@ -3384,6 +6512,15 @@
     },
     "base": "die Krankmeldung"
   },
+  "kreuz": {
+    "meaning": {
+      "zh-TW": "十字（Rotes Kreuz：紅十字會）",
+      "en": "cross (Rotes Kreuz: Red Cross)",
+      "es": "cruz (Rotes Kreuz: Cruz Roja)",
+      "nl": "kruis (Rotes Kreuz: Rode Kruis)"
+    },
+    "base": "das Kreuz"
+  },
   "kritik": {
     "meaning": {
       "zh-TW": "批評、指正",
@@ -3392,6 +6529,24 @@
       "nl": "kritiek"
     },
     "base": "die Kritik"
+  },
+  "kräftiges": {
+    "meaning": {
+      "zh-TW": "徹底的、有力的（通風）",
+      "en": "vigorous, thorough (ventilation)",
+      "es": "intenso, vigoroso (ventilación)",
+      "nl": "krachtig, flink (luchten)"
+    },
+    "base": "kräftig"
+  },
+  "kulturvereinen": {
+    "meaning": {
+      "zh-TW": "文化協會、文化社團（複數與格）",
+      "en": "cultural associations / clubs (plural dative)",
+      "es": "asociaciones culturales (plural)",
+      "nl": "culturele verenigingen (meervoud)"
+    },
+    "base": "der Kulturverein"
   },
   "kulturzentrum": {
     "meaning": {
@@ -3402,6 +6557,15 @@
     },
     "base": "das Kulturzentrum"
   },
+  "kunststoff": {
+    "meaning": {
+      "zh-TW": "塑膠、合成材料",
+      "en": "plastic",
+      "es": "plástico",
+      "nl": "plastic, kunststof"
+    },
+    "base": "der Kunststoff"
+  },
   "kurz": {
     "meaning": {
       "zh-TW": "短暫地、一下",
@@ -3410,12 +6574,30 @@
       "nl": "even, kort"
     }
   },
+  "kurze": {
+    "meaning": {
+      "zh-TW": "簡短的、短暫的",
+      "en": "short, brief",
+      "es": "cortas, breves",
+      "nl": "korte"
+    },
+    "base": "kurz"
+  },
   "kurzen": {
     "meaning": {
       "zh-TW": "短的",
       "en": "short",
       "es": "corta, corto",
       "nl": "korte"
+    },
+    "base": "kurz"
+  },
+  "kurzes": {
+    "meaning": {
+      "zh-TW": "短暫的",
+      "en": "short; brief",
+      "es": "corto; breve",
+      "nl": "kort"
     },
     "base": "kurz"
   },
@@ -3497,6 +6679,15 @@
     },
     "base": "die Kündigungsfrist"
   },
+  "lachte": {
+    "meaning": {
+      "zh-TW": "笑了",
+      "en": "laughed",
+      "es": "rió",
+      "nl": "lachte"
+    },
+    "base": "lachen"
+  },
   "laden": {
     "meaning": {
       "zh-TW": "充電",
@@ -3523,6 +6714,24 @@
     },
     "base": "das Land"
   },
+  "landet": {
+    "meaning": {
+      "zh-TW": "最終進到；落入",
+      "en": "ends up; lands",
+      "es": "termina; acaba",
+      "nl": "belandt"
+    },
+    "base": "landen"
+  },
+  "lang": {
+    "meaning": {
+      "zh-TW": "長達（一段時間）",
+      "en": "for (duration); long",
+      "es": "durante; largo",
+      "nl": "lang"
+    },
+    "base": "lang"
+  },
   "lange": {
     "meaning": {
       "zh-TW": "冗長的、長的",
@@ -3540,6 +6749,15 @@
       "nl": "op lange termijn"
     }
   },
+  "lassen": {
+    "meaning": {
+      "zh-TW": "留著；讓",
+      "en": "to leave; to let",
+      "es": "dejar",
+      "nl": "laten"
+    },
+    "base": "lassen"
+  },
   "laugenbrezel": {
     "meaning": {
       "zh-TW": "德式鹼水蝴蝶餅",
@@ -3548,6 +6766,24 @@
       "nl": "loogkrakeling, pretzel"
     },
     "base": "die Laugenbrezel"
+  },
+  "laut": {
+    "meaning": {
+      "zh-TW": "根據；按照",
+      "en": "according to",
+      "es": "según",
+      "nl": "volgens"
+    },
+    "base": "laut"
+  },
+  "laute": {
+    "meaning": {
+      "zh-TW": "大聲的；吵雜的",
+      "en": "loud; noisy",
+      "es": "ruidosa; fuerte",
+      "nl": "luide; luidruchtige"
+    },
+    "base": "laut"
   },
   "lautsprecherdurchsage": {
     "meaning": {
@@ -3584,6 +6820,15 @@
       "nl": "leeg"
     }
   },
+  "leere": {
+    "meaning": {
+      "zh-TW": "空的",
+      "en": "empty",
+      "es": "vacías",
+      "nl": "lege"
+    },
+    "base": "leer"
+  },
   "leeren": {
     "meaning": {
       "zh-TW": "空的",
@@ -3592,6 +6837,51 @@
       "nl": "lege"
     },
     "base": "leer"
+  },
+  "leerer": {
+    "meaning": {
+      "zh-TW": "空的",
+      "en": "empty",
+      "es": "vacías",
+      "nl": "lege"
+    },
+    "base": "leer"
+  },
+  "lege": {
+    "meaning": {
+      "zh-TW": "放置；擺放",
+      "en": "put; place",
+      "es": "pongo; coloco",
+      "nl": "leg"
+    },
+    "base": "legen"
+  },
+  "lehne": {
+    "meaning": {
+      "zh-TW": "婉拒；不要（與 ab 連用）",
+      "en": "decline; refuse (with ab)",
+      "es": "rechazo (con ab)",
+      "nl": "wijs af (met ab)"
+    },
+    "base": "ablehnen"
+  },
+  "leicht": {
+    "meaning": {
+      "zh-TW": "容易的；輕鬆的",
+      "en": "easy",
+      "es": "fácil",
+      "nl": "makkelijk"
+    },
+    "base": "leicht"
+  },
+  "leichten": {
+    "meaning": {
+      "zh-TW": "輕薄的",
+      "en": "light; lightweight",
+      "es": "ligera",
+      "nl": "lichte"
+    },
+    "base": "leicht"
   },
   "leider": {
     "meaning": {
@@ -3609,6 +6899,42 @@
       "nl": "Leipzig"
     }
   },
+  "leisen": {
+    "meaning": {
+      "zh-TW": "輕柔的；小聲的",
+      "en": "soft; quiet",
+      "es": "suave; bajo",
+      "nl": "zachte"
+    },
+    "base": "leise"
+  },
+  "leite": {
+    "meaning": {
+      "zh-TW": "轉寄（與 weiter 連用）",
+      "en": "forward (with weiter)",
+      "es": "reenvío (con weiter)",
+      "nl": "stuur door (met weiter)"
+    },
+    "base": "weiterleiten"
+  },
+  "lesegerät": {
+    "meaning": {
+      "zh-TW": "讀卡機；感應器",
+      "en": "card reader",
+      "es": "lector de tarjetas",
+      "nl": "kaartlezer"
+    },
+    "base": "das Lesegerät"
+  },
+  "letzten": {
+    "meaning": {
+      "zh-TW": "最近的；最後的",
+      "en": "last; recent",
+      "es": "últimas",
+      "nl": "laatste"
+    },
+    "base": "letzt-"
+  },
   "lieber": {
     "meaning": {
       "zh-TW": "寧可、比較偏好",
@@ -3617,6 +6943,15 @@
       "nl": "liever"
     },
     "base": "gern"
+  },
+  "liegen": {
+    "meaning": {
+      "zh-TW": "放置著；平放",
+      "en": "to lie; to remain lying",
+      "es": "estar puesto; quedar",
+      "nl": "liggen"
+    },
+    "base": "liegen"
   },
   "liegt": {
     "meaning": {
@@ -3644,6 +6979,96 @@
       "nl": "Lin (eigennaam)"
     }
   },
+  "linie": {
+    "meaning": {
+      "zh-TW": "路線（公車、電車）",
+      "en": "line; route",
+      "es": "línea",
+      "nl": "lijn"
+    },
+    "base": "die Linie"
+  },
+  "lohnabrechnungen": {
+    "meaning": {
+      "zh-TW": "薪資單",
+      "en": "payslips",
+      "es": "nóminas",
+      "nl": "loonstroken"
+    },
+    "base": "die Lohnabrechnung"
+  },
+  "lohnbuchhaltung": {
+    "meaning": {
+      "zh-TW": "薪資會計部門",
+      "en": "payroll department",
+      "es": "departamento de nóminas",
+      "nl": "salarisadministratie"
+    },
+    "base": "die Lohnbuchhaltung"
+  },
+  "lohnen": {
+    "meaning": {
+      "zh-TW": "值得；划算",
+      "en": "to be worthwhile; to pay off",
+      "es": "valer la pena",
+      "nl": "lonen; de moeite waard zijn"
+    },
+    "base": "sich lohnen"
+  },
+  "lohnsteuer": {
+    "meaning": {
+      "zh-TW": "薪資所得稅",
+      "en": "wage tax; income tax",
+      "es": "impuesto sobre el salario",
+      "nl": "loonbelasting"
+    },
+    "base": "die Lohnsteuer"
+  },
+  "lohnsteuerbescheinigung": {
+    "meaning": {
+      "zh-TW": "年度薪資扣繳憑單",
+      "en": "annual wage tax statement",
+      "es": "certificado anual de retenciones",
+      "nl": "jaaropgave"
+    },
+    "base": "die Lohnsteuerbescheinigung"
+  },
+  "lohnt": {
+    "meaning": {
+      "zh-TW": "值得；划算",
+      "en": "is worthwhile; pays off",
+      "es": "vale la pena",
+      "nl": "loont"
+    },
+    "base": "sich lohnen"
+  },
+  "lokalen": {
+    "meaning": {
+      "zh-TW": "當地的",
+      "en": "local",
+      "es": "local",
+      "nl": "lokale"
+    },
+    "base": "lokal"
+  },
+  "losgehen": {
+    "meaning": {
+      "zh-TW": "出發；出門",
+      "en": "setting off; heading out",
+      "es": "salir; ponerse en marcha",
+      "nl": "vertrekken; weggaan"
+    },
+    "base": "das Losgehen"
+  },
+  "loyal": {
+    "meaning": {
+      "zh-TW": "忠誠的；講義氣的",
+      "en": "loyal",
+      "es": "leal",
+      "nl": "loyaal"
+    },
+    "base": "loyal"
+  },
   "länger": {
     "meaning": {
       "zh-TW": "更長、超過",
@@ -3652,6 +7077,42 @@
       "nl": "langer"
     },
     "base": "lang"
+  },
+  "lässt": {
+    "meaning": {
+      "zh-TW": "讓；允許",
+      "en": "lets; allows",
+      "es": "deja; permite",
+      "nl": "laat"
+    },
+    "base": "lassen"
+  },
+  "läuft": {
+    "meaning": {
+      "zh-TW": "進行得（如何）；過得",
+      "en": "is going; runs",
+      "es": "va; marcha",
+      "nl": "loopt; gaat"
+    },
+    "base": "laufen"
+  },
+  "lüften": {
+    "meaning": {
+      "zh-TW": "通風換氣",
+      "en": "airing out; ventilation",
+      "es": "ventilar; ventilación",
+      "nl": "luchten"
+    },
+    "base": "das Lüften"
+  },
+  "mach": {
+    "meaning": {
+      "zh-TW": "保重（在 mach es gut 中）；做",
+      "en": "take (care); do",
+      "es": "cuídate (en mach es gut); haz",
+      "nl": "doe; het ga je (in mach es gut)"
+    },
+    "base": "machen"
   },
   "mache": {
     "meaning": {
@@ -3669,6 +7130,15 @@
       "es": "hacer, sacar (fotos)",
       "nl": "maken, doen"
     }
+  },
+  "macht": {
+    "meaning": {
+      "zh-TW": "開門（與 auf 連用）；做",
+      "en": "opens (with auf); makes",
+      "es": "abre (con auf); hace",
+      "nl": "gaat open (met auf); maakt"
+    },
+    "base": "aufmachen"
   },
   "mai": {
     "meaning": {
@@ -3732,6 +7202,24 @@
     },
     "base": "markieren"
   },
+  "markt": {
+    "meaning": {
+      "zh-TW": "市集；市場",
+      "en": "market",
+      "es": "mercado",
+      "nl": "markt"
+    },
+    "base": "der Markt"
+  },
+  "mauerpark": {
+    "meaning": {
+      "zh-TW": "柏林圍牆公園",
+      "en": "Mauerpark (Berlin park)",
+      "es": "Mauerpark (parque de Berlín)",
+      "nl": "Mauerpark (park in Berlijn)"
+    },
+    "base": "der Mauerpark"
+  },
   "maß": {
     "meaning": {
       "zh-TW": "程度、分量",
@@ -3741,6 +7229,15 @@
     },
     "base": "das Maß"
   },
+  "medikamente": {
+    "meaning": {
+      "zh-TW": "藥物；藥品",
+      "en": "medications; medicines",
+      "es": "medicamentos",
+      "nl": "medicijnen"
+    },
+    "base": "das Medikament"
+  },
   "mehr": {
     "meaning": {
       "zh-TW": "更、更多",
@@ -3749,6 +7246,24 @@
       "nl": "meer"
     },
     "base": "viel"
+  },
+  "mehrere": {
+    "meaning": {
+      "zh-TW": "數個；好幾個",
+      "en": "several",
+      "es": "varios",
+      "nl": "verschillende; meerdere"
+    },
+    "base": "mehrere"
+  },
+  "meilenstein": {
+    "meaning": {
+      "zh-TW": "里程碑",
+      "en": "milestone",
+      "es": "hito",
+      "nl": "mijlpaal"
+    },
+    "base": "der Meilenstein"
   },
   "mein": {
     "meaning": {
@@ -3794,6 +7309,15 @@
     },
     "base": "mein"
   },
+  "meines": {
+    "meaning": {
+      "zh-TW": "我的（所有格）",
+      "en": "of my",
+      "es": "de mi",
+      "nl": "van mijn"
+    },
+    "base": "mein"
+  },
   "meist": {
     "meaning": {
       "zh-TW": "通常、多半",
@@ -3811,6 +7335,33 @@
     },
     "base": "meist"
   },
+  "melde": {
+    "meaning": {
+      "zh-TW": "報到；登記（與 an 連用）",
+      "en": "check in; register (with an)",
+      "es": "me registro (con an)",
+      "nl": "meld me aan (met an)"
+    },
+    "base": "sich anmelden"
+  },
+  "meldebestätigung": {
+    "meaning": {
+      "zh-TW": "戶籍登記證明",
+      "en": "registration certificate",
+      "es": "certificado de empadronamiento",
+      "nl": "inschrijvingsbewijs"
+    },
+    "base": "die Meldebestätigung"
+  },
+  "meldete": {
+    "meaning": {
+      "zh-TW": "報名了；登記了（與 an 連用）",
+      "en": "signed up; registered (with an)",
+      "es": "me inscribí (con an)",
+      "nl": "meldde me aan (met an)"
+    },
+    "base": "sich anmelden"
+  },
   "meldung": {
     "meaning": {
       "zh-TW": "通知、訊息、公告",
@@ -3820,6 +7371,24 @@
     },
     "base": "die Meldung"
   },
+  "menschen": {
+    "meaning": {
+      "zh-TW": "人們",
+      "en": "people",
+      "es": "personas; gente",
+      "nl": "mensen"
+    },
+    "base": "der Mensch"
+  },
+  "mentalität": {
+    "meaning": {
+      "zh-TW": "心態；民族性",
+      "en": "mentality",
+      "es": "mentalidad",
+      "nl": "mentaliteit"
+    },
+    "base": "die Mentalität"
+  },
   "merkte": {
     "meaning": {
       "zh-TW": "察覺到、意識到（過去式）",
@@ -3828,6 +7397,15 @@
       "nl": "merkte"
     },
     "base": "merken"
+  },
+  "metall": {
+    "meaning": {
+      "zh-TW": "金屬",
+      "en": "metal",
+      "es": "metal",
+      "nl": "metaal"
+    },
+    "base": "das Metall"
   },
   "mich": {
     "meaning": {
@@ -3865,6 +7443,24 @@
     },
     "base": "die Mietwohnung"
   },
+  "millionen": {
+    "meaning": {
+      "zh-TW": "數百萬",
+      "en": "millions",
+      "es": "millones",
+      "nl": "miljoenen"
+    },
+    "base": "die Million"
+  },
+  "minijobber": {
+    "meaning": {
+      "zh-TW": "迷你打工族（德國低時數免稅兼職者）",
+      "en": "minijob worker",
+      "es": "trabajador de minijob",
+      "nl": "minijob-werknemer"
+    },
+    "base": "der Minijobber"
+  },
   "minuten": {
     "meaning": {
       "zh-TW": "分鐘（複數）",
@@ -3883,6 +7479,15 @@
     },
     "base": "ich"
   },
+  "misst": {
+    "meaning": {
+      "zh-TW": "測量",
+      "en": "measures; takes",
+      "es": "mide; toma",
+      "nl": "meet"
+    },
+    "base": "messen"
+  },
   "mit": {
     "meaning": {
       "zh-TW": "和、與、配著、用",
@@ -3900,6 +7505,15 @@
     },
     "base": "der Mitbewohner"
   },
+  "mitbewohnerin": {
+    "meaning": {
+      "zh-TW": "女室友",
+      "en": "female roommate; flatmate",
+      "es": "compañera de piso",
+      "nl": "huisgenote"
+    },
+    "base": "die Mitbewohnerin"
+  },
   "miteinander": {
     "meaning": {
       "zh-TW": "彼此、一起",
@@ -3907,6 +7521,15 @@
       "es": "entre sí, juntos",
       "nl": "met elkaar"
     }
+  },
+  "mitglied": {
+    "meaning": {
+      "zh-TW": "成員；會員",
+      "en": "member",
+      "es": "miembro",
+      "nl": "lid"
+    },
+    "base": "das Mitglied"
   },
   "mitgliedsbescheinigung": {
     "meaning": {
@@ -3925,6 +7548,32 @@
       "nl": "meenemen (zum Mitnehmen: om mee te nemen)"
     },
     "base": "das Mitnehmen / mitnehmen"
+  },
+  "mittlerweile": {
+    "meaning": {
+      "zh-TW": "如今；現在已經",
+      "en": "meanwhile; by now",
+      "es": "hoy en día; entretanto",
+      "nl": "inmiddels"
+    }
+  },
+  "mitzuhelfen": {
+    "meaning": {
+      "zh-TW": "一起幫忙",
+      "en": "to help out",
+      "es": "ayudar; colaborar",
+      "nl": "mee te helpen"
+    },
+    "base": "mithelfen"
+  },
+  "mitzunehmen": {
+    "meaning": {
+      "zh-TW": "隨身攜帶",
+      "en": "to bring along; to take along",
+      "es": "llevar consigo",
+      "nl": "mee te nemen"
+    },
+    "base": "mitnehmen"
   },
   "modernes": {
     "meaning": {
@@ -3952,6 +7601,42 @@
     },
     "base": "der Monat"
   },
+  "monate": {
+    "meaning": {
+      "zh-TW": "個月（複數）",
+      "en": "months",
+      "es": "meses",
+      "nl": "maanden"
+    },
+    "base": "der Monat"
+  },
+  "monaten": {
+    "meaning": {
+      "zh-TW": "個月（複數與格）",
+      "en": "months",
+      "es": "meses",
+      "nl": "maanden"
+    },
+    "base": "der Monat"
+  },
+  "monatliche": {
+    "meaning": {
+      "zh-TW": "每月的",
+      "en": "monthly",
+      "es": "mensual",
+      "nl": "maandelijkse"
+    },
+    "base": "monatlich"
+  },
+  "monats": {
+    "meaning": {
+      "zh-TW": "月份的",
+      "en": "of the month",
+      "es": "del mes",
+      "nl": "van de maand"
+    },
+    "base": "der Monat"
+  },
   "monatskaltmieten": {
     "meaning": {
       "zh-TW": "個月的冷租（不含水電暖氣的月租）",
@@ -3970,12 +7655,29 @@
     },
     "base": "die Monatsmiete"
   },
+  "montag": {
+    "meaning": {
+      "zh-TW": "星期一",
+      "en": "Monday",
+      "es": "lunes",
+      "nl": "maandag"
+    },
+    "base": "der Montag"
+  },
   "morgen": {
     "meaning": {
       "zh-TW": "明天",
       "en": "tomorrow",
       "es": "mañana",
       "nl": "morgen"
+    }
+  },
+  "morgens": {
+    "meaning": {
+      "zh-TW": "早上；在早晨",
+      "en": "in the morning",
+      "es": "por la mañana",
+      "nl": "'s ochtends"
     }
   },
   "musikgeschmack": {
@@ -3996,6 +7698,15 @@
     },
     "base": "müssen"
   },
+  "muttersprache": {
+    "meaning": {
+      "zh-TW": "母語",
+      "en": "mother tongue; native language",
+      "es": "lengua materna",
+      "nl": "moedertaal"
+    },
+    "base": "die Muttersprache"
+  },
   "möbliertes": {
     "meaning": {
       "zh-TW": "附家具的",
@@ -4011,6 +7722,15 @@
       "en": "would like to",
       "es": "quisiera, me gustaría",
       "nl": "wil graag, zou willen"
+    },
+    "base": "mögen"
+  },
+  "möchten": {
+    "meaning": {
+      "zh-TW": "想要",
+      "en": "would like to",
+      "es": "queremos; nos gustaría",
+      "nl": "willen graag"
     },
     "base": "mögen"
   },
@@ -4031,6 +7751,24 @@
       "nl": "mogelijk"
     }
   },
+  "müll": {
+    "meaning": {
+      "zh-TW": "垃圾",
+      "en": "trash; rubbish; waste",
+      "es": "basura",
+      "nl": "afval; vuilnis"
+    },
+    "base": "der Müll"
+  },
+  "mülltonnen": {
+    "meaning": {
+      "zh-TW": "垃圾桶（複數）",
+      "en": "trash bins; waste bins",
+      "es": "contenedores de basura",
+      "nl": "vuilnisbakken"
+    },
+    "base": "die Mülltonne"
+  },
   "mülltrennung": {
     "meaning": {
       "zh-TW": "垃圾分類",
@@ -4047,6 +7785,15 @@
       "es": "Múnich",
       "nl": "München"
     }
+  },
+  "müssen": {
+    "meaning": {
+      "zh-TW": "必須",
+      "en": "must; have to",
+      "es": "tener que; deber",
+      "nl": "moeten"
+    },
+    "base": "müssen"
   },
   "na": {
     "meaning": {
@@ -4073,6 +7820,15 @@
     },
     "base": "der Nachbar"
   },
+  "nachbarschaft": {
+    "meaning": {
+      "zh-TW": "鄰里關係；社區",
+      "en": "neighborhood",
+      "es": "vecindario; convivencia vecinal",
+      "nl": "buurt; burenrelatie"
+    },
+    "base": "die Nachbarschaft"
+  },
   "nachher": {
     "meaning": {
       "zh-TW": "待會兒、等一下",
@@ -4080,6 +7836,32 @@
       "es": "luego, más tarde",
       "nl": "straks, later"
     }
+  },
+  "nachmittag": {
+    "meaning": {
+      "zh-TW": "下午",
+      "en": "afternoon",
+      "es": "tarde",
+      "nl": "middag"
+    },
+    "base": "der Nachmittag"
+  },
+  "nachmittags": {
+    "meaning": {
+      "zh-TW": "在下午",
+      "en": "in the afternoon",
+      "es": "por la tarde",
+      "nl": "'s middags"
+    }
+  },
+  "nachnamen": {
+    "meaning": {
+      "zh-TW": "姓氏",
+      "en": "last name; surname",
+      "es": "apellido",
+      "nl": "achternaam"
+    },
+    "base": "der Nachname"
   },
   "nachricht": {
     "meaning": {
@@ -4099,6 +7881,23 @@
     },
     "base": "die Nachricht"
   },
+  "nachtruhe": {
+    "meaning": {
+      "zh-TW": "夜間安寧時段",
+      "en": "nighttime quiet hours",
+      "es": "horario de descanso nocturno",
+      "nl": "nachtrust"
+    },
+    "base": "die Nachtruhe"
+  },
+  "nachts": {
+    "meaning": {
+      "zh-TW": "在夜間；晚上",
+      "en": "at night",
+      "es": "por la noche",
+      "nl": "'s nachts"
+    }
+  },
   "navigator": {
     "meaning": {
       "zh-TW": "導航程式（德國鐵路 DB Navigator App）",
@@ -4107,6 +7906,23 @@
       "nl": "Navigator (DB Navigator trein-app)"
     },
     "base": "der Navigator"
+  },
+  "neben": {
+    "meaning": {
+      "zh-TW": "在……之餘；除了……之外",
+      "en": "alongside; besides",
+      "es": "además de; junto a",
+      "nl": "naast"
+    }
+  },
+  "nebenjob": {
+    "meaning": {
+      "zh-TW": "兼職工作；打工",
+      "en": "part-time job; side job",
+      "es": "trabajo a tiempo parcial",
+      "nl": "bijbaan"
+    },
+    "base": "der Nebenjob"
   },
   "nebenkosten": {
     "meaning": {
@@ -4134,6 +7950,23 @@
       "nl": "nemen (ernst nehmen: serieus nemen)"
     }
   },
+  "nein": {
+    "meaning": {
+      "zh-TW": "不；不用了",
+      "en": "no",
+      "es": "no",
+      "nl": "nee"
+    }
+  },
+  "nennen": {
+    "meaning": {
+      "zh-TW": "說出；報出",
+      "en": "to state; to name",
+      "es": "decir; indicar",
+      "nl": "noemen"
+    },
+    "base": "nennen"
+  },
   "nervös": {
     "meaning": {
       "zh-TW": "緊張的",
@@ -4150,6 +7983,15 @@
       "nl": "leuke, aardige"
     },
     "base": "nett"
+  },
+  "nettogehalt": {
+    "meaning": {
+      "zh-TW": "淨薪資（稅後薪水）",
+      "en": "net salary",
+      "es": "salario neto",
+      "nl": "nettosalaris"
+    },
+    "base": "das Nettogehalt"
   },
   "neuankömmlinge": {
     "meaning": {
@@ -4178,12 +8020,38 @@
     },
     "base": "neu"
   },
+  "neuer": {
+    "meaning": {
+      "zh-TW": "新的",
+      "en": "new",
+      "es": "nuevo",
+      "nl": "nieuwe"
+    },
+    "base": "neu"
+  },
+  "neues": {
+    "meaning": {
+      "zh-TW": "新的",
+      "en": "new",
+      "es": "nueva",
+      "nl": "nieuwe"
+    },
+    "base": "neu"
+  },
   "neukölln": {
     "meaning": {
       "zh-TW": "新克爾恩（柏林行政區）",
       "en": "Neukölln (Berlin district)",
       "es": "Neukölln (barrio de Berlín)",
       "nl": "Neukölln (wijk in Berlijn)"
+    }
+  },
+  "neun": {
+    "meaning": {
+      "zh-TW": "九",
+      "en": "nine",
+      "es": "nueve",
+      "nl": "negen"
     }
   },
   "nicht": {
@@ -4202,6 +8070,24 @@
       "nl": "nooit"
     }
   },
+  "nimm": {
+    "meaning": {
+      "zh-TW": "走；拿（命令式）",
+      "en": "take (imperative)",
+      "es": "toma (imperativo)",
+      "nl": "neem (gebiedende wijs)"
+    },
+    "base": "nehmen"
+  },
+  "nimmt": {
+    "meaning": {
+      "zh-TW": "接受；收（卡片、現金）",
+      "en": "accepts; takes",
+      "es": "acepta",
+      "nl": "accepteert; neemt aan"
+    },
+    "base": "nehmen"
+  },
   "noch": {
     "meaning": {
       "zh-TW": "還、再、順便",
@@ -4209,6 +8095,41 @@
       "es": "todavía, aún, además",
       "nl": "nog"
     }
+  },
+  "normale": {
+    "meaning": {
+      "zh-TW": "一般的；普通的",
+      "en": "normal; regular",
+      "es": "normales",
+      "nl": "gewone; normale"
+    },
+    "base": "normal"
+  },
+  "normalerweise": {
+    "meaning": {
+      "zh-TW": "通常；一般來說",
+      "en": "normally; usually",
+      "es": "normalmente",
+      "nl": "normaal gesproken"
+    }
+  },
+  "nudeln": {
+    "meaning": {
+      "zh-TW": "麵條；義大利麵",
+      "en": "pasta; noodles",
+      "es": "pasta; fideos",
+      "nl": "pasta; noedels"
+    },
+    "base": "die Nudel"
+  },
+  "nummer": {
+    "meaning": {
+      "zh-TW": "號碼",
+      "en": "number",
+      "es": "número",
+      "nl": "nummer"
+    },
+    "base": "die Nummer"
   },
   "nur": {
     "meaning": {
@@ -4253,6 +8174,14 @@
     },
     "base": "die Nähe"
   },
+  "nämlich": {
+    "meaning": {
+      "zh-TW": "因為；原來是",
+      "en": "namely; you see; because",
+      "es": "es decir; porque",
+      "nl": "namelijk"
+    }
+  },
   "ob": {
     "meaning": {
       "zh-TW": "是否",
@@ -4260,6 +8189,15 @@
       "es": "si (interrogativa indirecta)",
       "nl": "of"
     }
+  },
+  "obst": {
+    "meaning": {
+      "zh-TW": "水果",
+      "en": "fruit",
+      "es": "fruta",
+      "nl": "fruit"
+    },
+    "base": "das Obst"
   },
   "obwohl": {
     "meaning": {
@@ -4289,6 +8227,15 @@
   "offizielle": {
     "meaning": {
       "zh-TW": "正式的、官方的",
+      "en": "official",
+      "es": "oficial",
+      "nl": "officiële"
+    },
+    "base": "offiziell"
+  },
+  "offiziellen": {
+    "meaning": {
+      "zh-TW": "官方的；正式的",
       "en": "official",
       "es": "oficial",
       "nl": "officiële"
@@ -4328,6 +8275,15 @@
       "nl": "online"
     }
   },
+  "ordentlich": {
+    "meaning": {
+      "zh-TW": "整齊地；有條理地",
+      "en": "neatly; properly",
+      "es": "ordenadamente",
+      "nl": "netjes"
+    },
+    "base": "ordentlich"
+  },
   "organisiert": {
     "meaning": {
       "zh-TW": "有條理的、安排妥當的",
@@ -4336,6 +8292,41 @@
       "nl": "georganiseerd"
     },
     "base": "organisieren"
+  },
+  "organisierte": {
+    "meaning": {
+      "zh-TW": "籌辦了；組織了",
+      "en": "organized",
+      "es": "organizaba",
+      "nl": "organiseerde"
+    },
+    "base": "organisieren"
+  },
+  "paar": {
+    "meaning": {
+      "zh-TW": "幾個（在 ein paar 中）",
+      "en": "a few; a couple of",
+      "es": "unos pocos; un par de",
+      "nl": "een paar"
+    }
+  },
+  "packe": {
+    "meaning": {
+      "zh-TW": "裝袋；重新打包（與 um 連用）",
+      "en": "pack; repack (with um)",
+      "es": "empaqueto; paso (con um)",
+      "nl": "pak over (met um)"
+    },
+    "base": "umpacken"
+  },
+  "packtisch": {
+    "meaning": {
+      "zh-TW": "超市裝袋台",
+      "en": "packing table (at supermarket)",
+      "es": "mesa de embalaje",
+      "nl": "inpaktafel"
+    },
+    "base": "der Packtisch"
   },
   "paket": {
     "meaning": {
@@ -4364,6 +8355,24 @@
     },
     "base": "das Papierticket"
   },
+  "pappe": {
+    "meaning": {
+      "zh-TW": "紙板；硬紙箱",
+      "en": "cardboard",
+      "es": "cartón",
+      "nl": "karton"
+    },
+    "base": "die Pappe"
+  },
+  "parallel": {
+    "meaning": {
+      "zh-TW": "同時地；並行地",
+      "en": "at the same time; in parallel",
+      "es": "paralelamente; al mismo tiempo",
+      "nl": "tegelijkertijd; parallel"
+    },
+    "base": "parallel"
+  },
   "park": {
     "meaning": {
       "zh-TW": "公園",
@@ -4372,6 +8381,24 @@
       "nl": "park"
     },
     "base": "der Park"
+  },
+  "partnerin": {
+    "meaning": {
+      "zh-TW": "女性夥伴；搭檔",
+      "en": "female partner",
+      "es": "compañera",
+      "nl": "partner (vrouwelijk)"
+    },
+    "base": "die Partnerin"
+  },
+  "party": {
+    "meaning": {
+      "zh-TW": "派對",
+      "en": "party",
+      "es": "fiesta",
+      "nl": "feestje"
+    },
+    "base": "die Party"
   },
   "pass": {
     "meaning": {
@@ -4425,6 +8452,15 @@
     },
     "base": "das Pfand"
   },
+  "pfandbon": {
+    "meaning": {
+      "zh-TW": "空瓶押金退費券",
+      "en": "bottle deposit receipt",
+      "es": "vale de depósito de envases",
+      "nl": "statiegeldbon"
+    },
+    "base": "der Pfandbon"
+  },
   "pflanzenmilch": {
     "meaning": {
       "zh-TW": "植物奶",
@@ -4433,6 +8469,24 @@
       "nl": "plantaardige melk"
     },
     "base": "die Pflanzenmilch"
+  },
+  "pflege": {
+    "meaning": {
+      "zh-TW": "照護；長照（在此指長照保險）",
+      "en": "long-term care (care insurance)",
+      "es": "cuidados (seguro de dependencia)",
+      "nl": "zorg (zorgverzekering)"
+    },
+    "base": "die Pflege"
+  },
+  "pflicht": {
+    "meaning": {
+      "zh-TW": "義務；強制規定",
+      "en": "mandatory; obligation",
+      "es": "obligatorio; obligación",
+      "nl": "verplicht; plicht"
+    },
+    "base": "die Pflicht"
   },
   "pilze": {
     "meaning": {
@@ -4443,6 +8497,33 @@
     },
     "base": "der Pilz"
   },
+  "plant": {
+    "meaning": {
+      "zh-TW": "計畫；規劃",
+      "en": "plans",
+      "es": "planea",
+      "nl": "plant"
+    },
+    "base": "planen"
+  },
+  "plastikflaschen": {
+    "meaning": {
+      "zh-TW": "塑膠瓶",
+      "en": "plastic bottles",
+      "es": "botellas de plástico",
+      "nl": "plastic flessen"
+    },
+    "base": "die Plastikflasche"
+  },
+  "platten": {
+    "meaning": {
+      "zh-TW": "爆胎；輪胎沒氣",
+      "en": "flat tire",
+      "es": "pinchazo",
+      "nl": "lekke band"
+    },
+    "base": "der Platten"
+  },
   "plauderten": {
     "meaning": {
       "zh-TW": "閒聊、聊天（過去式）",
@@ -4452,6 +8533,14 @@
     },
     "base": "plaudern"
   },
+  "plus": {
+    "meaning": {
+      "zh-TW": "加上；另加",
+      "en": "plus",
+      "es": "más",
+      "nl": "plus"
+    }
+  },
   "plötzlich": {
     "meaning": {
       "zh-TW": "突然、忽然",
@@ -4459,6 +8548,15 @@
       "es": "de repente, súbitamente",
       "nl": "plotseling"
     }
+  },
+  "portal": {
+    "meaning": {
+      "zh-TW": "入口網站；平台",
+      "en": "portal",
+      "es": "portal",
+      "nl": "portaal"
+    },
+    "base": "das Portal"
   },
   "portalen": {
     "meaning": {
@@ -4487,6 +8585,15 @@
     },
     "base": "die Postfiliale"
   },
+  "praxis": {
+    "meaning": {
+      "zh-TW": "診所",
+      "en": "doctor's office; medical practice",
+      "es": "consulta médica; clínica",
+      "nl": "praktijk"
+    },
+    "base": "die Praxis"
+  },
   "privatleben": {
     "meaning": {
       "zh-TW": "私生活、私人生活",
@@ -4496,6 +8603,23 @@
     },
     "base": "das Privatleben"
   },
+  "pro": {
+    "meaning": {
+      "zh-TW": "每",
+      "en": "per",
+      "es": "por",
+      "nl": "per"
+    }
+  },
+  "probetag": {
+    "meaning": {
+      "zh-TW": "試工日",
+      "en": "trial day (at work)",
+      "es": "día de prueba",
+      "nl": "proefdag"
+    },
+    "base": "der Probetag"
+  },
   "probezeit": {
     "meaning": {
       "zh-TW": "試用期",
@@ -4504,6 +8628,42 @@
       "nl": "proeftijd"
     },
     "base": "die Probezeit"
+  },
+  "probiere": {
+    "meaning": {
+      "zh-TW": "試穿（與 an 連用）",
+      "en": "try on (with an)",
+      "es": "me pruebo (con an)",
+      "nl": "pas aan (met an)"
+    },
+    "base": "anprobieren"
+  },
+  "problem": {
+    "meaning": {
+      "zh-TW": "問題",
+      "en": "problem",
+      "es": "problema",
+      "nl": "probleem"
+    },
+    "base": "das Problem"
+  },
+  "problemlos": {
+    "meaning": {
+      "zh-TW": "毫無問題地；放心地",
+      "en": "without any problem; easily",
+      "es": "sin problemas",
+      "nl": "probleemloos"
+    },
+    "base": "problemlos"
+  },
+  "produkte": {
+    "meaning": {
+      "zh-TW": "商品；產品",
+      "en": "products; items",
+      "es": "productos",
+      "nl": "producten"
+    },
+    "base": "das Produkt"
   },
   "professionellen": {
     "meaning": {
@@ -4532,6 +8692,24 @@
     },
     "base": "prüfen"
   },
+  "prüfung": {
+    "meaning": {
+      "zh-TW": "考試；檢定",
+      "en": "exam; test",
+      "es": "examen",
+      "nl": "examen"
+    },
+    "base": "die Prüfung"
+  },
+  "prüfungsdruck": {
+    "meaning": {
+      "zh-TW": "考試壓力",
+      "en": "exam pressure",
+      "es": "presión de exámenes",
+      "nl": "examendruk"
+    },
+    "base": "der Prüfungsdruck"
+  },
   "punkt": {
     "meaning": {
       "zh-TW": "準時、整點（置於時間前）",
@@ -4557,6 +8735,15 @@
       "nl": "op tijd, stipt"
     }
   },
+  "quartal": {
+    "meaning": {
+      "zh-TW": "季度（三個月）",
+      "en": "quarter (of a year)",
+      "es": "trimestre",
+      "nl": "kwartaal"
+    },
+    "base": "das Quartal"
+  },
   "ranghöhere": {
     "meaning": {
       "zh-TW": "職級較高的、位階較高的",
@@ -4565,6 +8752,24 @@
       "nl": "hoger geplaatste"
     },
     "base": "ranghoch"
+  },
+  "ratlos": {
+    "meaning": {
+      "zh-TW": "不知所措的；困惑的",
+      "en": "clueless; perplexed",
+      "es": "perplejo; sin saber qué hacer",
+      "nl": "radeloos"
+    },
+    "base": "ratlos"
+  },
+  "raum": {
+    "meaning": {
+      "zh-TW": "房間；辦公室",
+      "en": "room",
+      "es": "sala; habitación",
+      "nl": "kamer; ruimte"
+    },
+    "base": "der Raum"
   },
   "rechnung": {
     "meaning": {
@@ -4591,6 +8796,51 @@
       "es": "a tiempo",
       "nl": "op tijd"
     }
+  },
+  "recyceln": {
+    "meaning": {
+      "zh-TW": "回收再利用",
+      "en": "to recycle",
+      "es": "reciclar",
+      "nl": "recyclen"
+    },
+    "base": "recyceln"
+  },
+  "regalen": {
+    "meaning": {
+      "zh-TW": "貨架（複數）",
+      "en": "shelves",
+      "es": "estanterías",
+      "nl": "schappen"
+    },
+    "base": "das Regal"
+  },
+  "regel": {
+    "meaning": {
+      "zh-TW": "規則；通常（在 in der Regel 中）",
+      "en": "rule (in der Regel: usually)",
+      "es": "regla (por lo general)",
+      "nl": "regel (in de regel: meestal)"
+    },
+    "base": "die Regel"
+  },
+  "regelmäßig": {
+    "meaning": {
+      "zh-TW": "定期地；經常地",
+      "en": "regularly",
+      "es": "regularmente",
+      "nl": "regelmatig"
+    },
+    "base": "regelmäßig"
+  },
+  "regelmäßiges": {
+    "meaning": {
+      "zh-TW": "定期的",
+      "en": "regular",
+      "es": "regular",
+      "nl": "regelmatig"
+    },
+    "base": "regelmäßig"
   },
   "regeln": {
     "meaning": {
@@ -4637,6 +8887,24 @@
     },
     "base": "die Reihe"
   },
+  "reisepass": {
+    "meaning": {
+      "zh-TW": "護照",
+      "en": "passport",
+      "es": "pasaporte",
+      "nl": "paspoort"
+    },
+    "base": "der Reisepass"
+  },
+  "relevanten": {
+    "meaning": {
+      "zh-TW": "相關的",
+      "en": "relevant",
+      "es": "relevantes",
+      "nl": "relevante"
+    },
+    "base": "relevant"
+  },
   "renne": {
     "meaning": {
       "zh-TW": "奔跑、快跑（第一人稱單數）",
@@ -4645,6 +8913,33 @@
       "nl": "ren"
     },
     "base": "rennen"
+  },
+  "rennen": {
+    "meaning": {
+      "zh-TW": "競賽；賽跑",
+      "en": "race",
+      "es": "carrera",
+      "nl": "race; wedstrijd"
+    },
+    "base": "das Rennen"
+  },
+  "renten": {
+    "meaning": {
+      "zh-TW": "退休金（在此指退休金保險）",
+      "en": "pension (pension insurance)",
+      "es": "pensiones (seguro de pensiones)",
+      "nl": "pensioen (pensioenverzekering)"
+    },
+    "base": "die Rente"
+  },
+  "reserviert": {
+    "meaning": {
+      "zh-TW": "已預訂",
+      "en": "reserved; booked",
+      "es": "reservado",
+      "nl": "gereserveerd"
+    },
+    "base": "reservieren"
   },
   "respekt": {
     "meaning": {
@@ -4664,6 +8959,15 @@
     },
     "base": "das Restaurant"
   },
+  "restmüll": {
+    "meaning": {
+      "zh-TW": "一般垃圾（不可回收垃圾）",
+      "en": "residual waste; general trash",
+      "es": "basura residual; resto",
+      "nl": "restafval"
+    },
+    "base": "der Restmüll"
+  },
   "rezept": {
     "meaning": {
       "zh-TW": "醫師處方箋",
@@ -4681,6 +8985,24 @@
       "nl": "echt, goed"
     }
   },
+  "richtiges": {
+    "meaning": {
+      "zh-TW": "真正的；名副其實的",
+      "en": "real; proper",
+      "es": "verdadero; auténtico",
+      "nl": "echt"
+    },
+    "base": "richtig"
+  },
+  "richtung": {
+    "meaning": {
+      "zh-TW": "方向；往……方向",
+      "en": "direction; towards",
+      "es": "dirección; hacia",
+      "nl": "richting"
+    },
+    "base": "die Richtung"
+  },
   "riecht": {
     "meaning": {
       "zh-TW": "聞起來有……味道",
@@ -4689,6 +9011,24 @@
       "nl": "ruikt"
     },
     "base": "riechen"
+  },
+  "riesige": {
+    "meaning": {
+      "zh-TW": "巨大的；非常大的",
+      "en": "huge; enormous",
+      "es": "enorme",
+      "nl": "enorme"
+    },
+    "base": "riesig"
+  },
+  "rolle": {
+    "meaning": {
+      "zh-TW": "角色；作用",
+      "en": "role",
+      "es": "papel; rol",
+      "nl": "rol"
+    },
+    "base": "die Rolle"
   },
   "rote": {
     "meaning": {
@@ -4708,12 +9048,48 @@
     },
     "base": "der Rucksack"
   },
+  "rufe": {
+    "meaning": {
+      "zh-TW": "打電話（與 an 連用）",
+      "en": "call (with an)",
+      "es": "llamo (con an)",
+      "nl": "bel op (met an)"
+    },
+    "base": "anrufen"
+  },
+  "ruft": {
+    "meaning": {
+      "zh-TW": "呼叫；打電話叫",
+      "en": "calls",
+      "es": "llama",
+      "nl": "belt; roept"
+    },
+    "base": "rufen"
+  },
+  "ruhe": {
+    "meaning": {
+      "zh-TW": "平靜；從容（in Ruhe: 好好地）",
+      "en": "calm; peace (in Ruhe: calmly)",
+      "es": "calma; tranquilidad",
+      "nl": "rust"
+    },
+    "base": "die Ruhe"
+  },
   "ruhezeit": {
     "meaning": {
       "zh-TW": "安靜時段、法定休息時間",
       "en": "quiet hours",
       "es": "horario de silencio",
       "nl": "rusttijd, stilte-uren"
+    },
+    "base": "die Ruhezeit"
+  },
+  "ruhezeiten": {
+    "meaning": {
+      "zh-TW": "安靜時段；休息時間",
+      "en": "quiet hours",
+      "es": "horarios de silencio",
+      "nl": "rusttijden"
     },
     "base": "die Ruhezeit"
   },
@@ -4724,6 +9100,24 @@
       "es": "tranquilamente, en calma",
       "nl": "rustig"
     }
+  },
+  "ruinieren": {
+    "meaning": {
+      "zh-TW": "毀掉；搞砸",
+      "en": "to ruin",
+      "es": "arruinar",
+      "nl": "verpesten; ruïneren"
+    },
+    "base": "ruinieren"
+  },
+  "rutscht": {
+    "meaning": {
+      "zh-TW": "滑落；掉入",
+      "en": "slips; drops into",
+      "es": "cae; pasa",
+      "nl": "glijdt; valt"
+    },
+    "base": "rutschen"
   },
   "rückmeldung": {
     "meaning": {
@@ -4743,6 +9137,15 @@
     },
     "base": "die Rückmeldung"
   },
+  "rückzahlung": {
+    "meaning": {
+      "zh-TW": "退款；退稅",
+      "en": "refund; repayment",
+      "es": "reembolso; devolución",
+      "nl": "terugbetaling"
+    },
+    "base": "die Rückzahlung"
+  },
   "s": {
     "meaning": {
       "zh-TW": "城市快鐵縮寫（S-Bahn 的 S）",
@@ -4752,6 +9155,24 @@
     },
     "base": "die S-Bahn"
   },
+  "sachbearbeiterin": {
+    "meaning": {
+      "zh-TW": "女承辦人員；辦事員",
+      "en": "female clerk; caseworker",
+      "es": "funcionaria; tramitadora",
+      "nl": "medewerkster; behandelaarster"
+    },
+    "base": "die Sachbearbeiterin"
+  },
+  "sachen": {
+    "meaning": {
+      "zh-TW": "東西；物品",
+      "en": "things; items",
+      "es": "cosas; artículos",
+      "nl": "spullen"
+    },
+    "base": "die Sache"
+  },
   "sachlich": {
     "meaning": {
       "zh-TW": "客觀地、就事論事地",
@@ -4759,6 +9180,42 @@
       "es": "objetivamente, de forma objetiva",
       "nl": "zakelijk, objectief"
     }
+  },
+  "sack": {
+    "meaning": {
+      "zh-TW": "袋子（Gelber Sack: 黃色回收袋）",
+      "en": "bag; sack",
+      "es": "bolsa; saco",
+      "nl": "zak"
+    },
+    "base": "der Sack"
+  },
+  "sag": {
+    "meaning": {
+      "zh-TW": "告訴；通知（命令式）",
+      "en": "tell; let know (imperative)",
+      "es": "avisa; di (imperativo)",
+      "nl": "zeg; laat weten (gebiedende wijs)"
+    },
+    "base": "sagen"
+  },
+  "sage": {
+    "meaning": {
+      "zh-TW": "說",
+      "en": "say",
+      "es": "digo",
+      "nl": "zeg"
+    },
+    "base": "sagen"
+  },
+  "sagen": {
+    "meaning": {
+      "zh-TW": "說",
+      "en": "to say",
+      "es": "decir",
+      "nl": "zeggen"
+    },
+    "base": "sagen"
   },
   "sagt": {
     "meaning": {
@@ -4787,6 +9244,24 @@
     },
     "base": "der Samstagmorgen"
   },
+  "samstagvormittag": {
+    "meaning": {
+      "zh-TW": "星期六上午",
+      "en": "Saturday morning",
+      "es": "sábado por la mañana",
+      "nl": "zaterdagochtend"
+    },
+    "base": "der Samstagvormittag"
+  },
+  "sauberen": {
+    "meaning": {
+      "zh-TW": "乾淨的",
+      "en": "clean",
+      "es": "limpios",
+      "nl": "schone"
+    },
+    "base": "sauber"
+  },
   "saugen": {
     "meaning": {
       "zh-TW": "吸塵、用吸塵器打掃",
@@ -4794,6 +9269,24 @@
       "es": "pasar la aspiradora",
       "nl": "stofzuigen"
     }
+  },
+  "saßen": {
+    "meaning": {
+      "zh-TW": "坐著（過去式）",
+      "en": "sat; were sitting",
+      "es": "estaban sentados",
+      "nl": "zaten"
+    },
+    "base": "sitzen"
+  },
+  "scannt": {
+    "meaning": {
+      "zh-TW": "掃描",
+      "en": "scans",
+      "es": "escanea",
+      "nl": "scant"
+    },
+    "base": "scannen"
   },
   "schafft": {
     "meaning": {
@@ -4803,6 +9296,15 @@
       "nl": "schept, creëert"
     },
     "base": "schaffen"
+  },
+  "schallplatten": {
+    "meaning": {
+      "zh-TW": "黑膠唱片",
+      "en": "vinyl records",
+      "es": "discos de vinilo",
+      "nl": "grammofoonplaten; lp's"
+    },
+    "base": "die Schallplatte"
   },
   "schaue": {
     "meaning": {
@@ -4858,6 +9360,15 @@
     },
     "base": "das Schild"
   },
+  "schimmel": {
+    "meaning": {
+      "zh-TW": "黴菌；發霉",
+      "en": "mold; mildew",
+      "es": "moho",
+      "nl": "schimmel"
+    },
+    "base": "der Schimmel"
+  },
   "schlange": {
     "meaning": {
       "zh-TW": "排隊人龍、隊伍",
@@ -4874,6 +9385,41 @@
       "es": "mal",
       "nl": "slecht"
     }
+  },
+  "schließen": {
+    "meaning": {
+      "zh-TW": "結交（友誼）；締結",
+      "en": "to make (friends); to close",
+      "es": "hacer (amistades); cerrar",
+      "nl": "sluiten"
+    },
+    "base": "schließen"
+  },
+  "schließlich": {
+    "meaning": {
+      "zh-TW": "最終；最後",
+      "en": "finally; eventually",
+      "es": "finalmente; al final",
+      "nl": "uiteindelijk"
+    }
+  },
+  "schlimm": {
+    "meaning": {
+      "zh-TW": "糟糕的；嚴重的",
+      "en": "bad; serious",
+      "es": "malo; grave",
+      "nl": "erg"
+    },
+    "base": "schlimm"
+  },
+  "schloss": {
+    "meaning": {
+      "zh-TW": "加入了（與 an 連用）",
+      "en": "joined (with an)",
+      "es": "me uní (con an)",
+      "nl": "sloot me aan (met an)"
+    },
+    "base": "sich anschließen"
   },
   "schluss": {
     "meaning": {
@@ -4936,6 +9482,24 @@
       "nl": "al"
     }
   },
+  "schreibe": {
+    "meaning": {
+      "zh-TW": "寫訊息；寫信",
+      "en": "write; message",
+      "es": "escribo",
+      "nl": "schrijf"
+    },
+    "base": "schreiben"
+  },
+  "schreibt": {
+    "meaning": {
+      "zh-TW": "開病假單（與 krank 連用）；寫",
+      "en": "signs off sick (with krank); writes",
+      "es": "da la baja médica (con krank); escribe",
+      "nl": "schrijft ziek (met krank); schrijft"
+    },
+    "base": "krankschreiben"
+  },
   "schrieb": {
     "meaning": {
       "zh-TW": "寫（過去式）",
@@ -4961,6 +9525,42 @@
       "nl": "stap (Schritt für Schritt: stap voor stap)"
     },
     "base": "der Schritt"
+  },
+  "schwarze": {
+    "meaning": {
+      "zh-TW": "黑色的",
+      "en": "black",
+      "es": "negra",
+      "nl": "zwarte"
+    },
+    "base": "schwarz"
+  },
+  "schwarzen": {
+    "meaning": {
+      "zh-TW": "黑色的",
+      "en": "black",
+      "es": "negro",
+      "nl": "zwarte"
+    },
+    "base": "schwarz"
+  },
+  "schwarzes": {
+    "meaning": {
+      "zh-TW": "黑色的（schwarzes Brett: 布告欄）",
+      "en": "black (schwarzes Brett: bulletin board)",
+      "es": "negro (tablón de anuncios)",
+      "nl": "zwart (prikbord)"
+    },
+    "base": "schwarz"
+  },
+  "schwarzfährt": {
+    "meaning": {
+      "zh-TW": "逃票搭車",
+      "en": "rides without a ticket; dodges the fare",
+      "es": "viaja sin billete",
+      "nl": "zwartrijdt"
+    },
+    "base": "schwarzfahren"
   },
   "schwierig": {
     "meaning": {
@@ -4996,12 +9596,30 @@
       "nl": "fijn, mooi"
     }
   },
+  "schöne": {
+    "meaning": {
+      "zh-TW": "美好的；愉快的",
+      "en": "nice; wonderful",
+      "es": "bonito; agradable",
+      "nl": "mooie; fijne"
+    },
+    "base": "schön"
+  },
   "schönen": {
     "meaning": {
       "zh-TW": "愉快的、美好的",
       "en": "nice, pleasant",
       "es": "buen, feliz",
       "nl": "fijne, prettige"
+    },
+    "base": "schön"
+  },
+  "schönes": {
+    "meaning": {
+      "zh-TW": "美好的；愉快的",
+      "en": "nice; pleasant",
+      "es": "buen; feliz",
+      "nl": "fijn; mooi"
     },
     "base": "schön"
   },
@@ -5065,6 +9683,14 @@
       "nl": "zestig"
     }
   },
+  "secondhand": {
+    "meaning": {
+      "zh-TW": "二手的",
+      "en": "secondhand",
+      "es": "de segunda mano",
+      "nl": "tweedehands"
+    }
+  },
   "sehe": {
     "meaning": {
       "zh-TW": "看到、看見（第一人稱單數）",
@@ -5124,6 +9750,22 @@
       "nl": "sinds"
     }
   },
+  "selbst": {
+    "meaning": {
+      "zh-TW": "親自；自己",
+      "en": "oneself; by oneself",
+      "es": "uno mismo; por sí mismo",
+      "nl": "zelf"
+    }
+  },
+  "selten": {
+    "meaning": {
+      "zh-TW": "很少；罕見地",
+      "en": "rarely; seldom",
+      "es": "rara vez",
+      "nl": "zelden"
+    }
+  },
   "sensibles": {
     "meaning": {
       "zh-TW": "敏感的",
@@ -5133,6 +9775,33 @@
     },
     "base": "sensibel"
   },
+  "service": {
+    "meaning": {
+      "zh-TW": "外場服務人員；服務",
+      "en": "service; waitstaff",
+      "es": "servicio; personal de sala",
+      "nl": "bediening; service"
+    },
+    "base": "der Service"
+  },
+  "servieren": {
+    "meaning": {
+      "zh-TW": "端上；提供餐點",
+      "en": "to serve",
+      "es": "servir",
+      "nl": "serveren"
+    },
+    "base": "servieren"
+  },
+  "shampoo": {
+    "meaning": {
+      "zh-TW": "洗髮精",
+      "en": "shampoo",
+      "es": "champú",
+      "nl": "shampoo"
+    },
+    "base": "das Shampoo"
+  },
   "sich": {
     "meaning": {
       "zh-TW": "自己、彼此（反身代名詞）",
@@ -5140,6 +9809,15 @@
       "es": "se, sí mismo",
       "nl": "zich, elkaar"
     }
+  },
+  "sicher": {
+    "meaning": {
+      "zh-TW": "確實地；安全地",
+      "en": "safely; reliably",
+      "es": "de forma segura",
+      "nl": "veilig; zeker"
+    },
+    "base": "sicher"
   },
   "sie": {
     "meaning": {
@@ -5175,6 +9853,24 @@
     },
     "base": "sein"
   },
+  "sinkt": {
+    "meaning": {
+      "zh-TW": "下降；減少",
+      "en": "drops; decreases",
+      "es": "baja; disminuye",
+      "nl": "daalt"
+    },
+    "base": "sinken"
+  },
+  "sitzen": {
+    "meaning": {
+      "zh-TW": "坐著",
+      "en": "to sit",
+      "es": "sentarse; estar sentados",
+      "nl": "zitten"
+    },
+    "base": "sitzen"
+  },
   "so": {
     "meaning": {
       "zh-TW": "如此、那麼",
@@ -5183,12 +9879,36 @@
       "nl": "zo"
     }
   },
+  "sobald": {
+    "meaning": {
+      "zh-TW": "一……就……",
+      "en": "as soon as",
+      "es": "en cuanto; tan pronto como",
+      "nl": "zodra"
+    }
+  },
   "sofort": {
     "meaning": {
       "zh-TW": "立刻、馬上",
       "en": "immediately, right away",
       "es": "de inmediato, enseguida",
       "nl": "meteen, direct"
+    }
+  },
+  "sogar": {
+    "meaning": {
+      "zh-TW": "甚至",
+      "en": "even",
+      "es": "incluso",
+      "nl": "zelfs"
+    }
+  },
+  "solange": {
+    "meaning": {
+      "zh-TW": "只要；在……期間",
+      "en": "as long as",
+      "es": "mientras",
+      "nl": "zolang"
     }
   },
   "sollte": {
@@ -5200,6 +9920,24 @@
     },
     "base": "sollen"
   },
+  "sommer": {
+    "meaning": {
+      "zh-TW": "夏天；夏季",
+      "en": "summer",
+      "es": "verano",
+      "nl": "zomer"
+    },
+    "base": "der Sommer"
+  },
+  "sommerfest": {
+    "meaning": {
+      "zh-TW": "夏日慶典；夏季派對",
+      "en": "summer festival; summer party",
+      "es": "fiesta de verano",
+      "nl": "zomerfeest"
+    },
+    "base": "das Sommerfest"
+  },
   "sondern": {
     "meaning": {
       "zh-TW": "而是",
@@ -5207,6 +9945,24 @@
       "es": "sino",
       "nl": "maar (juist)"
     }
+  },
+  "sonn": {
+    "meaning": {
+      "zh-TW": "星期日（Sonn- und Feiertage 的前綴）",
+      "en": "Sun(day)- (in Sundays and holidays)",
+      "es": "domin(gos) (en domingos y festivos)",
+      "nl": "zon(dag)- (in zon- en feestdagen)"
+    },
+    "base": "der Sonntag"
+  },
+  "sonnigen": {
+    "meaning": {
+      "zh-TW": "晴朗的；陽光普照的",
+      "en": "sunny",
+      "es": "soleados",
+      "nl": "zonnige"
+    },
+    "base": "sonnig"
   },
   "sonntag": {
     "meaning": {
@@ -5243,6 +9999,85 @@
       "nl": "op zondagochtend"
     }
   },
+  "sonntagsruhe": {
+    "meaning": {
+      "zh-TW": "週日安息規定（商店歇業與安靜規範）",
+      "en": "Sunday rest (quiet day)",
+      "es": "descanso dominical",
+      "nl": "zondagsrust"
+    },
+    "base": "die Sonntagsruhe"
+  },
+  "sonst": {
+    "meaning": {
+      "zh-TW": "否則；不然",
+      "en": "otherwise",
+      "es": "de lo contrario; si no",
+      "nl": "anders"
+    }
+  },
+  "sorgfältig": {
+    "meaning": {
+      "zh-TW": "仔細地；妥善地",
+      "en": "carefully",
+      "es": "cuidadosamente",
+      "nl": "zorgvuldig"
+    },
+    "base": "sorgfältig"
+  },
+  "sowie": {
+    "meaning": {
+      "zh-TW": "以及",
+      "en": "as well as",
+      "es": "así como",
+      "nl": "evenals"
+    }
+  },
+  "sozialversicherung": {
+    "meaning": {
+      "zh-TW": "社會保險",
+      "en": "social security; social insurance",
+      "es": "seguridad social",
+      "nl": "sociale verzekering"
+    },
+    "base": "die Sozialversicherung"
+  },
+  "sozialversicherungspflichtige": {
+    "meaning": {
+      "zh-TW": "需繳納社會保險的",
+      "en": "subject to social security contributions",
+      "es": "sujeta a cotización a la seguridad social",
+      "nl": "verplicht sociaal verzekerde"
+    },
+    "base": "sozialversicherungspflichtig"
+  },
+  "spannend": {
+    "meaning": {
+      "zh-TW": "有趣的；引人入勝的",
+      "en": "exciting; fascinating",
+      "es": "interesante; fascinante",
+      "nl": "boeiend; spannend"
+    },
+    "base": "spannend"
+  },
+  "spazierengehen": {
+    "meaning": {
+      "zh-TW": "散步",
+      "en": "going for a walk",
+      "es": "pasear; dar un paseo",
+      "nl": "wandelen"
+    },
+    "base": "das Spazierengehen"
+  },
+  "speichert": {
+    "meaning": {
+      "zh-TW": "儲存",
+      "en": "stores; saves",
+      "es": "guarda; almacena",
+      "nl": "slaat op"
+    },
+    "base": "speichern"
+  },
   "speisekarte": {
     "meaning": {
       "zh-TW": "菜單",
@@ -5251,6 +10086,60 @@
       "nl": "menukaart"
     },
     "base": "die Speisekarte"
+  },
+  "spende": {
+    "meaning": {
+      "zh-TW": "捐贈",
+      "en": "donate",
+      "es": "dono",
+      "nl": "doneer"
+    },
+    "base": "spenden"
+  },
+  "spezielle": {
+    "meaning": {
+      "zh-TW": "專門的；特殊的",
+      "en": "special; specific",
+      "es": "especial; específica",
+      "nl": "speciale"
+    },
+    "base": "speziell"
+  },
+  "spielt": {
+    "meaning": {
+      "zh-TW": "扮演（角色）",
+      "en": "plays (a role)",
+      "es": "desempeña; juega",
+      "nl": "speelt"
+    },
+    "base": "spielen"
+  },
+  "sport": {
+    "meaning": {
+      "zh-TW": "運動（在此指運動社團前綴）",
+      "en": "sports",
+      "es": "deporte",
+      "nl": "sport"
+    },
+    "base": "der Sport"
+  },
+  "sporthalle": {
+    "meaning": {
+      "zh-TW": "體育館",
+      "en": "sports hall; gym",
+      "es": "polideportivo; gimnasio",
+      "nl": "sporthal"
+    },
+    "base": "die Sporthalle"
+  },
+  "sportverein": {
+    "meaning": {
+      "zh-TW": "運動社團；體育協會",
+      "en": "sports club",
+      "es": "club deportivo",
+      "nl": "sportvereniging"
+    },
+    "base": "der Sportverein"
   },
   "sprachen": {
     "meaning": {
@@ -5261,6 +10150,33 @@
     },
     "base": "sprechen"
   },
+  "sprachkurs": {
+    "meaning": {
+      "zh-TW": "語言課程",
+      "en": "language course",
+      "es": "curso de idiomas",
+      "nl": "taalcursus"
+    },
+    "base": "der Sprachkurs"
+  },
+  "sprachtandem": {
+    "meaning": {
+      "zh-TW": "語言交換",
+      "en": "language tandem; language exchange",
+      "es": "intercambio de idiomas",
+      "nl": "taaltandem; taaluitwisseling"
+    },
+    "base": "das Sprachtandem"
+  },
+  "spät": {
+    "meaning": {
+      "zh-TW": "晚；遲",
+      "en": "late",
+      "es": "tarde",
+      "nl": "laat"
+    },
+    "base": "spät"
+  },
   "später": {
     "meaning": {
       "zh-TW": "之後、以後",
@@ -5269,6 +10185,33 @@
       "nl": "later"
     },
     "base": "spät"
+  },
+  "späti": {
+    "meaning": {
+      "zh-TW": "深夜雜貨店（柏林等地的便利小店）",
+      "en": "late-night corner shop",
+      "es": "tienda de barrio nocturna",
+      "nl": "avondwinkel"
+    },
+    "base": "der Späti"
+  },
+  "spätschicht": {
+    "meaning": {
+      "zh-TW": "晚班",
+      "en": "late shift",
+      "es": "turno de tarde-noche",
+      "nl": "late dienst"
+    },
+    "base": "die Spätschicht"
+  },
+  "stadt": {
+    "meaning": {
+      "zh-TW": "市區；城市",
+      "en": "city; town",
+      "es": "ciudad",
+      "nl": "stad"
+    },
+    "base": "die Stadt"
   },
   "stammtisch": {
     "meaning": {
@@ -5279,6 +10222,15 @@
     },
     "base": "der Stammtisch"
   },
+  "stand": {
+    "meaning": {
+      "zh-TW": "攤位",
+      "en": "stall; booth",
+      "es": "puesto",
+      "nl": "kraam"
+    },
+    "base": "der Stand"
+  },
   "standardtexte": {
     "meaning": {
       "zh-TW": "制式罐頭訊息（複數）",
@@ -5287,6 +10239,15 @@
       "nl": "standaardteksten"
     },
     "base": "der Standardtext"
+  },
+  "starke": {
+    "meaning": {
+      "zh-TW": "嚴重的；劇烈的",
+      "en": "severe; strong",
+      "es": "fuerte; intenso",
+      "nl": "erge; hevige"
+    },
+    "base": "stark"
   },
   "starken": {
     "meaning": {
@@ -5314,6 +10275,32 @@
       "nl": "in plaats van"
     }
   },
+  "stattdessen": {
+    "meaning": {
+      "zh-TW": "取而代之；相反地",
+      "en": "instead",
+      "es": "en lugar de eso; en cambio",
+      "nl": "in plaats daarvan"
+    }
+  },
+  "staubsaugen": {
+    "meaning": {
+      "zh-TW": "用吸塵器吸地",
+      "en": "to vacuum",
+      "es": "pasar la aspiradora",
+      "nl": "stofzuigen"
+    },
+    "base": "staubsaugen"
+  },
+  "stecke": {
+    "meaning": {
+      "zh-TW": "放進；投入（與 hinein 連用）",
+      "en": "put in; insert (with hinein)",
+      "es": "introduzco; meto (con hinein)",
+      "nl": "stop erin (met hinein)"
+    },
+    "base": "hineinstecken"
+  },
   "stehen": {
     "meaning": {
       "zh-TW": "寫著、載明（合約中）；站立",
@@ -5321,6 +10308,15 @@
       "es": "figurar, constar; estar de pie",
       "nl": "staan, vermeld staan"
     }
+  },
+  "steht": {
+    "meaning": {
+      "zh-TW": "寫著；規定著",
+      "en": "says; is written",
+      "es": "pone; figura",
+      "nl": "staat"
+    },
+    "base": "stehen"
   },
   "steigen": {
     "meaning": {
@@ -5340,6 +10336,15 @@
     },
     "base": "die Stelle"
   },
+  "stellt": {
+    "meaning": {
+      "zh-TW": "診斷出；確認（與 fest 連用）",
+      "en": "diagnoses; determines (with fest)",
+      "es": "diagnostica; constata (con fest)",
+      "nl": "stelt vast (met fest)"
+    },
+    "base": "feststellen"
+  },
   "stellte": {
     "meaning": {
       "zh-TW": "介紹（stellte ... vor：自我介紹，過去式）",
@@ -5349,6 +10354,23 @@
     },
     "base": "vorstellen (stellen)"
   },
+  "stempel": {
+    "meaning": {
+      "zh-TW": "印章；戳記",
+      "en": "stamp",
+      "es": "sello",
+      "nl": "stempel"
+    },
+    "base": "der Stempel"
+  },
+  "stets": {
+    "meaning": {
+      "zh-TW": "總是；始終",
+      "en": "always",
+      "es": "siempre",
+      "nl": "steeds; altijd"
+    }
+  },
   "steuer": {
     "meaning": {
       "zh-TW": "稅務（Steuer-ID：稅務識別號）",
@@ -5357,6 +10379,51 @@
       "nl": "belasting (in Steuer-ID)"
     },
     "base": "die Steuer"
+  },
+  "steuerberater": {
+    "meaning": {
+      "zh-TW": "稅務顧問；報稅會計師",
+      "en": "tax advisor",
+      "es": "asesor fiscal",
+      "nl": "belastingadviseur"
+    },
+    "base": "der Steuerberater"
+  },
+  "steuerfrei": {
+    "meaning": {
+      "zh-TW": "免稅的",
+      "en": "tax-free",
+      "es": "libre de impuestos",
+      "nl": "belastingvrij"
+    },
+    "base": "steuerfrei"
+  },
+  "steuern": {
+    "meaning": {
+      "zh-TW": "稅金；稅款",
+      "en": "taxes",
+      "es": "impuestos",
+      "nl": "belastingen"
+    },
+    "base": "die Steuer"
+  },
+  "steuerrückerstattung": {
+    "meaning": {
+      "zh-TW": "退稅款",
+      "en": "tax refund",
+      "es": "devolución de impuestos",
+      "nl": "belastingteruggave"
+    },
+    "base": "die Steuerrückerstattung"
+  },
+  "stimmt": {
+    "meaning": {
+      "zh-TW": "不用找了（在 stimmt so 中）；對的",
+      "en": "keep the change (stimmt so); is right",
+      "es": "quédese con el cambio (stimmt so); está bien",
+      "nl": "laat maar zitten (stimmt so); klopt"
+    },
+    "base": "stimmen"
   },
   "stimmung": {
     "meaning": {
@@ -5376,6 +10443,33 @@
     },
     "base": "der Stock"
   },
+  "stofftasche": {
+    "meaning": {
+      "zh-TW": "帆布袋；布製購物袋",
+      "en": "cloth bag; tote bag",
+      "es": "bolsa de tela",
+      "nl": "stoffen tas"
+    },
+    "base": "die Stofftasche"
+  },
+  "stoßzulüften": {
+    "meaning": {
+      "zh-TW": "大開窗戶短時間通風",
+      "en": "to shock-ventilate (air out briefly with wide-open windows)",
+      "es": "ventilar a fondo brevemente",
+      "nl": "kort flink te luchten"
+    },
+    "base": "stoßlüften"
+  },
+  "strafe": {
+    "meaning": {
+      "zh-TW": "罰款；處罰",
+      "en": "fine; penalty",
+      "es": "multa",
+      "nl": "boete"
+    },
+    "base": "die Strafe"
+  },
   "straßenbahnen": {
     "meaning": {
       "zh-TW": "路面電車（複數）",
@@ -5384,6 +10478,24 @@
       "nl": "trams"
     },
     "base": "die Straßenbahn"
+  },
+  "straßencaf": {
+    "meaning": {
+      "zh-TW": "露天咖啡座；街邊咖啡館",
+      "en": "sidewalk café; street café",
+      "es": "cafetería con terraza",
+      "nl": "straatterras; straatcafé"
+    },
+    "base": "das Straßencafé"
+  },
+  "straßenmusik": {
+    "meaning": {
+      "zh-TW": "街頭音樂",
+      "en": "street music",
+      "es": "música callejera",
+      "nl": "straatmuziek"
+    },
+    "base": "die Straßenmusik"
   },
   "strecke": {
     "meaning": {
@@ -5394,6 +10506,15 @@
     },
     "base": "die Strecke"
   },
+  "streichen": {
+    "meaning": {
+      "zh-TW": "粉刷；油漆",
+      "en": "to paint (walls)",
+      "es": "pintar",
+      "nl": "schilderen; verven"
+    },
+    "base": "streichen"
+  },
   "streng": {
     "meaning": {
       "zh-TW": "嚴格地",
@@ -5401,6 +10522,15 @@
       "es": "estrictamente",
       "nl": "strikt, streng"
     }
+  },
+  "strich": {
+    "meaning": {
+      "zh-TW": "總歸（unter dem Strich: 總體來說）；線條",
+      "en": "bottom line (unter dem Strich: all in all)",
+      "es": "línea (en resumidas cuentas)",
+      "nl": "streep (onder de streep: al met al)"
+    },
+    "base": "der Strich"
   },
   "strom": {
     "meaning": {
@@ -5410,6 +10540,15 @@
       "nl": "stroom, elektriciteit"
     },
     "base": "der Strom"
+  },
+  "stufe": {
+    "meaning": {
+      "zh-TW": "檔位；刻度（暖氣）",
+      "en": "level; setting",
+      "es": "nivel; posición",
+      "nl": "stand"
+    },
+    "base": "die Stufe"
   },
   "stunde": {
     "meaning": {
@@ -5429,6 +10568,42 @@
     },
     "base": "die Stunde"
   },
+  "stundenlohn": {
+    "meaning": {
+      "zh-TW": "時薪",
+      "en": "hourly wage",
+      "es": "salario por hora",
+      "nl": "uurloon"
+    },
+    "base": "der Stundenlohn"
+  },
+  "städtischen": {
+    "meaning": {
+      "zh-TW": "市立的",
+      "en": "municipal; city-owned",
+      "es": "municipal",
+      "nl": "stedelijke; gemeentelijke"
+    },
+    "base": "städtisch"
+  },
+  "stände": {
+    "meaning": {
+      "zh-TW": "攤位（複數）",
+      "en": "stalls; booths",
+      "es": "puestos",
+      "nl": "kramen"
+    },
+    "base": "der Stand"
+  },
+  "stück": {
+    "meaning": {
+      "zh-TW": "一份；一塊",
+      "en": "piece; bit",
+      "es": "pedazo; parte",
+      "nl": "stukje"
+    },
+    "base": "das Stück"
+  },
   "suche": {
     "meaning": {
       "zh-TW": "尋找（第一人稱單數）",
@@ -5437,6 +10612,14 @@
       "nl": "zoek"
     },
     "base": "suchen"
+  },
+  "super": {
+    "meaning": {
+      "zh-TW": "超級；非常",
+      "en": "super; very",
+      "es": "súper; muy",
+      "nl": "super"
+    }
   },
   "supermarkt": {
     "meaning": {
@@ -5464,6 +10647,15 @@
       "nl": "sympathiek, aardig"
     }
   },
+  "tabellarischer": {
+    "meaning": {
+      "zh-TW": "表格式的（履歷）",
+      "en": "tabular (CV/resume)",
+      "es": "esquemático; en forma de tabla",
+      "nl": "overzichtelijk; in tabelvorm"
+    },
+    "base": "tabellarisch"
+  },
   "tag": {
     "meaning": {
       "zh-TW": "天、日（Guten Tag：你好）",
@@ -5481,6 +10673,33 @@
       "nl": "dagen"
     },
     "base": "der Tag"
+  },
+  "tagen": {
+    "meaning": {
+      "zh-TW": "好幾天；天（複數）",
+      "en": "days",
+      "es": "días",
+      "nl": "dagen"
+    },
+    "base": "der Tag"
+  },
+  "takt": {
+    "meaning": {
+      "zh-TW": "班距；發車間隔",
+      "en": "interval; frequency (transit)",
+      "es": "frecuencia; intervalo",
+      "nl": "frequentie; interval"
+    },
+    "base": "der Takt"
+  },
+  "tasche": {
+    "meaning": {
+      "zh-TW": "袋子；包包",
+      "en": "bag",
+      "es": "bolsa; bolso",
+      "nl": "tas"
+    },
+    "base": "die Tasche"
   },
   "tasse": {
     "meaning": {
@@ -5518,6 +10737,42 @@
     },
     "base": "der Tee"
   },
+  "teilen": {
+    "meaning": {
+      "zh-TW": "平分；分攤",
+      "en": "to split; to share",
+      "es": "dividir; repartir",
+      "nl": "delen"
+    },
+    "base": "teilen"
+  },
+  "teiljahresbeschäftigte": {
+    "meaning": {
+      "zh-TW": "非全年受僱者（僅工作部分年度的人）",
+      "en": "part-year employees",
+      "es": "trabajadores de año parcial",
+      "nl": "werknemers die een deel van het jaar werken"
+    },
+    "base": "der/die Teiljahresbeschäftigte"
+  },
+  "teilzeitstelle": {
+    "meaning": {
+      "zh-TW": "兼職職位；半職工作",
+      "en": "part-time position",
+      "es": "puesto a tiempo parcial",
+      "nl": "deeltijdbaan"
+    },
+    "base": "die Teilzeitstelle"
+  },
+  "temperatur": {
+    "meaning": {
+      "zh-TW": "體溫；溫度",
+      "en": "temperature",
+      "es": "temperatura",
+      "nl": "temperatuur"
+    },
+    "base": "die Temperatur"
+  },
   "termin": {
     "meaning": {
       "zh-TW": "預約、約定時間",
@@ -5526,6 +10781,15 @@
       "nl": "afspraak"
     },
     "base": "der Termin"
+  },
+  "teure": {
+    "meaning": {
+      "zh-TW": "昂貴的；稅負高的",
+      "en": "expensive; costly",
+      "es": "cara; costosa",
+      "nl": "dure"
+    },
+    "base": "teuer"
   },
   "teuren": {
     "meaning": {
@@ -5545,6 +10809,51 @@
     },
     "base": "das Thema"
   },
+  "ticket": {
+    "meaning": {
+      "zh-TW": "車票；票券",
+      "en": "ticket",
+      "es": "billete",
+      "nl": "ticket; kaartje"
+    },
+    "base": "das Ticket"
+  },
+  "tiefere": {
+    "meaning": {
+      "zh-TW": "更深厚的",
+      "en": "deeper",
+      "es": "más profundas",
+      "nl": "diepere"
+    },
+    "base": "tief"
+  },
+  "tipp": {
+    "meaning": {
+      "zh-TW": "建議；訣竅",
+      "en": "tip; advice",
+      "es": "consejo",
+      "nl": "tip"
+    },
+    "base": "der Tipp"
+  },
+  "tippt": {
+    "meaning": {
+      "zh-TW": "打字輸入（與 ein 連用）",
+      "en": "types in (with ein)",
+      "es": "teclea; introduce (con ein)",
+      "nl": "typt in (met ein)"
+    },
+    "base": "eintippen"
+  },
+  "tisch": {
+    "meaning": {
+      "zh-TW": "桌子",
+      "en": "table",
+      "es": "mesa",
+      "nl": "tafel"
+    },
+    "base": "der Tisch"
+  },
   "toll": {
     "meaning": {
       "zh-TW": "很棒的、極佳的",
@@ -5552,6 +10861,24 @@
       "es": "genial, estupendo",
       "nl": "geweldig, heerlijk"
     }
+  },
+  "ton": {
+    "meaning": {
+      "zh-TW": "提示音；聲音",
+      "en": "sound; tone; chime",
+      "es": "sonido; tono",
+      "nl": "toon; geluid"
+    },
+    "base": "der Ton"
+  },
+  "tonne": {
+    "meaning": {
+      "zh-TW": "大型垃圾桶",
+      "en": "bin; waste bin",
+      "es": "contenedor",
+      "nl": "bak; container"
+    },
+    "base": "die Tonne"
   },
   "total": {
     "meaning": {
@@ -5570,6 +10897,24 @@
     },
     "base": "traditionell"
   },
+  "trainierte": {
+    "meaning": {
+      "zh-TW": "練習；訓練（過去式）",
+      "en": "trained; practiced",
+      "es": "entrenaba",
+      "nl": "trainde"
+    },
+    "base": "trainieren"
+  },
+  "tram": {
+    "meaning": {
+      "zh-TW": "路面電車",
+      "en": "tram; streetcar",
+      "es": "tranvía",
+      "nl": "tram"
+    },
+    "base": "die Tram"
+  },
   "treffen": {
     "meaning": {
       "zh-TW": "見面、碰面",
@@ -5577,6 +10922,15 @@
       "es": "encontrarse, quedar",
       "nl": "afspreken, ontmoeten"
     }
+  },
+  "treffend": {
+    "meaning": {
+      "zh-TW": "貼切地；恰如其分地",
+      "en": "aptly; fittingly",
+      "es": "acertadamente",
+      "nl": "treffend"
+    },
+    "base": "treffend"
   },
   "treppe": {
     "meaning": {
@@ -5587,12 +10941,39 @@
     },
     "base": "die Treppe"
   },
+  "treppenhaus": {
+    "meaning": {
+      "zh-TW": "樓梯間",
+      "en": "stairwell; staircase",
+      "es": "escalera (del edificio)",
+      "nl": "trappenhuis"
+    },
+    "base": "das Treppenhaus"
+  },
+  "trete": {
+    "meaning": {
+      "zh-TW": "走進（與 ein 連用）",
+      "en": "step in; enter (with ein)",
+      "es": "entro (con ein)",
+      "nl": "treed binnen (met ein)"
+    },
+    "base": "eintreten"
+  },
   "trinke": {
     "meaning": {
       "zh-TW": "喝（第一人稱單數）",
       "en": "drink (1st sg.)",
       "es": "bebo, tomo",
       "nl": "drink"
+    },
+    "base": "trinken"
+  },
+  "trinken": {
+    "meaning": {
+      "zh-TW": "喝；飲用",
+      "en": "to drink",
+      "es": "beber",
+      "nl": "drinken"
     },
     "base": "trinken"
   },
@@ -5605,6 +10986,33 @@
     },
     "base": "das Trinkgeld"
   },
+  "trinkgeldkasse": {
+    "meaning": {
+      "zh-TW": "小費箱；共同小費池",
+      "en": "tip jar; tip pool",
+      "es": "bote de propinas",
+      "nl": "fooienpot"
+    },
+    "base": "die Trinkgeldkasse"
+  },
+  "trinkgeldkultur": {
+    "meaning": {
+      "zh-TW": "小費文化",
+      "en": "tipping culture",
+      "es": "cultura de las propinas",
+      "nl": "fooiencultuur"
+    },
+    "base": "die Trinkgeldkultur"
+  },
+  "tropft": {
+    "meaning": {
+      "zh-TW": "滴水；漏水",
+      "en": "is dripping; leaks",
+      "es": "gotea",
+      "nl": "drupt; lekt"
+    },
+    "base": "tropfen"
+  },
   "trotz": {
     "meaning": {
       "zh-TW": "儘管、雖然有",
@@ -5612,6 +11020,24 @@
       "es": "a pesar de",
       "nl": "ondanks"
     }
+  },
+  "trubel": {
+    "meaning": {
+      "zh-TW": "喧囂；忙碌混亂",
+      "en": "hustle and bustle; commotion",
+      "es": "bullicio; ajetreo",
+      "nl": "drukte; rumoer"
+    },
+    "base": "der Trubel"
+  },
+  "trägt": {
+    "meaning": {
+      "zh-TW": "穿著",
+      "en": "wears",
+      "es": "lleva; viste",
+      "nl": "draagt"
+    },
+    "base": "tragen"
   },
   "tschüss": {
     "meaning": {
@@ -5630,6 +11056,24 @@
     },
     "base": "typisch"
   },
+  "täglich": {
+    "meaning": {
+      "zh-TW": "每天；每日",
+      "en": "daily; every day",
+      "es": "diariamente; al día",
+      "nl": "dagelijks"
+    },
+    "base": "täglich"
+  },
+  "täglichen": {
+    "meaning": {
+      "zh-TW": "每天的；日常的",
+      "en": "daily",
+      "es": "diario",
+      "nl": "dagelijkse"
+    },
+    "base": "täglich"
+  },
   "tür": {
     "meaning": {
       "zh-TW": "門",
@@ -5638,6 +11082,15 @@
       "nl": "deur"
     },
     "base": "die Tür"
+  },
+  "u": {
+    "meaning": {
+      "zh-TW": "地鐵（U-Bahn 的前綴）",
+      "en": "underground; subway (prefix in U-Bahn)",
+      "es": "metro (prefijo en U-Bahn)",
+      "nl": "metro (voorvoegsel in U-Bahn)"
+    },
+    "base": "die U-Bahn"
   },
   "uhr": {
     "meaning": {
@@ -5655,6 +11108,24 @@
       "es": "a (la hora); para; prefijo separable (umsteigen)",
       "nl": "om (tijd); om te; scheidbaar voorvoegsel (umsteigen)"
     }
+  },
+  "umgangsdeutsch": {
+    "meaning": {
+      "zh-TW": "口語德語；日常德語",
+      "en": "colloquial German",
+      "es": "alemán coloquial",
+      "nl": "spreektaal-Duits"
+    },
+    "base": "das Umgangsdeutsch"
+  },
+  "umland": {
+    "meaning": {
+      "zh-TW": "郊區；周邊地區",
+      "en": "surrounding countryside; outskirts",
+      "es": "alrededores",
+      "nl": "omgeving; ommeland"
+    },
+    "base": "das Umland"
   },
   "umschweife": {
     "meaning": {
@@ -5706,6 +11177,15 @@
       "nl": "en"
     }
   },
+  "unerwartet": {
+    "meaning": {
+      "zh-TW": "出乎意料地；意外地",
+      "en": "unexpectedly",
+      "es": "inesperadamente",
+      "nl": "onverwacht"
+    },
+    "base": "unerwartet"
+  },
   "ungeschriebenen": {
     "meaning": {
       "zh-TW": "不成文的",
@@ -5714,6 +11194,33 @@
       "nl": "ongeschreven"
     },
     "base": "ungeschrieben"
+  },
+  "unglaublich": {
+    "meaning": {
+      "zh-TW": "難以置信地；非常",
+      "en": "incredibly; unbelievably",
+      "es": "increíblemente",
+      "nl": "ongelooflijk"
+    },
+    "base": "unglaublich"
+  },
+  "ungünstige": {
+    "meaning": {
+      "zh-TW": "不利的；不划算的",
+      "en": "unfavorable",
+      "es": "desfavorable",
+      "nl": "ongunstige"
+    },
+    "base": "ungünstig"
+  },
+  "universität": {
+    "meaning": {
+      "zh-TW": "大學",
+      "en": "university",
+      "es": "universidad",
+      "nl": "universiteit"
+    },
+    "base": "die Universität"
   },
   "uns": {
     "meaning": {
@@ -5758,6 +11265,23 @@
       "nl": "onze"
     },
     "base": "unser"
+  },
+  "unter": {
+    "meaning": {
+      "zh-TW": "撥打（號碼）；在……之下",
+      "en": "at (a phone number); under",
+      "es": "al (número); bajo",
+      "nl": "op (een nummer); onder"
+    }
+  },
+  "unterlagen": {
+    "meaning": {
+      "zh-TW": "文件；資料",
+      "en": "documents; paperwork",
+      "es": "documentos; documentación",
+      "nl": "documenten; papieren"
+    },
+    "base": "die Unterlage"
   },
   "unternehmen": {
     "meaning": {
@@ -5804,6 +11328,24 @@
     },
     "base": "unterschreiben"
   },
+  "untersucht": {
+    "meaning": {
+      "zh-TW": "檢查；診查",
+      "en": "examines",
+      "es": "examina",
+      "nl": "onderzoekt"
+    },
+    "base": "untersuchen"
+  },
+  "unvergesslich": {
+    "meaning": {
+      "zh-TW": "難忘的",
+      "en": "unforgettable",
+      "es": "inolvidable",
+      "nl": "onvergetelijk"
+    },
+    "base": "unvergesslich"
+  },
   "ups": {
     "meaning": {
       "zh-TW": "新創公司（Start-ups 的一部分）",
@@ -5831,6 +11373,51 @@
     },
     "base": "vegan"
   },
+  "vegetarisches": {
+    "meaning": {
+      "zh-TW": "素食的",
+      "en": "vegetarian",
+      "es": "vegetariano",
+      "nl": "vegetarisch"
+    },
+    "base": "vegetarisch"
+  },
+  "verabredete": {
+    "meaning": {
+      "zh-TW": "相約；約見面（過去式）",
+      "en": "arranged to meet",
+      "es": "quedaba; concertaba citas",
+      "nl": "sprak af"
+    },
+    "base": "sich verabreden"
+  },
+  "verbessert": {
+    "meaning": {
+      "zh-TW": "提升；改善（過去分詞）",
+      "en": "improved",
+      "es": "mejorado",
+      "nl": "verbeterd"
+    },
+    "base": "verbessern"
+  },
+  "verbindung": {
+    "meaning": {
+      "zh-TW": "交通班次；轉乘路線",
+      "en": "connection; train service",
+      "es": "conexión; combinación",
+      "nl": "verbinding"
+    },
+    "base": "die Verbindung"
+  },
+  "verdienen": {
+    "meaning": {
+      "zh-TW": "賺取（錢）",
+      "en": "to earn",
+      "es": "ganar (dinero)",
+      "nl": "verdienen"
+    },
+    "base": "verdienen"
+  },
   "vereinbaren": {
     "meaning": {
       "zh-TW": "預約、商定（時間）",
@@ -5838,6 +11425,24 @@
       "es": "concertar, acordar (una cita)",
       "nl": "afspreken, maken (een afspraak)"
     }
+  },
+  "vereins": {
+    "meaning": {
+      "zh-TW": "社團的；協會的",
+      "en": "of the club",
+      "es": "del club; de la asociación",
+      "nl": "van de vereniging"
+    },
+    "base": "der Verein"
+  },
+  "vereinskultur": {
+    "meaning": {
+      "zh-TW": "社團文化；協會文化",
+      "en": "club culture",
+      "es": "cultura asociativa; cultura de clubes",
+      "nl": "verenigingsleven; verenigingscultuur"
+    },
+    "base": "die Vereinskultur"
   },
   "vergiss": {
     "meaning": {
@@ -5848,6 +11453,24 @@
     },
     "base": "vergessen"
   },
+  "verglich": {
+    "meaning": {
+      "zh-TW": "比喻；比較（過去式）",
+      "en": "compared",
+      "es": "comparó",
+      "nl": "vergeleek"
+    },
+    "base": "vergleichen"
+  },
+  "verkäufer": {
+    "meaning": {
+      "zh-TW": "賣家；店員",
+      "en": "seller; vendor",
+      "es": "vendedor",
+      "nl": "verkoper"
+    },
+    "base": "der Verkäufer"
+  },
   "verkäuferin": {
     "meaning": {
       "zh-TW": "女店員、女售貨員",
@@ -5856,6 +11479,15 @@
       "nl": "verkoopster"
     },
     "base": "die Verkäuferin"
+  },
+  "verlangen": {
+    "meaning": {
+      "zh-TW": "要求；索取",
+      "en": "to require; to demand",
+      "es": "exigir; pedir",
+      "nl": "eisen; vragen"
+    },
+    "base": "verlangen"
   },
   "verlängerung": {
     "meaning": {
@@ -5893,6 +11525,15 @@
     },
     "base": "die Vermieterin"
   },
+  "verpackungen": {
+    "meaning": {
+      "zh-TW": "包裝材料",
+      "en": "packaging; wrappers",
+      "es": "envases; embalajes",
+      "nl": "verpakkingen"
+    },
+    "base": "die Verpackung"
+  },
   "verpasst": {
     "meaning": {
       "zh-TW": "錯過（過去分詞）",
@@ -5901,6 +11542,33 @@
       "nl": "gemist"
     },
     "base": "verpassen"
+  },
+  "verschiedenen": {
+    "meaning": {
+      "zh-TW": "不同的；各式各樣的",
+      "en": "different; various",
+      "es": "diferentes; distintos",
+      "nl": "verschillende"
+    },
+    "base": "verschieden"
+  },
+  "verschoben": {
+    "meaning": {
+      "zh-TW": "延期；改期（過去分詞）",
+      "en": "postponed; rescheduled",
+      "es": "pospuesto; cambiado de fecha",
+      "nl": "verzet; uitgesteld"
+    },
+    "base": "sich verschieben"
+  },
+  "verschriebene": {
+    "meaning": {
+      "zh-TW": "醫師開立的；處方的",
+      "en": "prescribed",
+      "es": "recetados",
+      "nl": "voorgeschreven"
+    },
+    "base": "verschreiben"
   },
   "verspätung": {
     "meaning": {
@@ -5928,6 +11596,15 @@
     },
     "base": "verstehen"
   },
+  "vertrag": {
+    "meaning": {
+      "zh-TW": "合約；契約",
+      "en": "contract",
+      "es": "contrato",
+      "nl": "contract"
+    },
+    "base": "der Vertrag"
+  },
   "vertrauen": {
     "meaning": {
       "zh-TW": "信任、信賴",
@@ -5936,6 +11613,24 @@
       "nl": "vertrouwen"
     },
     "base": "das Vertrauen"
+  },
+  "verwandelte": {
+    "meaning": {
+      "zh-TW": "轉變成了（過去式）",
+      "en": "transformed; turned into",
+      "es": "se transformó; se convirtió",
+      "nl": "veranderde"
+    },
+    "base": "sich verwandeln"
+  },
+  "viel": {
+    "meaning": {
+      "zh-TW": "很多；非常重要",
+      "en": "a lot; much",
+      "es": "mucho",
+      "nl": "veel"
+    },
+    "base": "viel"
   },
   "viele": {
     "meaning": {
@@ -5955,6 +11650,14 @@
     },
     "base": "viel"
   },
+  "vier": {
+    "meaning": {
+      "zh-TW": "四",
+      "en": "four",
+      "es": "cuatro",
+      "nl": "vier"
+    }
+  },
   "vierzehn": {
     "meaning": {
       "zh-TW": "十四",
@@ -5962,6 +11665,15 @@
       "es": "catorce",
       "nl": "veertien"
     }
+  },
+  "viktualienmarkt": {
+    "meaning": {
+      "zh-TW": "慕尼黑穀物市場（知名露天美食市集）",
+      "en": "Viktualienmarkt (Munich food market)",
+      "es": "Viktualienmarkt (mercado de Múnich)",
+      "nl": "Viktualienmarkt (markt in München)"
+    },
+    "base": "der Viktualienmarkt"
   },
   "visum": {
     "meaning": {
@@ -5971,6 +11683,42 @@
       "nl": "visum"
     },
     "base": "das Visum"
+  },
+  "volle": {
+    "meaning": {
+      "zh-TW": "整整的；完整的",
+      "en": "full",
+      "es": "completos",
+      "nl": "volle"
+    },
+    "base": "voll"
+  },
+  "vollem": {
+    "meaning": {
+      "zh-TW": "客滿的；滿的",
+      "en": "full; crowded",
+      "es": "lleno",
+      "nl": "volle"
+    },
+    "base": "voll"
+  },
+  "voller": {
+    "meaning": {
+      "zh-TW": "裝滿……的；充滿……的",
+      "en": "full of",
+      "es": "llena de",
+      "nl": "vol met"
+    },
+    "base": "voller"
+  },
+  "volleyballgruppe": {
+    "meaning": {
+      "zh-TW": "排球小組；排球社團",
+      "en": "volleyball group",
+      "es": "grupo de voleibol",
+      "nl": "volleybalgroep"
+    },
+    "base": "die Volleyballgruppe"
   },
   "vollkornbrötchen": {
     "meaning": {
@@ -6014,6 +11762,15 @@
       "nl": "voor; scheidbaar voorvoegsel (vorstellen)"
     }
   },
+  "voraus": {
+    "meaning": {
+      "zh-TW": "預先（與 zahlen 連用為預繳）",
+      "en": "in advance (vorauszahlen: prepay)",
+      "es": "por adelantado",
+      "nl": "vooruit"
+    },
+    "base": "vorauszahlen"
+  },
   "vorbeiziehen": {
     "meaning": {
       "zh-TW": "掠過、從眼前飛馳而過",
@@ -6021,6 +11778,23 @@
       "es": "pasar de largo, desfilar",
       "nl": "voorbijtrekken, voorbijglijden"
     }
+  },
+  "vorher": {
+    "meaning": {
+      "zh-TW": "事先；之前",
+      "en": "beforehand; in advance",
+      "es": "antes; con antelación",
+      "nl": "van tevoren"
+    }
+  },
+  "vorschriften": {
+    "meaning": {
+      "zh-TW": "規定；規章",
+      "en": "regulations; rules",
+      "es": "normas; reglamentos",
+      "nl": "voorschriften; regels"
+    },
+    "base": "die Vorschrift"
   },
   "vorstellungsgespräch": {
     "meaning": {
@@ -6040,6 +11814,15 @@
     },
     "base": "das Vorstellungsgespräch"
   },
+  "vorübergehend": {
+    "meaning": {
+      "zh-TW": "暫時地；臨時地",
+      "en": "temporarily",
+      "es": "temporalmente",
+      "nl": "tijdelijk"
+    },
+    "base": "vorübergehend"
+  },
   "wahl": {
     "meaning": {
       "zh-TW": "選擇",
@@ -6057,6 +11840,33 @@
       "nl": "bos"
     },
     "base": "der Wald"
+  },
+  "wander": {
+    "meaning": {
+      "zh-TW": "健行（在此指健行社團前綴）",
+      "en": "hiking (prefix in hiking clubs)",
+      "es": "senderismo (prefijo)",
+      "nl": "wandel- (voorvoegsel)"
+    },
+    "base": "wandern"
+  },
+  "wandergruppe": {
+    "meaning": {
+      "zh-TW": "健行團；登山健行小組",
+      "en": "hiking group",
+      "es": "grupo de senderismo",
+      "nl": "wandelgroep"
+    },
+    "base": "die Wandergruppe"
+  },
+  "wandern": {
+    "meaning": {
+      "zh-TW": "進到；歸入（口語用法）",
+      "en": "to go into; to end up in",
+      "es": "ir a parar; acabar en",
+      "nl": "belanden; gaan"
+    },
+    "base": "wandern"
   },
   "wanderung": {
     "meaning": {
@@ -6093,6 +11903,15 @@
     },
     "base": "sein"
   },
+  "warentrenner": {
+    "meaning": {
+      "zh-TW": "收銀台商品分隔棒",
+      "en": "checkout divider bar",
+      "es": "separador de compra",
+      "nl": "beurtbalkje"
+    },
+    "base": "der Warentrenner"
+  },
   "warme": {
     "meaning": {
       "zh-TW": "溫熱的、熱騰騰的",
@@ -6120,6 +11939,33 @@
     },
     "base": "die Warmmiete"
   },
+  "warnte": {
+    "meaning": {
+      "zh-TW": "提醒；警告（過去式）",
+      "en": "warned",
+      "es": "advirtió",
+      "nl": "waarschuwde"
+    },
+    "base": "warnen"
+  },
+  "warte": {
+    "meaning": {
+      "zh-TW": "等待",
+      "en": "wait",
+      "es": "espero",
+      "nl": "wacht"
+    },
+    "base": "warten"
+  },
+  "wartebereich": {
+    "meaning": {
+      "zh-TW": "候診區；等候區",
+      "en": "waiting area",
+      "es": "zona de espera",
+      "nl": "wachtruimte"
+    },
+    "base": "der Wartebereich"
+  },
   "warten": {
     "meaning": {
       "zh-TW": "等待",
@@ -6137,6 +11983,41 @@
     },
     "base": "warten"
   },
+  "wartezimmer": {
+    "meaning": {
+      "zh-TW": "候診室",
+      "en": "waiting room",
+      "es": "sala de espera",
+      "nl": "wachtkamer"
+    },
+    "base": "das Wartezimmer"
+  },
+  "was": {
+    "meaning": {
+      "zh-TW": "凡是……的東西；什麼",
+      "en": "what; whatever",
+      "es": "lo que; qué",
+      "nl": "wat"
+    }
+  },
+  "waschmaschine": {
+    "meaning": {
+      "zh-TW": "洗衣機",
+      "en": "washing machine",
+      "es": "lavadora",
+      "nl": "wasmachine"
+    },
+    "base": "die Waschmaschine"
+  },
+  "waschmittel": {
+    "meaning": {
+      "zh-TW": "洗衣精；洗衣粉",
+      "en": "laundry detergent",
+      "es": "detergente para ropa",
+      "nl": "wasmiddel"
+    },
+    "base": "das Waschmittel"
+  },
   "wechselgeld": {
     "meaning": {
       "zh-TW": "找零、零錢",
@@ -6146,6 +12027,32 @@
     },
     "base": "das Wechselgeld"
   },
+  "wechseln": {
+    "meaning": {
+      "zh-TW": "轉為；更換",
+      "en": "to switch; to change",
+      "es": "cambiar; pasar a",
+      "nl": "overstappen; wisselen"
+    },
+    "base": "wechseln"
+  },
+  "weder": {
+    "meaning": {
+      "zh-TW": "既不（與 noch 連用）",
+      "en": "neither (with noch)",
+      "es": "ni (con noch)",
+      "nl": "noch"
+    }
+  },
+  "wege": {
+    "meaning": {
+      "zh-TW": "路；各自的方向",
+      "en": "ways; paths",
+      "es": "caminos",
+      "nl": "wegen"
+    },
+    "base": "der Weg"
+  },
   "wegen": {
     "meaning": {
       "zh-TW": "因為、由於",
@@ -6154,6 +12061,15 @@
       "nl": "wegens, vanwege"
     }
   },
+  "weihnachtssaison": {
+    "meaning": {
+      "zh-TW": "聖誕旺季",
+      "en": "Christmas season",
+      "es": "temporada navideña",
+      "nl": "kerstseizoen"
+    },
+    "base": "die Weihnachtssaison"
+  },
   "weil": {
     "meaning": {
       "zh-TW": "因為（連接詞）",
@@ -6161,6 +12077,42 @@
       "es": "porque",
       "nl": "omdat"
     }
+  },
+  "weiter": {
+    "meaning": {
+      "zh-TW": "轉發出去（與 leite 連用為轉寄）",
+      "en": "on; forward (with leiten)",
+      "es": "adelante (con leiten: reenviar)",
+      "nl": "door (met leiten: doorsturen)"
+    },
+    "base": "weiterleiten"
+  },
+  "weitergeleitet": {
+    "meaning": {
+      "zh-TW": "已轉交；已轉寄（過去分詞）",
+      "en": "forwarded; passed on",
+      "es": "reenviado; remitido",
+      "nl": "doorgestuurd"
+    },
+    "base": "weiterleiten"
+  },
+  "weitgehend": {
+    "meaning": {
+      "zh-TW": "大幅度地；基本上",
+      "en": "largely; to a great extent",
+      "es": "en gran medida",
+      "nl": "grotendeels"
+    },
+    "base": "weitgehend"
+  },
+  "weiß": {
+    "meaning": {
+      "zh-TW": "白色的",
+      "en": "white",
+      "es": "blanco",
+      "nl": "wit"
+    },
+    "base": "weiß"
   },
   "wenig": {
     "meaning": {
@@ -6195,6 +12147,15 @@
       "nl": "wie"
     }
   },
+  "werbungskosten": {
+    "meaning": {
+      "zh-TW": "工作相關抵稅費用（德國報稅項目）",
+      "en": "work-related tax-deductible expenses",
+      "es": "gastos laborales deducibles",
+      "nl": "aftrekbare beroepskosten"
+    },
+    "base": "die Werbungskosten"
+  },
   "werden": {
     "meaning": {
       "zh-TW": "被（被動助動詞）；成為",
@@ -6202,6 +12163,15 @@
       "es": "ser (auxiliar pasivo); llegar a ser",
       "nl": "worden"
     }
+  },
+  "werfe": {
+    "meaning": {
+      "zh-TW": "丟進；放進",
+      "en": "throw; toss",
+      "es": "echo; tiro",
+      "nl": "gooi"
+    },
+    "base": "werfen"
   },
   "werktag": {
     "meaning": {
@@ -6211,6 +12181,22 @@
       "nl": "werkdag"
     },
     "base": "der Werktag"
+  },
+  "werktags": {
+    "meaning": {
+      "zh-TW": "在平日（週一至週六）",
+      "en": "on weekdays (Mon-Sat)",
+      "es": "en días laborables",
+      "nl": "op werkdagen"
+    }
+  },
+  "weshalb": {
+    "meaning": {
+      "zh-TW": "因此；所以",
+      "en": "which is why; therefore",
+      "es": "por lo cual; por eso",
+      "nl": "waardoor; daarom"
+    }
   },
   "wetter": {
     "meaning": {
@@ -6238,6 +12224,24 @@
       "nl": "belangrijk"
     }
   },
+  "wichtige": {
+    "meaning": {
+      "zh-TW": "重要的",
+      "en": "important",
+      "es": "importante",
+      "nl": "belangrijke"
+    },
+    "base": "wichtig"
+  },
+  "wichtigen": {
+    "meaning": {
+      "zh-TW": "重要的",
+      "en": "important",
+      "es": "importante",
+      "nl": "belangrijke"
+    },
+    "base": "wichtig"
+  },
   "wichtigsten": {
     "meaning": {
       "zh-TW": "最重要的",
@@ -6255,6 +12259,14 @@
       "nl": "hoe; zoals"
     }
   },
+  "wieder": {
+    "meaning": {
+      "zh-TW": "又；再次",
+      "en": "again",
+      "es": "otra vez; de nuevo",
+      "nl": "weer"
+    }
+  },
   "wiederholen": {
     "meaning": {
       "zh-TW": "重複、再說一遍",
@@ -6262,6 +12274,15 @@
       "es": "repetir",
       "nl": "herhalen"
     }
+  },
+  "wiese": {
+    "meaning": {
+      "zh-TW": "草地；草坪",
+      "en": "meadow; lawn",
+      "es": "prado; césped",
+      "nl": "grasveld; weide"
+    },
+    "base": "die Wiese"
   },
   "wilden": {
     "meaning": {
@@ -6280,6 +12301,24 @@
       "nl": "welkom"
     }
   },
+  "winter": {
+    "meaning": {
+      "zh-TW": "冬天；冬季",
+      "en": "winter",
+      "es": "invierno",
+      "nl": "winter"
+    },
+    "base": "der Winter"
+  },
+  "winterjacken": {
+    "meaning": {
+      "zh-TW": "冬季外套",
+      "en": "winter jackets",
+      "es": "chaquetas de invierno",
+      "nl": "winterjassen"
+    },
+    "base": "die Winterjacke"
+  },
   "wir": {
     "meaning": {
       "zh-TW": "我們",
@@ -6297,6 +12336,15 @@
     },
     "base": "werden"
   },
+  "wirf": {
+    "meaning": {
+      "zh-TW": "丟；扔（命令式）",
+      "en": "throw (imperative)",
+      "es": "tires; tira (imperativo)",
+      "nl": "gooi (gebiedende wijs)"
+    },
+    "base": "werfen"
+  },
   "wirkt": {
     "meaning": {
       "zh-TW": "顯得、給人……感覺",
@@ -6305,6 +12353,24 @@
       "nl": "komt over als, lijkt"
     },
     "base": "wirken"
+  },
+  "wirkten": {
+    "meaning": {
+      "zh-TW": "顯得；給人……感覺（過去式）",
+      "en": "seemed; appeared",
+      "es": "parecían",
+      "nl": "leken; kwamen over"
+    },
+    "base": "wirken"
+  },
+  "wirst": {
+    "meaning": {
+      "zh-TW": "將會；被（被動助動詞）",
+      "en": "are (passive); will",
+      "es": "eres (pasiva); serás",
+      "nl": "wordt"
+    },
+    "base": "werden"
   },
   "wissen": {
     "meaning": {
@@ -6330,6 +12396,14 @@
       "nl": "wifi"
     },
     "base": "das WLAN"
+  },
+  "wo": {
+    "meaning": {
+      "zh-TW": "在哪裡",
+      "en": "where",
+      "es": "dónde",
+      "nl": "waar"
+    }
   },
   "woche": {
     "meaning": {
@@ -6357,6 +12431,32 @@
       "nl": "weekend"
     },
     "base": "das Wochenende"
+  },
+  "wochenenden": {
+    "meaning": {
+      "zh-TW": "週末（複數）",
+      "en": "weekends",
+      "es": "fines de semana",
+      "nl": "weekenden"
+    },
+    "base": "das Wochenende"
+  },
+  "wochenendschichten": {
+    "meaning": {
+      "zh-TW": "週末班次",
+      "en": "weekend shifts",
+      "es": "turnos de fin de semana",
+      "nl": "weekenddiensten"
+    },
+    "base": "die Wochenendschicht"
+  },
+  "wodurch": {
+    "meaning": {
+      "zh-TW": "藉此；從而",
+      "en": "whereby; through which",
+      "es": "con lo cual; mediante lo cual",
+      "nl": "waardoor"
+    }
   },
   "wohne": {
     "meaning": {
@@ -6437,12 +12537,30 @@
       "nl": "Working (deel van Working-Holiday-Visum)"
     }
   },
+  "wraps": {
+    "meaning": {
+      "zh-TW": "捲餅",
+      "en": "wraps",
+      "es": "wraps; rollitos",
+      "nl": "wraps"
+    },
+    "base": "der Wrap"
+  },
   "wurde": {
     "meaning": {
       "zh-TW": "被（被動過去式）；成為",
       "en": "was (passive past); became",
       "es": "fue, fui (pasiva pasado)",
       "nl": "werd"
+    },
+    "base": "werden"
+  },
+  "wurden": {
+    "meaning": {
+      "zh-TW": "被（過去式被動助動詞）",
+      "en": "were (passive)",
+      "es": "fueron (pasiva)",
+      "nl": "werden"
     },
     "base": "werden"
   },
@@ -6454,6 +12572,33 @@
       "nl": "tijdens; terwijl"
     }
   },
+  "wände": {
+    "meaning": {
+      "zh-TW": "牆壁（複數）",
+      "en": "walls",
+      "es": "paredes",
+      "nl": "muren"
+    },
+    "base": "die Wand"
+  },
+  "wänden": {
+    "meaning": {
+      "zh-TW": "牆壁（複數與格）",
+      "en": "walls",
+      "es": "paredes",
+      "nl": "muren"
+    },
+    "base": "die Wand"
+  },
+  "wöchentlich": {
+    "meaning": {
+      "zh-TW": "每週地",
+      "en": "weekly",
+      "es": "semanalmente",
+      "nl": "wekelijks"
+    },
+    "base": "wöchentlich"
+  },
   "wünscht": {
     "meaning": {
       "zh-TW": "祝願、祝福（第三人稱單數）",
@@ -6463,6 +12608,15 @@
     },
     "base": "wünschen"
   },
+  "zahle": {
+    "meaning": {
+      "zh-TW": "支付；付錢",
+      "en": "pay",
+      "es": "pago",
+      "nl": "betaal"
+    },
+    "base": "zahlen"
+  },
   "zahlen": {
     "meaning": {
       "zh-TW": "付款、付錢",
@@ -6470,6 +12624,15 @@
       "es": "pagar",
       "nl": "betalen"
     }
+  },
+  "zahlt": {
+    "meaning": {
+      "zh-TW": "支付；付（押金）",
+      "en": "pays",
+      "es": "paga",
+      "nl": "betaalt"
+    },
+    "base": "zahlen"
   },
   "zehn": {
     "meaning": {
@@ -6488,6 +12651,15 @@
     },
     "base": "zeigen"
   },
+  "zeit": {
+    "meaning": {
+      "zh-TW": "時光；時間",
+      "en": "time",
+      "es": "tiempo",
+      "nl": "tijd"
+    },
+    "base": "die Zeit"
+  },
   "zeitkonto": {
     "meaning": {
       "zh-TW": "工時帳戶、加班補休帳戶",
@@ -6496,6 +12668,33 @@
       "nl": "urenrekening, tijd-voor-tijdrekening"
     },
     "base": "das Zeitkonto"
+  },
+  "zentrum": {
+    "meaning": {
+      "zh-TW": "市中心",
+      "en": "city center; downtown",
+      "es": "centro",
+      "nl": "centrum"
+    },
+    "base": "das Zentrum"
+  },
+  "zettel": {
+    "meaning": {
+      "zh-TW": "紙條；字條",
+      "en": "note; slip of paper",
+      "es": "nota; papel",
+      "nl": "briefje"
+    },
+    "base": "der Zettel"
+  },
+  "ziehe": {
+    "meaning": {
+      "zh-TW": "搬家（與 um 連用）",
+      "en": "move (with um)",
+      "es": "me mudo (con um)",
+      "nl": "verhuis (met um)"
+    },
+    "base": "umziehen"
   },
   "ziehen": {
     "meaning": {
@@ -6548,6 +12747,15 @@
       "nl": "eerst"
     }
   },
+  "zufrieden": {
+    "meaning": {
+      "zh-TW": "滿意地；開心地",
+      "en": "satisfied; content",
+      "es": "satisfecho; contento",
+      "nl": "tevreden"
+    },
+    "base": "zufrieden"
+  },
   "zug": {
     "meaning": {
       "zh-TW": "火車、列車",
@@ -6565,6 +12773,24 @@
       "nl": "conductrice"
     },
     "base": "die Zugbegleiterin"
+  },
+  "zugesagte": {
+    "meaning": {
+      "zh-TW": "約定好的；答應過的",
+      "en": "promised; agreed-upon",
+      "es": "acordados; prometidos",
+      "nl": "toegezegde; afgesproken"
+    },
+    "base": "zusagen"
+  },
+  "zuhause": {
+    "meaning": {
+      "zh-TW": "家；歸屬之地",
+      "en": "home",
+      "es": "hogar",
+      "nl": "thuis"
+    },
+    "base": "das Zuhause"
   },
   "zum": {
     "meaning": {
@@ -6625,12 +12851,38 @@
       "nl": "samen"
     }
   },
+  "zusätzlich": {
+    "meaning": {
+      "zh-TW": "此外；額外地",
+      "en": "additionally; in addition",
+      "es": "además; adicionalmente",
+      "nl": "bovendien; daarnaast"
+    },
+    "base": "zusätzlich"
+  },
+  "zuzahlung": {
+    "meaning": {
+      "zh-TW": "自付額；部分負擔（健保領藥費）",
+      "en": "co-payment",
+      "es": "copago",
+      "nl": "eigen bijdrage"
+    },
+    "base": "die Zuzahlung"
+  },
   "zwanzig": {
     "meaning": {
       "zh-TW": "二十",
       "en": "twenty",
       "es": "veinte",
       "nl": "twintig"
+    }
+  },
+  "zwar": {
+    "meaning": {
+      "zh-TW": "雖然；固然（常與 doch 呼應）",
+      "en": "admittedly; although (paired with doch)",
+      "es": "si bien; aunque",
+      "nl": "weliswaar"
     }
   },
   "zwei": {
@@ -6641,6 +12893,14 @@
       "nl": "twee"
     }
   },
+  "zweimal": {
+    "meaning": {
+      "zh-TW": "兩次",
+      "en": "twice",
+      "es": "dos veces",
+      "nl": "tweemaal; twee keer"
+    }
+  },
   "zweiten": {
     "meaning": {
       "zh-TW": "第二的、第二班",
@@ -6649,6 +12909,23 @@
       "nl": "tweede"
     },
     "base": "zweite"
+  },
+  "zweiundzwanzig": {
+    "meaning": {
+      "zh-TW": "二十二",
+      "en": "twenty-two",
+      "es": "veintidós",
+      "nl": "tweeëntwintig"
+    }
+  },
+  "zwingend": {
+    "meaning": {
+      "zh-TW": "強制地；必須地",
+      "en": "mandatorily; strictly required",
+      "es": "obligatoriamente",
+      "nl": "verplicht; dwingend"
+    },
+    "base": "zwingend"
   },
   "zwischen": {
     "meaning": {
@@ -6675,6 +12952,15 @@
       "nl": "twaalf"
     }
   },
+  "zählerstand": {
+    "meaning": {
+      "zh-TW": "電錶／水錶讀數",
+      "en": "meter reading",
+      "es": "lectura del contador",
+      "nl": "meterstand"
+    },
+    "base": "der Zählerstand"
+  },
   "zählerständen": {
     "meaning": {
       "zh-TW": "水電錶讀數（第三格複數）",
@@ -6683,6 +12969,24 @@
       "nl": "meterstanden"
     },
     "base": "der Zählerstand"
+  },
+  "zählt": {
+    "meaning": {
+      "zh-TW": "很重要；算數",
+      "en": "counts; matters",
+      "es": "cuenta; importa",
+      "nl": "telt"
+    },
+    "base": "zählen"
+  },
+  "ähnlich": {
+    "meaning": {
+      "zh-TW": "類似地；同樣地",
+      "en": "similarly",
+      "es": "de manera similar",
+      "nl": "vergelijkbaar; evenzo"
+    },
+    "base": "ähnlich"
   },
   "ärztliche": {
     "meaning": {
@@ -6711,6 +13015,15 @@
     },
     "base": "öffnen"
   },
+  "öffnete": {
+    "meaning": {
+      "zh-TW": "打開了（過去式）",
+      "en": "opened",
+      "es": "abrí",
+      "nl": "opende"
+    },
+    "base": "öffnen"
+  },
   "üben": {
     "meaning": {
       "zh-TW": "練習",
@@ -6726,6 +13039,41 @@
       "es": "a través de; sobre; más de",
       "nl": "via; over; meer dan"
     }
+  },
+  "überall": {
+    "meaning": {
+      "zh-TW": "到處；隨處",
+      "en": "everywhere",
+      "es": "en todas partes",
+      "nl": "overal"
+    }
+  },
+  "übernommen": {
+    "meaning": {
+      "zh-TW": "承擔；負擔（過去分詞）",
+      "en": "covered; taken over",
+      "es": "asumidos; cubiertos",
+      "nl": "overgenomen; gedekt"
+    },
+    "base": "übernehmen"
+  },
+  "überrascht": {
+    "meaning": {
+      "zh-TW": "驚訝的",
+      "en": "surprised",
+      "es": "sorprendido",
+      "nl": "verrast"
+    },
+    "base": "überraschen"
+  },
+  "übersichtliche": {
+    "meaning": {
+      "zh-TW": "一目了然的；清晰易懂的",
+      "en": "clear; user-friendly",
+      "es": "clara; intuitiva",
+      "nl": "overzichtelijke"
+    },
+    "base": "übersichtlich"
   },
   "überstunden": {
     "meaning": {
@@ -6744,6 +13092,24 @@
       "nl": "maak over (geld)"
     },
     "base": "überweisen"
+  },
+  "überwiesen": {
+    "meaning": {
+      "zh-TW": "匯款；轉帳（過去分詞）",
+      "en": "transferred (bank)",
+      "es": "transferido",
+      "nl": "overgemaakt"
+    },
+    "base": "überweisen"
+  },
+  "üblich": {
+    "meaning": {
+      "zh-TW": "常見的；慣例的",
+      "en": "usual; customary",
+      "es": "habitual; común",
+      "nl": "gebruikelijk"
+    },
+    "base": "üblich"
   },
   "übrigens": {
     "meaning": {

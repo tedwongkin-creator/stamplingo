@@ -279,6 +279,7 @@
       rerenderEverythingForLanguage();
     }
     const label = window.I18n.pick(course.targetName) || course.name;
+    if (window.Analytics) window.Analytics.track('course_switch', { course: course.id });
     showToast(window.I18n.t('switchCourseToast', { name: `${course.flag} ${label}` }));
   }
 
@@ -741,14 +742,26 @@
             ? `<h3 class="mission-title">${daily.icon} ${escapeHtml(daily.nativeTitle)}</h3>
                <p class="mission-sub">${escapeHtml(window.I18n.pick(daily.title))} · <span class="badge badge-level">${escapeHtml(
                  window.I18n.getLevelShort(daily.level)
+               )}</span> · <span class="mission-rd-prog">${escapeHtml(
+                 t('dailyReadingProgress', {
+                   done: window.Storage.getCompletedReadingCount(),
+                   total: (window.Storage.getActivePack().readingPassages || []).length,
+                 })
                )}</span></p>`
             : ''
         }
         <div class="mission-dots-row" aria-label="7-day check-in">${checkinDotsHtml}</div>
-        <div class="mission-footer">
+        <div class="mission-footer mission-footer-row">
           <button type="button" class="btn btn-primary btn-block" id="btn-today-reading" ${
             !daily ? 'disabled' : ''
           }>${escapeHtml(t('dailyReadingCta'))}</button>
+          ${
+            (window.Storage.getActivePack().readingPassages || []).length > 1
+              ? `<button type="button" class="btn btn-ghost btn-sm" id="btn-today-swap-reading" title="${escapeHtml(
+                  t('dailyReadingSwapBtn')
+                )}">🔀</button>`
+              : ''
+          }
         </div>
       </article>
 
@@ -786,10 +799,24 @@
     const rdBtn = document.getElementById('btn-today-reading');
     if (rdBtn && daily) {
       rdBtn.addEventListener('click', () => {
+        if (window.Analytics) {
+          window.Analytics.track('study_mode_start', { course: window.Storage.getActiveCourseId(), mode: 'daily_reading' });
+        }
         setView('reading');
         if (window.ReadingModule && window.ReadingModule.openPassage) {
           window.ReadingModule.openPassage(daily.id, 'read');
         }
+      });
+    }
+    const swapTodayBtn = document.getElementById('btn-today-swap-reading');
+    if (swapTodayBtn) {
+      swapTodayBtn.addEventListener('click', () => {
+        window.Storage.swapDailyReadingPassage();
+        if (window.Analytics) {
+          window.Analytics.track('daily_reading_swap', { course: window.Storage.getActiveCourseId() });
+        }
+        renderTodayHub();
+        showToast(t('dailyReadingSwappedToast'));
       });
     }
 
@@ -1223,6 +1250,9 @@
       poolIds: pool.map((w) => w.id),
       direction,
     };
+    if (window.Analytics) {
+      window.Analytics.track('study_mode_start', { course: window.Storage.getActiveCourseId(), mode });
+    }
     appState.resultsOpen = false;
     document.getElementById('results-modal').classList.remove('is-open');
 

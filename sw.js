@@ -1,10 +1,11 @@
-const CACHE_NAME = 'stamplingo-v13';
+const CACHE_NAME = 'stamplingo-v14';
 
 const APP_SHELL_ASSETS = [
   './',
   './styles.css',
   './manifest.json',
   './js/config.js',
+  './js/analytics.js',
   './data/emergency.js',
   './courses/registry.js',
   './courses/loader.js',

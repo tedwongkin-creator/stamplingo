@@ -5,7 +5,15 @@
     buyMeACoffeeUrl: '',
 
     // Optional: Cloudflare Web Analytics beacon token (100% free, zero-cookie privacy analytics)
+    // Get from Cloudflare Dashboard -> Workers & Pages -> stamplingo -> Web Analytics
     cloudflareAnalyticsToken: '',
+
+    // Optional: Umami Cloud (free 100k events/mo, privacy-friendly) for feature/course event analytics
+    umamiWebsiteId: '',
+    umamiScriptUrl: 'https://cloud.umami.is/script.js',
+
+    // Optional: Google Analytics 4 Measurement ID (e.g. 'G-XXXXXXXXXX')
+    ga4MeasurementId: '',
 
     // Set to true when packaging with Capacitor for Apple App Store (auto-hides external donation links per Apple Guideline 3.1.1)
     isNativeApp: false,

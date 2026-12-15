@@ -67,6 +67,7 @@ globalThis.document = {{
 }};
 
 load('{ROOT}/js/config.js');
+load('{ROOT}/js/analytics.js');
 load('{ROOT}/data/emergency.js');
 load('{ROOT}/courses/registry.js');
 load('{ROOT}/courses/loader.js');

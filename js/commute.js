@@ -128,6 +128,9 @@
     }
     cState.playing = true;
     cState.runSeq += 1;
+    if (window.Analytics) {
+      window.Analytics.track('commute_start', { course: window.Storage.getActiveCourseId(), source: cState.source });
+    }
     scheduleSleepTimer();
     runTrack(cState.runSeq);
   }

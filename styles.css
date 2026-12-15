@@ -7014,3 +7014,26 @@ body.is-dark .em-hotline-num {
     grid-template-columns: 1fr;
   }
 }
+
+.daily-reading-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.mission-footer-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.mission-footer-row .btn-block {
+  flex: 1;
+}
+
+.mission-rd-prog {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}

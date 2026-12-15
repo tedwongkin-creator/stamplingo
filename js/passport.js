@@ -288,6 +288,14 @@
         const cb = obState.onComplete;
         const pickedCourse = obState.courseId;
         const pickedPath = obState.startPath;
+        if (window.Analytics) {
+          window.Analytics.track('onboarding_complete', {
+            course: pickedCourse,
+            uiLang: obState.uiLang,
+            dailyGoal: obState.dailyGoal,
+            startPath: pickedPath,
+          });
+        }
         closeOnboarding(true);
         showToast(
           window.I18n.t('obIssuedToast', {
@@ -596,6 +604,10 @@
     const canvas = renderPassportCanvas();
     const t = window.I18n.t.bind(window.I18n);
     const filename = `stamplingo-passport-${window.Storage.getTodayKey()}.png`;
+    if (window.Analytics) {
+      const ov = window.Storage.getPassportOverview();
+      window.Analytics.track('passport_card_export', { totalStamps: ov.totalStamps, mode: tryShare ? 'share' : 'download' });
+    }
 
     if (tryShare && navigator.share && canvas.toBlob) {
       try {

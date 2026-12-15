@@ -20,6 +20,7 @@
     emState.category = 'all';
     emState.bigCard = null;
     emState.open = true;
+    if (window.Analytics) window.Analytics.track('emergency_open', { dest: emState.destId });
     render();
     const modal = document.getElementById('emergency-modal');
     if (modal) modal.classList.add('is-open');

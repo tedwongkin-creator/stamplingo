@@ -61,6 +61,7 @@
       phonicsProgress: {},
       readingProgress: {},
       dailyReadingDates: {}, // { 'YYYY-MM-DD': { passageId, bonusClaimed: true } }
+      dailyPick: null, // { date: 'YYYY-MM-DD', passageId: string }
       roleplayProgress: {}, // { [scenarioId]: { completed, bestScore, attempts } }
       examBadges: {},
       customWords: [],
@@ -211,6 +212,7 @@
           if (src.phonicsProgress && typeof src.phonicsProgress === 'object') dst.phonicsProgress = src.phonicsProgress;
           if (src.readingProgress && typeof src.readingProgress === 'object') dst.readingProgress = src.readingProgress;
           if (src.dailyReadingDates && typeof src.dailyReadingDates === 'object') dst.dailyReadingDates = src.dailyReadingDates;
+          if (src.dailyPick && typeof src.dailyPick === 'object') dst.dailyPick = src.dailyPick;
           if (src.roleplayProgress && typeof src.roleplayProgress === 'object') dst.roleplayProgress = src.roleplayProgress;
           if (src.examBadges && typeof src.examBadges === 'object') dst.examBadges = src.examBadges;
           if (Array.isArray(src.customWords)) dst.customWords = src.customWords;
@@ -838,9 +840,39 @@
     getDailyReadingPassage() {
       const passages = this.getActivePack().readingPassages || [];
       if (!passages.length) return null;
+      const b = ensureCourseBucket();
       const today = getTodayKey();
+      if (b.dailyPick && b.dailyPick.date === today && b.dailyPick.passageId) {
+        const pinned = passages.find((p) => p.id === b.dailyPick.passageId);
+        if (pinned) return pinned;
+      }
+      const unread = passages.filter((p) => {
+        const rp = b.readingProgress && b.readingProgress[p.id];
+        return !(rp && (rp.clozeDone || rp.quizDone));
+      });
+      const pool = unread.length ? unread : passages;
       const seed = Number(today.replace(/-/g, '')) + this.getActiveCourseId().charCodeAt(0) * 13;
-      return passages[seed % passages.length];
+      const chosen = pool[seed % pool.length];
+      b.dailyPick = { date: today, passageId: chosen.id };
+      saveState();
+      return chosen;
+    },
+
+    swapDailyReadingPassage() {
+      const passages = this.getActivePack().readingPassages || [];
+      if (passages.length <= 1) return passages[0] || null;
+      const b = ensureCourseBucket();
+      const current = this.getDailyReadingPassage();
+      const unread = passages.filter((p) => {
+        const rp = b.readingProgress && b.readingProgress[p.id];
+        return !(rp && (rp.clozeDone || rp.quizDone));
+      });
+      const pool = unread.length > 1 ? unread : passages;
+      const curIdx = current ? pool.findIndex((p) => p.id === current.id) : -1;
+      const next = pool[(curIdx + 1) % pool.length];
+      b.dailyPick = { date: getTodayKey(), passageId: next.id };
+      saveState();
+      return next;
     },
 
     isDailyReadingDoneToday() {

@@ -171,6 +171,8 @@
     const doneToday = window.Storage.isDailyReadingDoneToday();
     const checkins = window.Storage.getRecentReadingCheckins(7);
     const st = getPassageStats(daily);
+    const totalPassages = getPassages().length;
+    const completedPassages = window.Storage.getCompletedReadingCount();
 
     const calHtml = checkins
       .map(
@@ -191,6 +193,9 @@
             <span class="badge ${doneToday ? 'badge-mastered' : 'badge-qtype'}">
               ${escapeHtml(doneToday ? t('dailyReadingDone') : t('dailyReadingBonus'))}
             </span>
+            <span class="badge badge-pos">${escapeHtml(
+              t('dailyReadingProgress', { done: completedPassages, total: totalPassages })
+            )}</span>
           </div>
           <h2 class="daily-reading-title">${daily.icon} ${escapeHtml(daily.nativeTitle)} — ${escapeHtml(
       pickText(daily.title)
@@ -199,9 +204,18 @@
             <span class="badge badge-level">${escapeHtml(window.I18n.getLevelShort(daily.level))}</span>
             <span>⏱ ~${st.mins} min · ${st.words} words</span>
           </p>
-          <button type="button" class="btn btn-primary btn-sm" id="btn-open-daily-reading" data-open-passage="${escapeHtml(
-            daily.id
-          )}">${escapeHtml(t('dailyReadingCta'))}</button>
+          <div class="daily-reading-cta-row">
+            <button type="button" class="btn btn-primary btn-sm" id="btn-open-daily-reading" data-open-passage="${escapeHtml(
+              daily.id
+            )}">${escapeHtml(t('dailyReadingCta'))}</button>
+            ${
+              totalPassages > 1
+                ? `<button type="button" class="btn btn-hero-glass btn-sm" id="btn-swap-daily-reading">🔀 ${escapeHtml(
+                    t('dailyReadingSwapBtn')
+                  )}</button>`
+                : ''
+            }
+          </div>
         </div>
         <div class="daily-reading-cal">
           <div class="daily-cal-title">🗓️ ${escapeHtml(t('dailyReadingStreakTitle'))}</div>
@@ -313,6 +327,18 @@
     root.querySelectorAll('[data-open-passage]').forEach((btn) => {
       btn.addEventListener('click', () => openPassage(btn.dataset.openPassage, 'read'));
     });
+
+    const swapBtn = document.getElementById('btn-swap-daily-reading');
+    if (swapBtn) {
+      swapBtn.addEventListener('click', () => {
+        window.Storage.swapDailyReadingPassage();
+        if (window.Analytics) {
+          window.Analytics.track('daily_reading_swap', { course: window.Storage.getActiveCourseId() });
+        }
+        renderList();
+        showToastMsg(window.I18n.t('dailyReadingSwappedToast'));
+      });
+    }
   }
 
   function renderBreakdownCard(s, idx) {
