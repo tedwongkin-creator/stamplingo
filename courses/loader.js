@@ -53,6 +53,22 @@
     return false;
   }
 
+  function requestOfflineCache(courseId, files) {
+    try {
+      if (typeof navigator === 'undefined' || !('serviceWorker' in navigator)) return;
+      const urls = files.map((f) => (f.startsWith('./') ? f : `./${f}`));
+      if (navigator.serviceWorker.controller) {
+        navigator.serviceWorker.controller.postMessage({ type: 'CACHE_COURSE', courseId, urls });
+      } else if (navigator.serviceWorker.ready) {
+        navigator.serviceWorker.ready
+          .then((reg) => {
+            if (reg && reg.active) reg.active.postMessage({ type: 'CACHE_COURSE', courseId, urls });
+          })
+          .catch(() => {});
+      }
+    } catch (e) {}
+  }
+
   const CourseLoader = {
     isLoaded: isAlreadyLoaded,
 
@@ -60,17 +76,20 @@
       const cfg = window.CourseRegistry && window.CourseRegistry.get(courseId);
       if (!cfg) return Promise.resolve(false);
       const cid = cfg.id;
-      if (isAlreadyLoaded(cid)) return Promise.resolve(true);
-      if (inFlight.has(cid)) return inFlight.get(cid);
-
       const files = (cfg.modules || ['vocab.js', 'grammar.js', 'reading.js', 'roleplay.js', 'glossary.js']).map(
         (m) => `courses/${cid}/${m}`
       );
+      if (isAlreadyLoaded(cid)) {
+        requestOfflineCache(cid, files);
+        return Promise.resolve(true);
+      }
+      if (inFlight.has(cid)) return inFlight.get(cid);
 
       const promise = Promise.all(files.map((src) => loadScript(src)))
         .then(() => {
           loadedCourses.add(cid);
           inFlight.delete(cid);
+          requestOfflineCache(cid, files);
           return true;
         })
         .catch((err) => {

@@ -7037,3 +7037,46 @@ body.is-dark .em-hotline-num {
   font-weight: 700;
   color: var(--text-muted);
 }
+
+/* v2.6 Backup Reminder Dot, Banner & Settings Footer */
+.ctrl-settings {
+  position: relative;
+}
+
+.ctrl-settings.has-alert-dot::after {
+  content: '';
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--amber);
+  box-shadow: 0 0 0 2px var(--surface);
+}
+
+.backup-reminder-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 11px 13px;
+  border-radius: var(--radius-md);
+  background: var(--amber-soft);
+  border: 1px solid rgba(217, 145, 30, 0.42);
+  color: var(--text);
+  font-size: 0.82rem;
+  line-height: 1.45;
+  margin-bottom: 14px;
+}
+
+.settings-version-foot {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-light);
+}

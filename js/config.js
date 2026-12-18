@@ -1,5 +1,10 @@
 (function () {
   window.StampLingoConfig = {
+    appVersion: 'v2.6',
+
+    // Public issue tracker / feedback form URL for crowdsourced typo reports & feature ideas
+    feedbackUrl: 'https://github.com/tedwongkin-creator/stamplingo/issues/new',
+
     // Paste your Buy Me a Coffee URL here once created (e.g. 'https://buymeacoffee.com/yourhandle')
     // When empty, coffee buttons stay hidden so visitors never hit a placeholder link.
     buyMeACoffeeUrl: '',

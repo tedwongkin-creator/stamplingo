@@ -1,6 +1,8 @@
-const CACHE_NAME = 'stamplingo-v14';
+const CACHE_NAME = 'stamplingo-v15';
 
-const APP_SHELL_ASSETS = [
+// Lightweight Core App Shell (~700 KB) so first-time PWA install succeeds in <1s even on roaming mobile data.
+// Course packs (~1.3-1.5 MB each) are cached automatically on demand whenever the user selects a destination!
+const CORE_SHELL_ASSETS = [
   './',
   './styles.css',
   './manifest.json',
@@ -9,36 +11,6 @@ const APP_SHELL_ASSETS = [
   './data/emergency.js',
   './courses/registry.js',
   './courses/loader.js',
-  './courses/es/vocab.js',
-  './courses/es/grammar.js',
-  './courses/es/reading.js',
-  './courses/es/roleplay.js',
-  './courses/es/phonics.js',
-  './courses/es/glossary.js',
-  './courses/en/vocab.js',
-  './courses/en/grammar.js',
-  './courses/en/reading.js',
-  './courses/en/roleplay.js',
-  './courses/en/phonics.js',
-  './courses/en/glossary.js',
-  './courses/nl/vocab.js',
-  './courses/nl/grammar.js',
-  './courses/nl/reading.js',
-  './courses/nl/roleplay.js',
-  './courses/nl/phonics.js',
-  './courses/nl/glossary.js',
-  './courses/ja/vocab.js',
-  './courses/ja/grammar.js',
-  './courses/ja/reading.js',
-  './courses/ja/roleplay.js',
-  './courses/ja/phonics.js',
-  './courses/ja/glossary.js',
-  './courses/de/vocab.js',
-  './courses/de/grammar.js',
-  './courses/de/reading.js',
-  './courses/de/roleplay.js',
-  './courses/de/phonics.js',
-  './courses/de/glossary.js',
   './js/storage.js',
   './js/i18n.js',
   './js/audio.js',
@@ -61,7 +33,7 @@ self.addEventListener('install', (event) => {
   event.waitUntil(
     caches
       .open(CACHE_NAME)
-      .then((cache) => cache.addAll(APP_SHELL_ASSETS))
+      .then((cache) => cache.addAll(CORE_SHELL_ASSETS))
       .then(() => self.skipWaiting())
   );
 });
@@ -78,6 +50,38 @@ self.addEventListener('activate', (event) => {
         )
       )
       .then(() => self.clients.claim())
+  );
+});
+
+// On-demand per-course offline caching & instant update trigger
+self.addEventListener('message', (event) => {
+  const data = event.data;
+  if (!data) return;
+  if (data.type === 'SKIP_WAITING') {
+    self.skipWaiting();
+    return;
+  }
+  if (data.type !== 'CACHE_COURSE' || !Array.isArray(data.urls)) return;
+  event.waitUntil(
+    caches
+      .open(CACHE_NAME)
+      .then((cache) =>
+        Promise.all(
+          data.urls.map((u) =>
+            cache.match(u).then((hit) => {
+              if (hit) return;
+              return fetch(u)
+                .then((res) => {
+                  if (res && res.status === 200 && !res.redirected) {
+                    return cache.put(u, res.clone());
+                  }
+                })
+                .catch(() => {});
+            })
+          )
+        )
+      )
+      .catch(() => {})
   );
 });
 
@@ -108,6 +112,7 @@ self.addEventListener('fetch', (event) => {
       url.pathname.endsWith('/styles.css') ||
       url.pathname.includes('/js/') ||
       url.pathname.endsWith('/registry.js') ||
+      url.pathname.endsWith('/loader.js') ||
       url.pathname.endsWith('/manifest.json');
 
     if (isCoreShell) {
@@ -128,6 +133,7 @@ self.addEventListener('fetch', (event) => {
       return;
     }
 
+    // Course data packs & icons: stale-while-revalidate so loaded destinations open instantly & work offline
     event.respondWith(
       caches.match(req).then((cached) => {
         const networkFetch = fetch(req)

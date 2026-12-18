@@ -109,6 +109,7 @@
       speechRate: 0.8,
       muted: false,
       installTipDismissed: false,
+      lastBackupAt: 0,
       globalXp: 0,
       streak: { count: 0, lastDate: null },
       stats: { totalReviewed: 0, totalCorrect: 0, sessionsCompleted: 0 },
@@ -173,6 +174,7 @@
       }
       merged.muted = Boolean(parsed.muted);
       merged.installTipDismissed = Boolean(parsed.installTipDismissed);
+      merged.lastBackupAt = Number(parsed.lastBackupAt) || 0;
       merged.globalXp = Number(parsed.globalXp) || 0;
       if (parsed.streak && typeof parsed.streak === 'object') {
         merged.streak.count = Number(parsed.streak.count) || 0;
@@ -1129,6 +1131,8 @@
     },
 
     exportBackupJson() {
+      state.lastBackupAt = Date.now();
+      saveState();
       return JSON.stringify(
         {
           app: 'StampLingo',
@@ -1139,6 +1143,13 @@
         null,
         2
       );
+    },
+
+    needsBackupReminder() {
+      const xp = state.globalXp || 0;
+      if (xp < 300) return false;
+      const last = Number(state.lastBackupAt) || 0;
+      return !last || Date.now() - last > 14 * DAY_MS;
     },
 
     importBackupJson(rawText) {

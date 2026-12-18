@@ -343,6 +343,7 @@
     if (settingsBtn) {
       settingsBtn.title = t('settingsTitle');
       settingsBtn.setAttribute('aria-label', t('settingsTitle'));
+      settingsBtn.classList.toggle('has-alert-dot', window.Storage.needsBackupReminder());
     }
 
     const footerEl = document.getElementById('passport-footer');
@@ -453,6 +454,19 @@
         </div>
       </div>
 
+      ${
+        window.Storage.needsBackupReminder()
+          ? `<div class="backup-reminder-box">
+               <span>${escapeHtml(
+                 t('backupReminderBanner', { xp: window.Storage.getGlobalXp() })
+               )}</span>
+               <button type="button" class="btn btn-amber btn-xs" id="btn-settings-quick-backup">💾 ${escapeHtml(
+                 t('backupDownloadBtn')
+               )}</button>
+             </div>`
+          : ''
+      }
+
       <div class="settings-section">
         <div class="settings-label">💾 ${escapeHtml(t('settingsToolsLabel'))}</div>
         <div class="settings-tools-row">
@@ -465,6 +479,19 @@
           <button type="button" class="btn btn-ghost btn-sm" id="btn-settings-share">
             🔗 ${escapeHtml(t('shareCourseBtn'))}
           </button>
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-settings-update">
+            ${escapeHtml(t('settingsCheckUpdate'))}
+          </button>
+          <a class="btn btn-ghost btn-sm" id="btn-settings-feedback" href="${escapeHtml(
+            `${
+              (window.StampLingoConfig && window.StampLingoConfig.feedbackUrl) ||
+              'https://github.com/tedwongkin-creator/stamplingo/issues/new'
+            }?title=${encodeURIComponent(
+              `[Feedback ${window.Storage.getActiveCourseId().toUpperCase()} ${(window.StampLingoConfig && window.StampLingoConfig.appVersion) || 'v2.6'}] `
+            )}`
+          )}" target="_blank" rel="noopener noreferrer">
+            ${escapeHtml(t('settingsReportIssue'))}
+          </a>
         </div>
       </div>
 
@@ -480,6 +507,14 @@
           </div>
         `;
       })()}
+
+      <div class="settings-version-foot">
+        ${escapeHtml(
+          t('settingsVersionFooter', {
+            ver: (window.StampLingoConfig && window.StampLingoConfig.appVersion) || 'v2.6',
+          })
+        )}
+      </div>
     `;
 
     body.querySelectorAll('[data-set-theme]').forEach((btn) => {
@@ -538,6 +573,46 @@
     document.getElementById('btn-settings-share').addEventListener('click', () => {
       copyDirectCourseLink();
     });
+
+    const quickBk = document.getElementById('btn-settings-quick-backup');
+    if (quickBk) {
+      quickBk.addEventListener('click', () => {
+        const json = window.Storage.exportBackupJson();
+        const blob = new Blob([json], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `stamplingo-backup-${window.Storage.getTodayKey()}.json`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        renderHeader();
+        renderSettingsModal();
+        showToast(t('backupCopiedToast'));
+      });
+    }
+
+    const updBtn = document.getElementById('btn-settings-update');
+    if (updBtn) {
+      updBtn.addEventListener('click', async () => {
+        const ver = (window.StampLingoConfig && window.StampLingoConfig.appVersion) || 'v2.6';
+        showToast(t('toastCheckingUpdate'));
+        try {
+          if ('serviceWorker' in navigator) {
+            const reg = await navigator.serviceWorker.getRegistration();
+            if (reg) {
+              await reg.update();
+              if (reg.waiting) {
+                reg.waiting.postMessage({ type: 'SKIP_WAITING' });
+                return;
+              }
+            }
+          }
+        } catch (e) {}
+        setTimeout(() => showToast(t('toastUpToDate', { ver })), 700);
+      });
+    }
   }
 
   function openSettingsModal() {

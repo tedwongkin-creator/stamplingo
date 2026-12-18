@@ -1,0 +1,50 @@
+name: Weekly Live Health Check
+
+on:
+  schedule:
+    - cron: '0 8 * * 1' # Every Monday at 08:00 UTC
+  workflow_dispatch:
+
+jobs:
+  healthcheck:
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - name: Check Cloudflare Pages & GitHub Pages endpoints
+        id: check
+        run: |
+          URLS=(
+            "https://stamplingo.pages.dev/"
+            "https://stamplingo.pages.dev/manifest.json"
+            "https://stamplingo.pages.dev/sw.js"
+            "https://stamplingo.pages.dev/courses/registry.js"
+            "https://tedwongkin-creator.github.io/stamplingo/"
+          )
+          FAILED=""
+          for url in "${URLS[@]}"; do
+            code=$(curl -sS -o /dev/null -w "%{http_code}" --max-time 15 "$url" || echo "000")
+            echo "$code  $url"
+            if [ "$code" != "200" ]; then
+              FAILED="${FAILED}\n- ${url} (HTTP ${code})"
+            fi
+          done
+          if [ -n "$FAILED" ]; then
+            echo "failed=true" >> "$GITHUB_OUTPUT"
+            echo -e "Failed URLs:${FAILED}"
+            exit 1
+          fi
+          echo "All StampLingo live endpoints healthy (HTTP 200)!"
+
+      - name: Open alert issue on failure
+        if: failure()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: '🚨 StampLingo Live Health Check Failed',
+              body: 'One or more StampLingo live URLs failed the weekly automated health check.\n\nInspect the workflow run: ' + context.serverUrl + '/' + context.repo.owner + '/' + context.repo.repo + '/actions/runs/' + context.runId,
+              labels: ['bug']
+            });

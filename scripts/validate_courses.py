@@ -1,40 +1,55 @@
 #!/usr/bin/env python3
 """
-LingoSpark! Course Content & Integrity Validator
+StampLingo Course Content & Integrity Validator (Cross-Platform: macOS JSC & Linux Node.js)
 Run: python3 scripts/validate_courses.py
 Checks:
-  1. All registered courses in courses/registry.js have modular files (vocab/grammar/reading/roleplay/glossary).
-  2. 100% 4-language coverage (zh-TW, en, es, nl) across all vocab, grammar, reading, roleplay, glossary & registry copy.
-  3. 0 Simplified-only Chinese characters in zh-TW strings (Big5 + explicit check).
-  4. 100% glossary token coverage for all vocab examples & reading sentences.
-  5. Roleplay structure (best/ok/trap per turn, keyPhrases non-empty).
-  6. Static checks: sw.js assets exist, styles.css braces balanced, index.html IDs match app.js, 0 missing i18n keys.
+  1. All registered courses in courses/registry.js have modular files (vocab/grammar/reading/roleplay/phonics/glossary).
+  2. 100% 4-language coverage (zh-TW, en, es, nl) across all vocab, grammar, reading, roleplay, phonics, emergency, glossary & registry copy.
+  3. 0 Simplified-only / non-CP950 Hanzi in zh-TW strings across all courses, emergency cards & UI messages.
+  4. 0 duplicate IDs across vocab, grammar units, reading passages, roleplays, phonics & emergency cards.
+  5. 100% glossary token coverage for all vocab examples & reading sentences (including Japanese CJK longest-match).
+  6. Static checks: sw.js assets exist & Core Shell stays lightweight (< 2.5 MB), styles.css braces balanced, index.html IDs match app.js, 0 missing i18n keys.
 """
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-JSC = "/System/Library/Frameworks/JavaScriptCore.framework/Versions/A/Helpers/jsc"
+MAC_JSC = "/System/Library/Frameworks/JavaScriptCore.framework/Versions/A/Helpers/jsc"
+
+
+def detect_js_runtime():
+    node = shutil.which("node")
+    if node:
+        return ("node", node)
+    if os.path.exists(MAC_JSC):
+        return ("jsc", MAC_JSC)
+    raise RuntimeError("Neither Node.js nor macOS JavaScriptCore (jsc) was found on this system.")
 
 
 def check_static():
-    sw = open(os.path.join(ROOT, "sw.js")).read()
-    assets = [a for a in re.findall(r"'\./([^']*)'", sw) if a]
+    sw = open(os.path.join(ROOT, "sw.js"), encoding="utf-8").read()
+    # Extract only strings inside CORE_SHELL_ASSETS or APP_SHELL_ASSETS array
+    m = re.search(r"const (?:CORE_SHELL_ASSETS|APP_SHELL_ASSETS)\s*=\s*\[(.*?)\];", sw, re.S)
+    assert m, "Could not find CORE_SHELL_ASSETS or APP_SHELL_ASSETS in sw.js"
+    assets = [a for a in re.findall(r"'\./([^']*)'", m.group(1)) if a]
     missing_assets = [a for a in assets if not os.path.exists(os.path.join(ROOT, a))]
     if missing_assets:
         raise AssertionError(f"Missing sw.js assets: {missing_assets}")
-    print(f"[SW] {len(assets)} cached file assets verified (0 missing)")
+    total_bytes = sum(os.path.getsize(os.path.join(ROOT, a)) for a in assets)
+    kb = total_bytes / 1024.0
+    print(f"[SW] {len(assets)} precached core assets verified (0 missing, {kb:.1f} KB)")
 
-    css = open(os.path.join(ROOT, "styles.css")).read()
+    css = open(os.path.join(ROOT, "styles.css"), encoding="utf-8").read()
     if css.count("{") != css.count("}"):
         raise AssertionError(f"Unbalanced CSS braces: {{={css.count('{')} vs }}={css.count('}')}")
     print(f"[CSS] {css.count('{')} brace pairs balanced")
 
-    html = open(os.path.join(ROOT, "index.html")).read()
-    app_js = open(os.path.join(ROOT, "js/app.js")).read()
+    html = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
+    app_js = open(os.path.join(ROOT, "js/app.js"), encoding="utf-8").read()
     html_ids = set(re.findall(r'id="([^"]+)"', html))
     app_dyn_ids = set(re.findall(r'id="([^"]+)"', app_js))
     app_refs = set(re.findall(r"getElementById\('([^']+)'\)", app_js))
@@ -46,12 +61,36 @@ def check_static():
 
 def check_runtime():
     used_t_keys = set()
-    for jf in ["js/app.js", "js/games.js", "js/phonics.js", "js/grammar.js", "js/reading.js", "js/roleplay.js", "js/glossary.js", "js/passport.js", "js/emergency.js", "js/commute.js", "js/i18n.js"]:
-        txt = open(os.path.join(ROOT, jf)).read()
+    js_files = [
+        "js/app.js",
+        "js/games.js",
+        "js/phonics.js",
+        "js/grammar.js",
+        "js/reading.js",
+        "js/roleplay.js",
+        "js/glossary.js",
+        "js/passport.js",
+        "js/emergency.js",
+        "js/commute.js",
+        "js/i18n.js",
+    ]
+    for jf in js_files:
+        txt = open(os.path.join(ROOT, jf), encoding="utf-8").read()
         used_t_keys.update(re.findall(r"\bt\(\s*'([a-zA-Z0-9_]+)'", txt))
         used_t_keys.update(re.findall(r"I18n\.t\(\s*'([a-zA-Z0-9_]+)'", txt))
 
-    jsc_script = f"""
+    kind, binary = detect_js_runtime()
+    if kind == "node":
+        loader_shim = """
+const fs = require('fs');
+const vm = require('vm');
+function load(p) { vm.runInThisContext(fs.readFileSync(p, 'utf8'), { filename: p }); }
+function print(...args) { console.log(...args); }
+"""
+    else:
+        loader_shim = ""
+
+    js_script = f"""{loader_shim}
 const store = {{}};
 globalThis.window = globalThis;
 globalThis.localStorage = {{
@@ -61,7 +100,7 @@ globalThis.localStorage = {{
 globalThis.document = {{
   documentElement: {{ lang: 'zh-Hant', style: {{ setProperty: () => {{}} }} }},
   title: '',
-  body: {{ dataset: {{}} }},
+  body: {{ dataset: {{}}, classList: {{ add: () => {{}}, remove: () => {{}} }} }},
   getElementById: () => null,
   addEventListener: () => {{}},
 }};
@@ -95,17 +134,25 @@ print('[I18N] ' + usedKeys.length + ' UI keys verified across ' + langs.join('/'
 // Validate Emergency Pocket Cards
 let emMissing = 0;
 let emCount = 0;
+const emIds = new Set();
 for (const cfg of CourseRegistry.getAll()) {{
   const d = EmergencyCards.destinations[cfg.id];
   if (!d || !d.hotlines || !d.cards || d.cards.length < 15) throw new Error('Emergency missing/incomplete for ' + cfg.id);
   emCount += d.cards.length;
+  for (const c of d.cards) {{
+    if (emIds.has(c.id)) throw new Error('Duplicate emergency ID: ' + c.id);
+    emIds.add(c.id);
+  }}
   for (const lg of langs) {{
     for (const h of d.hotlines) if (!h.label[lg]) emMissing++;
     for (const c of d.cards) if (!c.meaning[lg] || !c.tip[lg] || !c.pron) emMissing++;
   }}
 }}
 if (emMissing > 0) throw new Error('Emergency has ' + emMissing + ' missing 4-lang fields');
-print('[EMERGENCY] ' + emCount + ' survival cards across 5 destinations verified (0 missing)');
+print('[EMERGENCY] ' + emCount + ' survival cards across ' + CourseRegistry.getAll().length + ' destinations verified (0 missing)');
+
+const zhStrings = [];
+const pushZh = (v) => {{ if (typeof v === 'string' && v) zhStrings.push(v); }};
 
 for (const cfg of CourseRegistry.getAll()) {{
   const cid = cfg.id;
@@ -117,7 +164,27 @@ for (const cfg of CourseRegistry.getAll()) {{
   let missingFields = 0;
   let missingGloss = new Set();
 
+  // Duplicate ID checks
+  const checkDup = (arr, kind) => {{
+    const seen = new Set();
+    for (const item of arr) {{
+      if (!item.id) throw new Error(cid + ' missing id in ' + kind);
+      if (seen.has(item.id)) throw new Error(cid + ' duplicate id in ' + kind + ': ' + item.id);
+      seen.add(item.id);
+    }}
+  }};
+  checkDup(pack.words, 'words');
+  checkDup(pack.grammarUnits, 'grammarUnits');
+  checkDup(pack.readingPassages, 'readingPassages');
+  checkDup(rps, 'roleplays');
+  checkDup(phs, 'phonics');
+
   if (phs.length !== 6) throw new Error(cid + ' expected 6 phonics lessons, got ' + phs.length);
+  pushZh(cfg.targetName['zh-TW']);
+  pushZh(cfg.heroCopy['zh-TW'].eyebrow);
+  pushZh(cfg.heroCopy['zh-TW'].title);
+  pushZh(cfg.heroCopy['zh-TW'].subtitle);
+
   for (const lg of langs) {{
     if (!cfg.heroCopy[lg] || !cfg.quizDirLabels[lg] || !cfg.matchLeftHeader[lg] || !cfg.targetName[lg]) missingFields++;
     for (const pl of phs) {{
@@ -200,12 +267,19 @@ for (const cfg of CourseRegistry.getAll()) {{
     ' missing4Lang=0 missingGloss=0'
   );
 }}
+print('[RUNTIME] Verified with ' + '{kind}');
 """
-    out = subprocess.check_output([JSC, "-e", jsc_script], text=True)
-    print(out.strip())
+    res = subprocess.run([binary, "-e", js_script], capture_output=True, text=True)
+    if res.returncode != 0:
+        if res.stdout:
+            print(res.stdout.strip())
+        if res.stderr:
+            print(res.stderr.strip(), file=sys.stderr)
+        sys.exit(res.returncode)
+    print(res.stdout.strip())
 
 
 if __name__ == "__main__":
     check_static()
     check_runtime()
-    print("✅ ALL LINGOSPARK VALIDATION CHECKS PASSED!")
+    print("✅ ALL STAMPLINGO VALIDATION CHECKS PASSED!")

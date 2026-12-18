@@ -1,0 +1,39 @@
+name: StampLingo Quality Gate (CI)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run full StampLingo content, i18n, glossary & asset validation
+        run: python3 scripts/validate_courses.py
+
+      - name: Check Core SW Precache Size (< 2.5 MB)
+        run: |
+          python3 -c '
+          import os, re
+          sw = open("sw.js").read()
+          m = re.search(r"const (?:CORE_SHELL_ASSETS|APP_SHELL_ASSETS)\s*=\s*\[(.*?)\];", sw, re.S)
+          assets = [a for a in re.findall(r"\x27\./([^\x27]*)\x27", m.group(1)) if a]
+          total_kb = sum(os.path.getsize(a) for a in assets) / 1024
+          print(f"Core SW precache size: {total_kb:.1f} KB ({len(assets)} files)")
+          assert total_kb < 2560, f"Core SW precache too large: {total_kb:.1f} KB"
+          '
